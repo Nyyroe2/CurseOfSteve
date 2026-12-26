@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T22:43:05.350Z
-modified: 2026-12-26T19:58:12.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - npc
 ---
@@ -48,6 +48,6 @@ The name "the Lesser". He once [[The Attempts to Kill Strahd|tried to kill]] [[S
 
 | File                                                                             | Status |
 | -------------------------------------------------------------------------------- | ------ |
-| [[Session Notes/Quests/Protect Ireena.md\|Protect Ireena]]                       | Active |
 | [[Session Notes/Quests/Keep Ireena from the Pool.md\|Keep Ireena from the Pool]] | Active |
+| [[Session Notes/Quests/Protect Ireena.md\|Protect Ireena]]                       | Active |
 

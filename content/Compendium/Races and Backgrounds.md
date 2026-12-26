@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T23:07:21.780Z
-modified: 2026-12-26T16:37:10.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - reference
   - races
@@ -107,7 +107,7 @@ Clan Names: Balderk, Battlehammer, Brawnanvil, Dankil, Fireforge, Frostbeard, Go
 
 ### Dwarf Traits
 
-_Source: Player's Handbook, p. 20_ · [[PHB Ch 2 - Races (Dwarf to Human)#Dwarf Traits|Read in your book]]
+_Source: Player's Handbook, p. 20_ [[PHB Ch 2 - Races (Dwarf to Human)#Dwarf Traits|· Read in your book]]
 
 Your dwarf character has an assortment of inborn abilities, part and parcel of dwarven nature.
 
@@ -137,7 +137,7 @@ Your dwarf character has an assortment of inborn abilities, part and parcel of d
 
 ### Hill Dwarf
 
-_Source: Player's Handbook, p. 20_ · [[PHB Ch 2 - Races (Dwarf to Human)#Hill Dwarf|Read in your book]]
+_Source: Player's Handbook, p. 20_ [[PHB Ch 2 - Races (Dwarf to Human)#Hill Dwarf|· Read in your book]]
 
 As a hill dwarf, you have keen senses, deep intuition, and remarkable resilience. The gold dwarves of Faerûn in their mighty southern kingdom are hill dwarves, as are the exiled Neidar and the debased Klar of Krynn in the Dragonlance setting.
 
@@ -147,7 +147,7 @@ As a hill dwarf, you have keen senses, deep intuition, and remarkable resilience
 
 ### Mountain Dwarf
 
-_Source: Player's Handbook, p. 20_ · [[PHB Ch 2 - Races (Dwarf to Human)#Mountain Dwarf|Read in your book]]
+_Source: Player's Handbook, p. 20_ [[PHB Ch 2 - Races (Dwarf to Human)#Mountain Dwarf|· Read in your book]]
 
 As a mountain dwarf, you're strong and hardy, accustomed to a difficult life in rugged terrain. You're probably on the tall side (for a dwarf), and tend toward lighter coloration. The shield dwarves of northern Faerûn, as well as the ruling Hylar clan and the noble Daewar clan of Dragonlance, are mountain dwarves.
 
@@ -213,7 +213,7 @@ Family Names (Common Translations): Amakiir (Gemflower), Amastacia (Starflower),
 
 ### Elf Traits
 
-_Source: Player's Handbook, p. 23_ · [[PHB Ch 2 - Races (Dwarf to Human)#Elf Traits|Read in your book]]
+_Source: Player's Handbook, p. 23_ [[PHB Ch 2 - Races (Dwarf to Human)#Elf Traits|· Read in your book]]
 
 Your elf character has a variety of natural abilities, the result of thousands of years of elven refinement.
 
@@ -241,7 +241,7 @@ Your elf character has a variety of natural abilities, the result of thousands o
 
 ### High Elf
 
-_Source: Player's Handbook, p. 23_ · [[PHB Ch 2 - Races (Dwarf to Human)#High Elf|Read in your book]]
+_Source: Player's Handbook, p. 23_ [[PHB Ch 2 - Races (Dwarf to Human)#High Elf|· Read in your book]]
 
 As a high elf, you have a keen mind and a mastery of at least the basics of magic. In many of the worlds of D&D, there are two kinds of high elves. One type (which includes the gray elves and valley elves of Greyhawk, the Silvanesti of Dragonlance, and the sun elves of the Forgotten Realms) is haughty and reclusive, believing themselves to be superior to non-elves and even other elves. The other type (including the high elves of Greyhawk, the Qualinesti of Dragonlance, and the moon elves of the Forgotten Realms) are more common and more friendly, and often encountered among humans and other races.
 
@@ -257,7 +257,7 @@ The sun elves of Faerûn (also called gold elves or sunrise elves) have bronze s
 
 ### Wood Elf
 
-_Source: Player's Handbook, p. 24_ · [[PHB Ch 2 - Races (Dwarf to Human)#High Elf|Read in your book]] (just after High Elf)
+_Source: Player's Handbook, p. 24_ [[PHB Ch 2 - Races (Dwarf to Human)#High Elf|· Read in your book]] (just after High Elf)
 
 As a wood elf, you have keen senses and intuition, and your fleet feet carry you quickly and stealthily through your native forests. This category includes the wild elves (grugach) of Greyhawk and the Kagonesti of Dragonlance, as well as the races called wood elves in Greyhawk and the Forgotten Realms. In Faertin, wood elves (also called wild elves, green elves, or forest elves) are reclusive and distrusting of non-elves.
 
@@ -273,7 +273,7 @@ Wood elves' skin tends to be copperish in hue, sometimes with traces of green. T
 
 ### Dark Elf (Drow)
 
-_Source: Player's Handbook, p. 24_ · [[PHB Ch 2 - Races (Dwarf to Human)#Dark Elf (Drow)|Read in your book]]
+_Source: Player's Handbook, p. 24_ [[PHB Ch 2 - Races (Dwarf to Human)#Dark Elf (Drow)|· Read in your book]]
 
 Descended from an earlier subrace of dark-skinned elves, the drow were banished from the surface world for following the goddess Lolth down the path to evil and corruption, Now they have built their own civilization in the depths of the Underdark, patterned after the Way of Lolth. Also called dark elves, the drow have black skin that resembles polished obsidian and stark white or pale yellow hair. They commonly have very pale eyes (so pale as to be mistaken for white) in shades of lilac, silver, pink, red, and blue. They tend to be smaller and thinner than most elves.
 
@@ -350,7 +350,7 @@ Family Names: Brushgather, Goodbarrel, Greenbottle, High-hill, Hilltopple, Leaga
 
 ### Halfling Traits
 
-_Source: Player's Handbook, p. 28_ · [[PHB Ch 2 - Races (Dwarf to Human)#Halfling Traits|Read in your book]]
+_Source: Player's Handbook, p. 28_ [[PHB Ch 2 - Races (Dwarf to Human)#Halfling Traits|· Read in your book]]
 
 Your halfling character has a number of traits in common with all other halflings.
 
@@ -376,7 +376,7 @@ Your halfling character has a number of traits in common with all other halfling
 
 ### Lightfoot
 
-_Source: Player's Handbook, p. 28_ · [[PHB Ch 2 - Races (Dwarf to Human)#Lightfoot|Read in your book]]
+_Source: Player's Handbook, p. 28_ [[PHB Ch 2 - Races (Dwarf to Human)#Lightfoot|· Read in your book]]
 
 As a lightfoot halfling, you can easily hide from notice, even using other people as cover. You're inclined to be affable and get along well with others. In the Forgotten Realms, lightfoot halflings have spread the farthest and thus are the most common variety.
 
@@ -388,7 +388,7 @@ Lightfoots are more prone to wanderlust than other halflings, and often dwell al
 
 ### Stout
 
-_Source: Player's Handbook, p. 28_ · [[PHB Ch 2 - Races (Dwarf to Human)#Stout|Read in your book]]
+_Source: Player's Handbook, p. 28_ [[PHB Ch 2 - Races (Dwarf to Human)#Stout|· Read in your book]]
 
 As a stout halfling, you're hardier than average and have some resistance to poison. Some say that stouts have dwarven blood. In the Forgotten Realms, these halflings are called stronghearts, and they're most common in the south.
 
@@ -492,7 +492,7 @@ Turami Names: (Male) Anton, Diero, Marcon, Pieron, Rimardo, Romero, Salazar, Umb
 
 ### Human Traits
 
-_Source: Player's Handbook, p. 31_ · [[PHB Ch 2 - Races (Dwarf to Human)#Human Traits|Read in your book]]
+_Source: Player's Handbook, p. 31_ [[PHB Ch 2 - Races (Dwarf to Human)#Human Traits|· Read in your book]]
 
 It's hard to make generalizations about humans, but your human character has these traits.
 
@@ -508,7 +508,7 @@ It's hard to make generalizations about humans, but your human character has the
 
 ### Variant Human Traits
 
-_Source: Player's Handbook, p. 31_ · [[PHB Ch 2 - Races (Dwarf to Human)#Variant Human Traits|Read in your book]]
+_Source: Player's Handbook, p. 31_ [[PHB Ch 2 - Races (Dwarf to Human)#Variant Human Traits|· Read in your book]]
 
 If your campaign uses the optional feat rules from chapter 5, your Dungeon Master might allow these variant traits, all of which replace the human's Ability Score Increase trait.
 
@@ -564,7 +564,7 @@ Clan Names: Clethtinthiallor, Daardendrian, Delmirev, Drachedandion, Fenkenkabra
 
 ### Dragonborn Traits
 
-_Source: Player's Handbook, p. 34_ · [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Dragonborn Traits|Read in your book]]
+_Source: Player's Handbook, p. 34_ [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Dragonborn Traits|· Read in your book]]
 
 Your draconic heritage manifests in a variety of traits you share with other dragonborn.
 
@@ -657,7 +657,7 @@ It's rare for a gnome to be hostile or malicious unless he or she has suffered a
 
 ### Gnome Traits
 
-_Source: Player's Handbook, p. 36_ · [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Gnome Traits|Read in your book]]
+_Source: Player's Handbook, p. 36_ [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Gnome Traits|· Read in your book]]
 
 Your gnome character has certain characteristics in common with all other gnomes.
 
@@ -681,7 +681,7 @@ Your gnome character has certain characteristics in common with all other gnomes
 
 ### Forest Gnome
 
-_Source: Player's Handbook, p. 37_ · [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Forest Gnome|Read in your book]]
+_Source: Player's Handbook, p. 37_ [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Forest Gnome|· Read in your book]]
 
 As a forest gnome, you have a natural knack for illusion and inherent quickness and stealth. In the worlds of D&D, forest gnomes are rare and secretive. They gather in hidden communities in sylvan forests, using illusions and trickery to conceal themselves from threats or to mask their escape should they be detected. Forest gnomes tend to be friendly with other good-spirited woodland folk, and they regard elves and good fey as their most important allies. These gnomes also befriend small forest animals and rely on them for information about threats that might prowl their lands.
 
@@ -693,7 +693,7 @@ As a forest gnome, you have a natural knack for illusion and inherent quickness 
 
 ### Rock Gnome
 
-_Source: Player's Handbook, p. 37_ · [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Rock Gnome|Read in your book]]
+_Source: Player's Handbook, p. 37_ [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Rock Gnome|· Read in your book]]
 
 As arock gnome, you have a natural inventiveness and hardiness beyond that of other gnomes. Most gnomes in the worlds of D&D are rock gnomes, including the tinker gnomes of the Dragonlance setting.
 
@@ -731,7 +731,7 @@ Half-elves use either human or elven naming conventions. As if to emphasize that
 
 ### Half-Elf Traits
 
-_Source: Player's Handbook, p. 39_ · [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Half- Elf Traits|Read in your book]]
+_Source: Player's Handbook, p. 39_ [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Half- Elf Traits|· Read in your book]]
 
 Your half-elf character has some qualities in common with elves and some that are unique to half-elves.
 
@@ -789,7 +789,7 @@ Female Orc Names: Baggi, Emen, Engong, Kansif, Myev, Neega, Ovak, Ownka, Shautha
 
 ### Half-Orc Traits
 
-_Source: Player's Handbook, p. 41_ · [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Half-Orc Traits|Read in your book]]
+_Source: Player's Handbook, p. 41_ [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Half-Orc Traits|· Read in your book]]
 
 Your half-orc character has certain traits deriving from your orc ancestry.
 
@@ -847,7 +847,7 @@ People tend to be suspicious of tieflings, assuming that their infernal heritage
 
 ### Tiefling Traits
 
-_Source: Player's Handbook, p. 43_ · [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Tiefling Traits|Read in your book]]
+_Source: Player's Handbook, p. 43_ [[PHB Ch 2 - Races (Dragonborn to Tiefling)#Tiefling Traits|· Read in your book]]
 
 Tieflings share certain racial traits as a result of their infernal descent.
 
@@ -914,7 +914,7 @@ The description of a race might suggest various things about the behavior and pe
 
 ## Custom Lineage
 
-_Source: Tasha's Cauldron of Everything, p. 8_ · [[TCE Ch 1 - Character Options#Custom Lineage|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 8_ [[TCE Ch 1 - Character Options#Custom Lineage|· Read in your book]]
 
 Instead of choosing one of the game's races for your character at 1st level, you can use the following traits to represent your character's lineage, giving you full control over how your character's origin shaped them:
 
@@ -964,7 +964,7 @@ Dragonborn with chromatic ancestry claim the raw elemental power of chromatic dr
 
 ### Chromatic Dragonborn Traits
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Chromatic Dragonborn Traits|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Chromatic Dragonborn Traits|· Read in your book]]
 
 You have the following racial traits.
 
@@ -1002,7 +1002,7 @@ Gem dragonborn partake of the heritage of gem dragons, who claim to be heirs of 
 
 ### Gem Dragonborn Traits
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Gem Dragonborn Traits|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Gem Dragonborn Traits|· Read in your book]]
 
 You have the following racial traits.
 
@@ -1042,7 +1042,7 @@ Dragonborn with metallic ancestry lay claim to the tenacity of metallic dragons,
 
 ### Metallic Dragonborn Traits
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Metallic Dragonborn Traits|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Metallic Dragonborn Traits|· Read in your book]]
 
 You have the following racial traits.
 
@@ -1100,7 +1100,7 @@ A winged people who originated on the Elemental Plane of Air, aarakocra soar thr
 
 ### Aarakocra Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 6_ · [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Aarakocra Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 6_ [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Aarakocra Traits|· Read in your book]]
 
 As an aarakocra, you have the following racial traits.
 
@@ -1124,7 +1124,7 @@ Whether descended from a celestial being or infused with heavenly power, aasimar
 
 ### Aasimar Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 7_ · [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Aasimar Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 7_ [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Aasimar Traits|· Read in your book]]
 
 As an aasimar, you have the following racial traits.
 
@@ -1158,7 +1158,7 @@ Neither bugs nor bears, bugbears are the hulking cousins of goblins and hobgobli
 
 ### Bugbear Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 8_ · [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Bugbear Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 8_ [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Bugbear Traits|· Read in your book]]
 
 As a bugbear, you have the following racial traits.
 
@@ -1188,7 +1188,7 @@ Centaurs gallop throughout the multiverse and trace their origins to many differ
 
 ### Centaur Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 9_ · [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Centaur Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 9_ [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Centaur Traits|· Read in your book]]
 
 As a centaur, you have the following racial traits.
 
@@ -1214,7 +1214,7 @@ With ever-changing appearances, changelings reside in many societies undetected.
 
 ### Changeling Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 10_ · [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Changeling Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 10_ [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Changeling Traits|· Read in your book]]
 
 As a changeling, you have the following racial traits.
 
@@ -1236,7 +1236,7 @@ Deep gnomes, or svirfneblin, are natives of the Underdark and are suffused with 
 
 ### Deep Gnome Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 11_ · [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Deep Gnome Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 11_ [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Deep Gnome Traits|· Read in your book]]
 
 As a deep gnome, you have the following racial traits.
 
@@ -1262,7 +1262,7 @@ Duergar are dwarves whose ancestors were transformed by centuries living in the 
 
 ### Duergar Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 12_ · [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Duergar Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 12_ [[MPMM Ch 1 - Races (Aarakocra to Duergar)#Duergar Traits|· Read in your book]]
 
 As a duergar, you have the following racial traits.
 
@@ -1288,7 +1288,7 @@ Eladrin are elves of the Feywild, a realm of perilous beauty and boundless magic
 
 ### Eladrin Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 13_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Eladrin Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 13_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Eladrin Traits|· Read in your book]]
 
 As an eladrin, you have the following racial traits.
 
@@ -1324,7 +1324,7 @@ The Feywild is home to many fantastic peoples, including fairies. Fairies are a 
 
 ### Fairy Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 14_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Fairy Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 14_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Fairy Traits|· Read in your book]]
 
 As a fairy, you have the following racial traits.
 
@@ -1346,7 +1346,7 @@ Distant cousins of giants, the first firbolgs wandered the primeval forests of t
 
 ### Firbolg Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 15_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Firbolg Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 15_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Firbolg Traits|· Read in your book]]
 
 As a firbolg, you have the following racial traits.
 
@@ -1372,7 +1372,7 @@ Air genasi are descended from djinn, the genies of the Elemental Plane of Air. E
 
 ### Air Genasi Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 16_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Air Genasi Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 16_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Air Genasi Traits|· Read in your book]]
 
 As an air genasi, you have the following racial traits.
 
@@ -1398,7 +1398,7 @@ Tracing their ancestry to dao, the genies of the Elemental Plane of Earth, earth
 
 ### Earth Genasi Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 17_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Air Genasi Traits|Read in your book]] (just after Air Genasi)
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 17_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Air Genasi Traits|· Read in your book]] (just after Air Genasi)
 
 As an earth genasi, you have the following racial traits.
 
@@ -1422,7 +1422,7 @@ Descended from efreet, the genies of the Elemental Plane of Fire, fire genasi ch
 
 ### Fire Genasi Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 17_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Fire Genasi Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 17_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Fire Genasi Traits|· Read in your book]]
 
 As a fire genasi, you have the following racial traits.
 
@@ -1446,7 +1446,7 @@ Water genasi descend from marids, aquatic genies from the Elemental Plane of Wat
 
 ### Water Genasi Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 17_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Water Genasi Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 17_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Water Genasi Traits|· Read in your book]]
 
 As a water genasi, you have the following racial traits.
 
@@ -1472,7 +1472,7 @@ Once members of a people who escaped servitude to mind flayers, githyanki split 
 
 ### Githyanki Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 18_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Githyanki Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 18_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Githyanki Traits|· Read in your book]]
 
 As a githyanki, you have the following racial traits.
 
@@ -1496,7 +1496,7 @@ Githzerai migrated to the Everchanging Chaos of Limbo after the ancient schism t
 
 ### Githzerai Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 19_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Githzerai Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 19_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Githzerai Traits|· Read in your book]]
 
 As a githzerai, you have the following racial traits.
 
@@ -1520,7 +1520,7 @@ A subterranean folk, goblins can be found in every corner of the multiverse, oft
 
 ### Goblin Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 20_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Goblin Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 20_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Goblin Traits|· Read in your book]]
 
 As a goblin, you have the following racial traits.
 
@@ -1546,7 +1546,7 @@ The first goliaths lived on the highest mountain peaks, far above the tree line,
 
 ### Goliath Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 21_ · [[MPMM Ch 1 - Races (Eladrin to Goliath)#Goliath Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 21_ [[MPMM Ch 1 - Races (Eladrin to Goliath)#Goliath Traits|· Read in your book]]
 
 As a goliath, you have the following racial traits.
 
@@ -1570,7 +1570,7 @@ Harengons originated in the Feywild, where they spoke Sylvan and embodied the sp
 
 ### Harengon Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 22_ · [[MPMM Ch 1 - Races (Harengon to Orc)#Harengon Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 22_ [[MPMM Ch 1 - Races (Harengon to Orc)#Harengon Traits|· Read in your book]]
 
 As a harengon, you have the following racial traits.
 
@@ -1596,7 +1596,7 @@ Hobgoblins trace their origins to the ancient courts of the Feywild, where they 
 
 ### Hobgoblin Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 23_ · [[MPMM Ch 1 - Races (Harengon to Orc)#Hobgoblin Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 23_ [[MPMM Ch 1 - Races (Harengon to Orc)#Hobgoblin Traits|· Read in your book]]
 
 As a hobgoblin, you have the following racial traits.
 
@@ -1628,7 +1628,7 @@ Feathered folk who resemble ravens, kenku are blessed with keen observation and 
 
 ### Kenku Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 24_ · [[MPMM Ch 1 - Races (Harengon to Orc)#Kenku Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 24_ [[MPMM Ch 1 - Races (Harengon to Orc)#Kenku Traits|· Read in your book]]
 
 As a kenku, you have the following racial traits.
 
@@ -1652,7 +1652,7 @@ Some of the smallest draconic creatures in the multiverse, kobolds display their
 
 ### Kobold Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 25_ · [[MPMM Ch 1 - Races (Harengon to Orc)#Kobold Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 25_ [[MPMM Ch 1 - Races (Harengon to Orc)#Kobold Traits|· Read in your book]]
 
 As a kobold, you have the following racial traits.
 
@@ -1682,7 +1682,7 @@ The saurian lizardfolk are thought by some sages to be distant cousins of dragon
 
 ### Lizardfolk Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 26_ · [[MPMM Ch 1 - Races (Harengon to Orc)#Lizardfolk Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 26_ [[MPMM Ch 1 - Races (Harengon to Orc)#Lizardfolk Traits|· Read in your book]]
 
 As a lizardfolk, you have the following racial traits.
 
@@ -1710,7 +1710,7 @@ Minotaurs are barrel-chested humanoids with heads resembling those of bulls. Ble
 
 ### Minotaur Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 27_ · [[MPMM Ch 1 - Races (Harengon to Orc)#Minotaur Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 27_ [[MPMM Ch 1 - Races (Harengon to Orc)#Minotaur Traits|· Read in your book]]
 
 As a minotaur, you have the following racial traits.
 
@@ -1736,7 +1736,7 @@ Orcs trace their creation to the one-eyed god Gruumsh, an unstoppable warrior an
 
 ### Orc Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 28_ · [[MPMM Ch 1 - Races (Harengon to Orc)#Orc Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 28_ [[MPMM Ch 1 - Races (Harengon to Orc)#Orc Traits|· Read in your book]]
 
 As an orc, you have the following racial traits.
 
@@ -1762,7 +1762,7 @@ Originating in the Feywild, a realm of pure emotion, satyrs thrive on the energy
 
 ### Satyr Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 29_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Satyr Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 29_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Satyr Traits|· Read in your book]]
 
 As a satyr, you have the following racial traits.
 
@@ -1788,7 +1788,7 @@ Sea elves fell in love with the wild beauty of the ocean in the earliest days of
 
 ### Sea Elf Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 30_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Sea Elf Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 30_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Sea Elf Traits|· Read in your book]]
 
 As a sea elf, you have the following racial traits.
 
@@ -1818,7 +1818,7 @@ Shadar-kai are the elves of the Shadowfell, originally drawn to that dread realm
 
 ### Shadar-kai Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 31_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Shadar-Kai Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 31_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Shadar-Kai Traits|· Read in your book]]
 
 As a shadar-kai, you have the following racial traits.
 
@@ -1848,7 +1848,7 @@ Shifters are sometimes called weretouched, as they are descendants of people who
 
 ### Shifter Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 32_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Shifter Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 32_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Shifter Traits|· Read in your book]]
 
 As a shifter, you have the following racial traits.
 
@@ -1880,7 +1880,7 @@ Created by the Cat Lord, a divine being of the Upper Planes, to blend the qualit
 
 ### Tabaxi Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 33_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Tabaxi Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 33_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Tabaxi Traits|· Read in your book]]
 
 As a tabaxi, you have the following racial traits.
 
@@ -1906,7 +1906,7 @@ Tortles have a saying: "We wear our homes on our backs." These turtle folk live 
 
 ### Tortle Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 34_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Tortle Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 34_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Tortle Traits|· Read in your book]]
 
 As a tortle, you have the following racial traits.
 
@@ -1934,7 +1934,7 @@ Originally from the Elemental Plane of Water, many tritons entered the Material 
 
 ### Triton Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 35_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Triton Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 35_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Triton Traits|· Read in your book]]
 
 As a triton, you have the following racial traits.
 
@@ -1962,7 +1962,7 @@ Yuan-ti were originally humans who transformed themselves into serpent folk thro
 
 ### Yuan-ti Traits
 
-_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 36_ · [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Yuan-Ti Traits|Read in your book]]
+_Source: Mordenkainen Presents - Monsters of the Multiverse, p. 36_ [[MPMM Ch 1 - Races (Satyr to Yuan-ti)#Yuan-Ti Traits|· Read in your book]]
 
 As a yuan-ti, you have the following racial traits.
 

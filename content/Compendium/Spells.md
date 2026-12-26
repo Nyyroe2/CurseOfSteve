@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T23:07:21.170Z
-modified: 2026-12-26T17:25:12.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - reference
   - spells
@@ -243,7 +243,7 @@ For example, if two clerics cast *bless* on the same target, that character gain
 
 #### Abi-Dalzim's Horrid Wilting
 
-_Source: Xanathar's Guide to Everything, p. 150_ · [[XGE Ch 3 - Spells A-M#Abi-Dalzim's Horrid Wilting|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 150_ [[XGE Ch 3 - Spells A-M#Abi-Dalzim's Horrid Wilting|· Read in your book]]
 
 *8th-level necromancy*
 
@@ -263,7 +263,7 @@ Nonmagical plants in the area that aren't creatures, such as trees and shrubs, w
 
 #### Absorb Elements
 
-_Source: Xanathar's Guide to Everything, p. 150_ · [[XGE Ch 3 - Spells A-M#Absorb Elements|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 150_ [[XGE Ch 3 - Spells A-M#Absorb Elements|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -283,7 +283,7 @@ The spell captures some of the incoming energy, lessening its effect on you and 
 
 #### Acid Arrow
 
-_Source: Player's Handbook, p. 259_ · Called *Melf's Acid Arrow* in the book · [[PHB Ch 11 - Spells M-O#Melf's Acid Arrow|Read in your book]]
+_Source: Player's Handbook, p. 259_ · Called *Melf's Acid Arrow* in the book [[PHB Ch 11 - Spells M-O#Melf's Acid Arrow|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -303,7 +303,7 @@ A shimmering green arrow streaks toward a target within range and bursts in a sp
 
 #### Acid Splash
 
-_Source: Player's Handbook, p. 211_ · [[PHB Ch 11 - Spells A-B#Acid Splash|Read in your book]]
+_Source: Player's Handbook, p. 211_ [[PHB Ch 11 - Spells A-B#Acid Splash|· Read in your book]]
 
 *Conjuration cantrip*
 
@@ -323,7 +323,7 @@ This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level 
 
 #### Aganazzar's Scorcher
 
-_Source: Xanathar's Guide to Everything, p. 150_ · [[XGE Ch 3 - Spells A-M#Aganazzar 1 S Scorcher|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 150_ [[XGE Ch 3 - Spells A-M#Aganazzar 1 S Scorcher|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -343,7 +343,7 @@ A line of roaring flame 30 feet long and 5 feet wide emanates from you in a dire
 
 #### Aid
 
-_Source: Player's Handbook, p. 211_ · [[PHB Ch 11 - Spells A-B#Aid|Read in your book]]
+_Source: Player's Handbook, p. 211_ [[PHB Ch 11 - Spells A-B#Aid|· Read in your book]]
 
 *2nd-level abjuration*
 
@@ -363,7 +363,7 @@ Your spell bolsters your allies with toughness and resolve. Choose up to three c
 
 #### Alarm
 
-_Source: Player's Handbook, p. 211_ · [[PHB Ch 11 - Spells A-B#Alarm|Read in your book]]
+_Source: Player's Handbook, p. 211_ [[PHB Ch 11 - Spells A-B#Alarm|· Read in your book]]
 
 *1st-level abjuration (ritual)*
 
@@ -385,7 +385,7 @@ An audible alarm produces the sound of a hand bell for 10 seconds within 60 feet
 
 #### Alter Self
 
-_Source: Player's Handbook, p. 211_ · [[PHB Ch 11 - Spells A-B#Alter Self|Read in your book]]
+_Source: Player's Handbook, p. 211_ [[PHB Ch 11 - Spells A-B#Alter Self|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -409,7 +409,7 @@ You assume a different form. When you cast the spell, choose one of the followin
 
 #### Animal Friendship
 
-_Source: Player's Handbook, p. 212_ · [[PHB Ch 11 - Spells A-B#Animal Friendship|Read in your book]]
+_Source: Player's Handbook, p. 212_ [[PHB Ch 11 - Spells A-B#Animal Friendship|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -429,7 +429,7 @@ This spell lets you convince a beast that you mean it no harm. Choose a beast th
 
 #### Animal Messenger
 
-_Source: Player's Handbook, p. 212_ · [[PHB Ch 11 - Spells A-B#Animal Messenger|Read in your book]]
+_Source: Player's Handbook, p. 212_ [[PHB Ch 11 - Spells A-B#Animal Messenger|· Read in your book]]
 
 *2nd-level enchantment (ritual)*
 
@@ -451,7 +451,7 @@ When the messenger arrives, it delivers your message to the creature that you de
 
 #### Animal Shapes
 
-_Source: Player's Handbook, p. 212_ · [[PHB Ch 11 - Spells A-B#Animal Shapes|Read in your book]]
+_Source: Player's Handbook, p. 212_ [[PHB Ch 11 - Spells A-B#Animal Shapes|· Read in your book]]
 
 *8th-level transmutation*
 
@@ -473,7 +473,7 @@ The target's gear melds into the new form. The target can't activate, wield, or 
 
 #### Animate Dead
 
-_Source: Player's Handbook, p. 212_ · [[PHB Ch 11 - Spells A-B#Animate Dead|Read in your book]]
+_Source: Player's Handbook, p. 212_ [[PHB Ch 11 - Spells A-B#Animate Dead|· Read in your book]]
 
 *3rd-level necromancy*
 
@@ -497,7 +497,7 @@ The creature is under your control for 24 hours, after which it stops obeying an
 
 #### Animate Objects
 
-_Source: Player's Handbook, p. 213_ · [[PHB Ch 11 - Spells A-B#Animate Objects|Read in your book]]
+_Source: Player's Handbook, p. 213_ [[PHB Ch 11 - Spells A-B#Animate Objects|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -536,7 +536,7 @@ If you command an object to attack, it can make a single melee attack against a 
 
 #### Antilife Shell
 
-_Source: Player's Handbook, p. 213_ · [[PHB Ch 11 - Spells A-B#Antilife Shell|Read in your book]]
+_Source: Player's Handbook, p. 213_ [[PHB Ch 11 - Spells A-B#Antilife Shell|· Read in your book]]
 
 *5th-level abjuration*
 
@@ -558,7 +558,7 @@ If you move so that an affected creature is forced to pass through the barrier, 
 
 #### Antimagic Field
 
-_Source: Player's Handbook, p. 213_ · [[PHB Ch 11 - Spells A-B#Antimagic Field|Read in your book]]
+_Source: Player's Handbook, p. 213_ [[PHB Ch 11 - Spells A-B#Antimagic Field|· Read in your book]]
 
 *8th-level abjuration*
 
@@ -594,7 +594,7 @@ A magic weapon's properties and powers are suppressed if it is used against a ta
 
 #### Antipathy/Sympathy
 
-_Source: Player's Handbook, p. 214_ · [[PHB Ch 11 - Spells A-B#Antipathy/Sympathy|Read in your book]]
+_Source: Player's Handbook, p. 214_ [[PHB Ch 11 - Spells A-B#Antipathy/Sympathy|· Read in your book]]
 
 *8th-level enchantment*
 
@@ -622,7 +622,7 @@ A creature that successfully saves against this effect is immune to it for 1 min
 
 #### Arcane Eye
 
-_Source: Player's Handbook, p. 214_ · [[PHB Ch 11 - Spells A-B#Arcane Eye|Read in your book]]
+_Source: Player's Handbook, p. 214_ [[PHB Ch 11 - Spells A-B#Arcane Eye|· Read in your book]]
 
 *4th-level divination*
 
@@ -644,7 +644,7 @@ As an action, you can move the eye up to 30 feet in any direction. There is no l
 
 #### Arcane Gate
 
-_Source: Player's Handbook, p. 214_ · [[PHB Ch 11 - Spells A-B#Arcane Gate|Read in your book]]
+_Source: Player's Handbook, p. 214_ [[PHB Ch 11 - Spells A-B#Arcane Gate|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -666,7 +666,7 @@ Any creature or object entering the portal exits from the other portal as if the
 
 #### Arcane Hand
 
-_Source: Player's Handbook, p. 218_ · Called *Bigby's Hand* in the book · [[PHB Ch 11 - Spells A-B#Bigby's Hand|Read in your book]]
+_Source: Player's Handbook, p. 218_ · Called *Bigby's Hand* in the book [[PHB Ch 11 - Spells A-B#Bigby's Hand|· Read in your book]]
 
 *5th-level evocation*
 
@@ -700,7 +700,7 @@ Make a check with the hand's Strength contested by the Strength (Athletics) chec
 
 #### Arcane Lock
 
-_Source: Player's Handbook, p. 215_ · [[PHB Ch 11 - Spells A-B#Arcane Lock|Read in your book]]
+_Source: Player's Handbook, p. 215_ [[PHB Ch 11 - Spells A-B#Arcane Lock|· Read in your book]]
 
 *2nd-level abjuration*
 
@@ -720,7 +720,7 @@ While affected by this spell, the object is more difficult to break or force ope
 
 #### Arcane Sword
 
-_Source: Player's Handbook, p. 262_ · Called *Mordenkainen's Sword* in the book · [[PHB Ch 11 - Spells M-O#Mordenkainen's Sword|Read in your book]]
+_Source: Player's Handbook, p. 262_ · Called *Mordenkainen's Sword* in the book [[PHB Ch 11 - Spells M-O#Mordenkainen's Sword|· Read in your book]]
 
 *7th-level evocation*
 
@@ -740,7 +740,7 @@ When the sword appears, you make a melee spell attack against a target of your c
 
 #### Arcanist's Magic Aura
 
-_Source: Player's Handbook, p. 263_ · Called *Nystul's Magic Aura* in the book · [[PHB Ch 11 - Spells M-O#Nystul's Magic Aura|Read in your book]]
+_Source: Player's Handbook, p. 263_ · Called *Nystul's Magic Aura* in the book [[PHB Ch 11 - Spells M-O#Nystul's Magic Aura|· Read in your book]]
 
 *2nd-level illusion*
 
@@ -764,7 +764,7 @@ When you cast the spell, choose one or both of the following effects. The effect
 
 #### Armor of Agathys
 
-_Source: Player's Handbook, p. 215_ · [[PHB Ch 11 - Spells A-B#Armor of Agathys|Read in your book]]
+_Source: Player's Handbook, p. 215_ [[PHB Ch 11 - Spells A-B#Armor of Agathys|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -786,7 +786,7 @@ You gain 5 temporary hit points for the duration. If a creature hits you with a 
 
 #### Arms of Hadar
 
-_Source: Player's Handbook, p. 215_ · [[PHB Ch 11 - Spells A-B#Ar Ms of Hadar|Read in your book]]
+_Source: Player's Handbook, p. 215_ [[PHB Ch 11 - Spells A-B#Ar Ms of Hadar|· Read in your book]]
 
 *1st-level conjuration*
 
@@ -806,7 +806,7 @@ You invoke the power of Hadar, the Dark Hunger. Tendrils of dark energy erupt fr
 
 #### Ashardalon's Stride
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 2 - Spells#Ashardalon’s Stride|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 2 - Spells#Ashardalon’s Stride|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -828,7 +828,7 @@ When you move within 5 feet of a creature or an object that isn't being worn or 
 
 #### Astral Projection
 
-_Source: Player's Handbook, p. 215_ · [[PHB Ch 11 - Spells A-B#Astral Projection|Read in your book]]
+_Source: Player's Handbook, p. 215_ [[PHB Ch 11 - Spells A-B#Astral Projection|· Read in your book]]
 
 *9th-level necromancy*
 
@@ -856,7 +856,7 @@ If you are returned to your body prematurely, your companions remain in their as
 
 #### Augury
 
-_Source: Player's Handbook, p. 215_ · [[PHB Ch 11 - Spells A-B#Augury|Read in your book]]
+_Source: Player's Handbook, p. 215_ [[PHB Ch 11 - Spells A-B#Augury|· Read in your book]]
 
 *2nd-level divination (ritual)*
 
@@ -883,7 +883,7 @@ If you cast the spell two or more times before completing your next long rest, t
 
 #### Aura of Life
 
-_Source: Player's Handbook, p. 216_ · [[PHB Ch 11 - Spells A-B#Aura of Life|Read in your book]]
+_Source: Player's Handbook, p. 216_ [[PHB Ch 11 - Spells A-B#Aura of Life|· Read in your book]]
 
 *4th-level abjuration*
 
@@ -901,7 +901,7 @@ Life-preserving energy radiates from you in an aura with a 30-foot radius. Until
 
 #### Aura of Purity
 
-_Source: Player's Handbook, p. 216_ · [[PHB Ch 11 - Spells A-B#Aura of Purity|Read in your book]]
+_Source: Player's Handbook, p. 216_ [[PHB Ch 11 - Spells A-B#Aura of Purity|· Read in your book]]
 
 *4th-level abjuration*
 
@@ -919,7 +919,7 @@ Purifying energy radiates from you in an aura with a 30-foot radius. Until the s
 
 #### Aura of Vitality
 
-_Source: Player's Handbook, p. 216_ · [[PHB Ch 11 - Spells A-B#Aura of Vitality|Read in your book]]
+_Source: Player's Handbook, p. 216_ [[PHB Ch 11 - Spells A-B#Aura of Vitality|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -937,7 +937,7 @@ Healing energy radiates from you in an aura with a 30-foot radius. Until the spe
 
 #### Awaken
 
-_Source: Player's Handbook, p. 216_ · [[PHB Ch 11 - Spells A-B#Awaken|Read in your book]]
+_Source: Player's Handbook, p. 216_ [[PHB Ch 11 - Spells A-B#Awaken|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -957,7 +957,7 @@ The awakened beast or plant is charmed by you for 30 days or until you or your c
 
 #### Bane
 
-_Source: Player's Handbook, p. 216_ · [[PHB Ch 11 - Spells A-B#Bane|Read in your book]]
+_Source: Player's Handbook, p. 216_ [[PHB Ch 11 - Spells A-B#Bane|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -977,7 +977,7 @@ Up to three creatures of your choice that you can see within range must make Cha
 
 #### Banishing Smite
 
-_Source: Player's Handbook, p. 216_ · [[PHB Ch 11 - Spells A-B#Banishing Smite|Read in your book]]
+_Source: Player's Handbook, p. 216_ [[PHB Ch 11 - Spells A-B#Banishing Smite|· Read in your book]]
 
 *5th-level abjuration*
 
@@ -995,7 +995,7 @@ The next time you hit a creature with a weapon attack before this spell ends, yo
 
 #### Banishment
 
-_Source: Player's Handbook, p. 217_ · [[PHB Ch 11 - Spells A-B#Banishment|Read in your book]]
+_Source: Player's Handbook, p. 217_ [[PHB Ch 11 - Spells A-B#Banishment|· Read in your book]]
 
 *4th-level abjuration*
 
@@ -1019,7 +1019,7 @@ If the target is native to a different plane of existence than the one you're on
 
 #### Barkskin
 
-_Source: Player's Handbook, p. 217_ · [[PHB Ch 11 - Spells A-B#Barkskin|Read in your book]]
+_Source: Player's Handbook, p. 217_ [[PHB Ch 11 - Spells A-B#Barkskin|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -1037,7 +1037,7 @@ You touch a willing creature. Until the spell ends, the target's skin has a roug
 
 #### Beacon of Hope
 
-_Source: Player's Handbook, p. 217_ · [[PHB Ch 11 - Spells A-B#Beacon of Hope|Read in your book]]
+_Source: Player's Handbook, p. 217_ [[PHB Ch 11 - Spells A-B#Beacon of Hope|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -1055,7 +1055,7 @@ This spell bestows hope and vitality. Choose any number of creatures within rang
 
 #### Beast Bond
 
-_Source: Xanathar's Guide to Everything, p. 150_ · [[XGE Ch 3 - Spells A-M#Beast Bond|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 150_ [[XGE Ch 3 - Spells A-M#Beast Bond|· Read in your book]]
 
 *1st-level divination*
 
@@ -1073,7 +1073,7 @@ You establish a telepathic link with one beast you touch that is friendly to you
 
 #### Beast Sense
 
-_Source: Player's Handbook, p. 217_ · [[PHB Ch 11 - Spells A-B#Beast Sense|Read in your book]]
+_Source: Player's Handbook, p. 217_ [[PHB Ch 11 - Spells A-B#Beast Sense|· Read in your book]]
 
 *2nd-level divination (ritual)*
 
@@ -1093,7 +1093,7 @@ While perceiving through the beast's senses, you gain the benefits of any specia
 
 #### Bestow Curse
 
-_Source: Player's Handbook, p. 218_ · [[PHB Ch 11 - Spells A-B#Bestow Curse|Read in your book]]
+_Source: Player's Handbook, p. 218_ [[PHB Ch 11 - Spells A-B#Bestow Curse|· Read in your book]]
 
 *3rd-level necromancy*
 
@@ -1120,7 +1120,7 @@ A *remove curse* spell ends this effect. At the GM's option, you may choose an a
 
 #### Black Tentacles
 
-_Source: Player's Handbook, p. 238_ · Called *Evard's Black Tentacles* in the book · [[PHB Ch 11 - Spells D-E#Evard's Black Tentacles|Read in your book]]
+_Source: Player's Handbook, p. 238_ · Called *Evard's Black Tentacles* in the book [[PHB Ch 11 - Spells D-E#Evard's Black Tentacles|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -1142,7 +1142,7 @@ A creature restrained by the tentacles can use its action to make a Strength or 
 
 #### Blade Barrier
 
-_Source: Player's Handbook, p. 218_ · [[PHB Ch 11 - Spells A-B#Blade Barrier|Read in your book]]
+_Source: Player's Handbook, p. 218_ [[PHB Ch 11 - Spells A-B#Blade Barrier|· Read in your book]]
 
 *6th-level evocation*
 
@@ -1162,7 +1162,7 @@ When a creature enters the wall's area for the first time on a turn or starts it
 
 #### Blade of Disaster
 
-_Source: Tasha's Cauldron of Everything, p. 106_ · [[TCE Ch 3 - Spells#Blade of Disaster|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 106_ [[TCE Ch 3 - Spells#Blade of Disaster|· Read in your book]]
 
 *9th-level conjuration*
 
@@ -1184,7 +1184,7 @@ The blade can harmlessly pass through any barrier, including a wall of force.
 
 #### Blade Ward
 
-_Source: Player's Handbook, p. 218_ · [[PHB Ch 11 - Spells A-B#Blade Ward|Read in your book]]
+_Source: Player's Handbook, p. 218_ [[PHB Ch 11 - Spells A-B#Blade Ward|· Read in your book]]
 
 *Abjuration cantrip*
 
@@ -1202,7 +1202,7 @@ You extend your hand and trace a sigil of warding in the air. Until the end of y
 
 #### Bless
 
-_Source: Player's Handbook, p. 219_ · [[PHB Ch 11 - Spells A-B#Bless|Read in your book]]
+_Source: Player's Handbook, p. 219_ [[PHB Ch 11 - Spells A-B#Bless|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -1222,7 +1222,7 @@ You bless up to three creatures of your choice within range. Whenever a target m
 
 #### Blight
 
-_Source: Player's Handbook, p. 219_ · [[PHB Ch 11 - Spells A-B#Blight|Read in your book]]
+_Source: Player's Handbook, p. 219_ [[PHB Ch 11 - Spells A-B#Blight|· Read in your book]]
 
 *4th-level necromancy*
 
@@ -1246,7 +1246,7 @@ If you target a nonmagical plant that isn't a creature, such as a tree or shrub,
 
 #### Blinding Smite
 
-_Source: Player's Handbook, p. 219_ · [[PHB Ch 11 - Spells A-B#Blinding Smite|Read in your book]]
+_Source: Player's Handbook, p. 219_ [[PHB Ch 11 - Spells A-B#Blinding Smite|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -1266,7 +1266,7 @@ A creature blinded by this spell makes another Constitution saving throw at the 
 
 #### Blindness/Deafness
 
-_Source: Player's Handbook, p. 219_ · [[PHB Ch 11 - Spells A-B#Blindness/Deafness|Read in your book]]
+_Source: Player's Handbook, p. 219_ [[PHB Ch 11 - Spells A-B#Blindness/Deafness|· Read in your book]]
 
 *2nd-level necromancy*
 
@@ -1286,7 +1286,7 @@ You can blind or deafen a foe. Choose one creature that you can see within range
 
 #### Blink
 
-_Source: Player's Handbook, p. 219_ · [[PHB Ch 11 - Spells A-B#Blink|Read in your book]]
+_Source: Player's Handbook, p. 219_ [[PHB Ch 11 - Spells A-B#Blink|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -1306,7 +1306,7 @@ While on the Ethereal Plane, you can see and hear the plane you originated from,
 
 #### Blur
 
-_Source: Player's Handbook, p. 219_ · [[PHB Ch 11 - Spells A-B#Blur|Read in your book]]
+_Source: Player's Handbook, p. 219_ [[PHB Ch 11 - Spells A-B#Blur|· Read in your book]]
 
 *2nd-level illusion*
 
@@ -1324,7 +1324,7 @@ Your body becomes blurred, shifting and wavering to all who can see you. For the
 
 #### Bones of the Earth
 
-_Source: Xanathar's Guide to Everything, p. 150_ · [[XGE Ch 3 - Spells A-M#Bones of the Earth|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 150_ [[XGE Ch 3 - Spells A-M#Bones of the Earth|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -1348,7 +1348,7 @@ If a pillar is prevented from reaching its full height because of a ceiling or o
 
 #### Booming Blade
 
-_Source: Tasha's Cauldron of Everything, p. 106_ · [[TCE Ch 3 - Spells#Booming Blade|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 106_ [[TCE Ch 3 - Spells#Booming Blade|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -1368,7 +1368,7 @@ This spell's damage increases when you reach certain levels. At 5th level, the m
 
 #### Branding Smite
 
-_Source: Player's Handbook, p. 219_ · [[PHB Ch 11 - Spells A-B#Branding Smite|Read in your book]]
+_Source: Player's Handbook, p. 219_ [[PHB Ch 11 - Spells A-B#Branding Smite|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -1388,7 +1388,7 @@ The next time you hit a creature with a weapon attack before this spell ends, th
 
 #### Burning Hands
 
-_Source: Player's Handbook, p. 220_ · [[PHB Ch 11 - Spells A-B#Burning Hands|Read in your book]]
+_Source: Player's Handbook, p. 220_ [[PHB Ch 11 - Spells A-B#Burning Hands|· Read in your book]]
 
 *1st-level evocation*
 
@@ -1410,7 +1410,7 @@ The fire ignites any flammable objects in the area that aren't being worn or car
 
 #### Call Lightning
 
-_Source: Player's Handbook, p. 220_ · [[PHB Ch 11 - Spells C#Call Lightning|Read in your book]]
+_Source: Player's Handbook, p. 220_ [[PHB Ch 11 - Spells C#Call Lightning|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -1434,7 +1434,7 @@ If you are outdoors in stormy conditions when you cast this spell, the spell giv
 
 #### Calm Emotions
 
-_Source: Player's Handbook, p. 221_ · [[PHB Ch 11 - Spells C#Calm Emotions|Read in your book]]
+_Source: Player's Handbook, p. 221_ [[PHB Ch 11 - Spells C#Calm Emotions|· Read in your book]]
 
 *2nd-level enchantment*
 
@@ -1456,7 +1456,7 @@ Alternatively, you can make a target indifferent about creatures of your choice 
 
 #### Catapult
 
-_Source: Xanathar's Guide to Everything, p. 150_ · [[XGE Ch 3 - Spells A-M#Catapult|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 150_ [[XGE Ch 3 - Spells A-M#Catapult|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -1476,7 +1476,7 @@ Choose one object weighing 1 to 5 pounds within range that isn't being worn or c
 
 #### Catnap
 
-_Source: Xanathar's Guide to Everything, p. 151_ · [[XGE Ch 3 - Spells A-M#Catnap|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 151_ [[XGE Ch 3 - Spells A-M#Catnap|· Read in your book]]
 
 *3rd-level enchantment*
 
@@ -1496,7 +1496,7 @@ You make a calming gesture, and up to three willing creatures of your choice tha
 
 #### Cause Fear
 
-_Source: Xanathar's Guide to Everything, p. 151_ · [[XGE Ch 3 - Spells A-M#Cause Fear|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 151_ [[XGE Ch 3 - Spells A-M#Cause Fear|· Read in your book]]
 
 *1st-level necromancy*
 
@@ -1516,7 +1516,7 @@ You awaken the sense of mortality in one creature you can see within range. A co
 
 #### Ceremony
 
-_Source: Xanathar's Guide to Everything, p. 151_ · [[XGE Ch 3 - Spells A-M#Ceremony|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 151_ [[XGE Ch 3 - Spells A-M#Ceremony|· Read in your book]]
 
 *1st-level abjuration (ritual)*
 
@@ -1546,7 +1546,7 @@ You perform a special religious ceremony that is infused with magic. When you ca
 
 #### Chain Lightning
 
-_Source: Player's Handbook, p. 221_ · [[PHB Ch 11 - Spells C#Chain Lightning|Read in your book]]
+_Source: Player's Handbook, p. 221_ [[PHB Ch 11 - Spells C#Chain Lightning|· Read in your book]]
 
 *6th-level evocation*
 
@@ -1568,7 +1568,7 @@ A target must make a Dexterity saving throw. The target takes 10d8 lightning dam
 
 #### Chaos Bolt
 
-_Source: Xanathar's Guide to Everything, p. 151_ · [[XGE Ch 3 - Spells A-M#Chaos Bolt|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 151_ [[XGE Ch 3 - Spells A-M#Chaos Bolt|· Read in your book]]
 
 *1st-level evocation*
 
@@ -1592,7 +1592,7 @@ A creature can be targeted only once by each casting of this spell.
 
 #### Charm Monster
 
-_Source: Xanathar's Guide to Everything, p. 151_ · [[XGE Ch 3 - Spells A-M#Charm Monster|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 151_ [[XGE Ch 3 - Spells A-M#Charm Monster|· Read in your book]]
 
 *4th-level enchantment*
 
@@ -1612,7 +1612,7 @@ You attempt to charm a creature you can see within range. It must make a Wisdom 
 
 #### Charm Person
 
-_Source: Player's Handbook, p. 221_ · [[PHB Ch 11 - Spells C#Charm Person|Read in your book]]
+_Source: Player's Handbook, p. 221_ [[PHB Ch 11 - Spells C#Charm Person|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -1632,7 +1632,7 @@ You attempt to charm a humanoid you can see within range. It must make a Wisdom 
 
 #### Chill Touch
 
-_Source: Player's Handbook, p. 221_ · [[PHB Ch 11 - Spells C#Chill Touch|Read in your book]]
+_Source: Player's Handbook, p. 221_ [[PHB Ch 11 - Spells C#Chill Touch|· Read in your book]]
 
 *Necromancy cantrip*
 
@@ -1654,7 +1654,7 @@ This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level 
 
 #### Chromatic Orb
 
-_Source: Player's Handbook, p. 221_ · [[PHB Ch 11 - Spells C#Chromatic Orb|Read in your book]]
+_Source: Player's Handbook, p. 221_ [[PHB Ch 11 - Spells C#Chromatic Orb|· Read in your book]]
 
 *1st-level evocation*
 
@@ -1674,7 +1674,7 @@ You hurl a 4-inch-diameter sphere of energy at a creature that you can see withi
 
 #### Circle of Death
 
-_Source: Player's Handbook, p. 221_ · [[PHB Ch 11 - Spells C#Circle of Death|Read in your book]]
+_Source: Player's Handbook, p. 221_ [[PHB Ch 11 - Spells C#Circle of Death|· Read in your book]]
 
 *6th-level necromancy*
 
@@ -1694,7 +1694,7 @@ A sphere of negative energy ripples out in a 60-foot radius sphere from a point 
 
 #### Circle of Power
 
-_Source: Player's Handbook, p. 221_ · [[PHB Ch 11 - Spells C#Circle of Power|Read in your book]]
+_Source: Player's Handbook, p. 221_ [[PHB Ch 11 - Spells C#Circle of Power|· Read in your book]]
 
 *5th-level abjuration*
 
@@ -1712,7 +1712,7 @@ Divine energy radiates from you, distorting and diffusing magical energy within 
 
 #### Clairvoyance
 
-_Source: Player's Handbook, p. 222_ · [[PHB Ch 11 - Spells C#Clairvoyance|Read in your book]]
+_Source: Player's Handbook, p. 222_ [[PHB Ch 11 - Spells C#Clairvoyance|· Read in your book]]
 
 *3rd-level divination*
 
@@ -1734,7 +1734,7 @@ A creature that can see the sensor (such as a creature benefiting from *see invi
 
 #### Clone
 
-_Source: Player's Handbook, p. 222_ · [[PHB Ch 11 - Spells C#Clone|Read in your book]]
+_Source: Player's Handbook, p. 222_ [[PHB Ch 11 - Spells C#Clone|· Read in your book]]
 
 *8th-level necromancy*
 
@@ -1756,7 +1756,7 @@ The clone is physically identical to the original and has the same personality, 
 
 #### Cloud of Daggers
 
-_Source: Player's Handbook, p. 222_ · [[PHB Ch 11 - Spells C#Cloud of Daggers|Read in your book]]
+_Source: Player's Handbook, p. 222_ [[PHB Ch 11 - Spells C#Cloud of Daggers|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -1776,7 +1776,7 @@ You fill the air with spinning daggers in a cube 5 feet on each side, centered o
 
 #### Cloudkill
 
-_Source: Player's Handbook, p. 222_ · [[PHB Ch 11 - Spells C#Cloudkill|Read in your book]]
+_Source: Player's Handbook, p. 222_ [[PHB Ch 11 - Spells C#Cloudkill|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -1800,7 +1800,7 @@ The fog moves 10 feet away from you at the start of each of your turns, rolling 
 
 #### Color Spray
 
-_Source: Player's Handbook, p. 222_ · [[PHB Ch 11 - Spells C#Color Spray|Read in your book]]
+_Source: Player's Handbook, p. 222_ [[PHB Ch 11 - Spells C#Color Spray|· Read in your book]]
 
 *1st-level illusion*
 
@@ -1822,7 +1822,7 @@ Starting with the creature that has the lowest current hit points, each creature
 
 #### Command
 
-_Source: Player's Handbook, p. 223_ · [[PHB Ch 11 - Spells C#Command|Read in your book]]
+_Source: Player's Handbook, p. 223_ [[PHB Ch 11 - Spells C#Command|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -1856,7 +1856,7 @@ A flying creature stays aloft, provided that it is able to do so. If it must mov
 
 #### Commune
 
-_Source: Player's Handbook, p. 223_ · [[PHB Ch 11 - Spells C#Commune|Read in your book]]
+_Source: Player's Handbook, p. 223_ [[PHB Ch 11 - Spells C#Commune|· Read in your book]]
 
 *5th-level divination (ritual)*
 
@@ -1878,7 +1878,7 @@ If you cast the spell two or more times before finishing your next long rest, th
 
 #### Commune with Nature
 
-_Source: Player's Handbook, p. 224_ · [[PHB Ch 11 - Spells C#Commune with Nature|Read in your book]]
+_Source: Player's Handbook, p. 224_ [[PHB Ch 11 - Spells C#Commune with Nature|· Read in your book]]
 
 *5th-level divination (ritual)*
 
@@ -1906,7 +1906,7 @@ For example, you could determine the location of powerful undead in the area, th
 
 #### Compelled Duel
 
-_Source: Player's Handbook, p. 224_ · [[PHB Ch 11 - Spells C#Compelled Duel|Read in your book]]
+_Source: Player's Handbook, p. 224_ [[PHB Ch 11 - Spells C#Compelled Duel|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -1926,7 +1926,7 @@ The spell ends if you attack any other creature, if you cast a spell that target
 
 #### Comprehend Languages
 
-_Source: Player's Handbook, p. 224_ · [[PHB Ch 11 - Spells C#Comprehend Languages|Read in your book]]
+_Source: Player's Handbook, p. 224_ [[PHB Ch 11 - Spells C#Comprehend Languages|· Read in your book]]
 
 *1st-level divination (ritual)*
 
@@ -1946,7 +1946,7 @@ This spell doesn't decode secret messages in a text or a glyph, such as an arcan
 
 #### Compulsion
 
-_Source: Player's Handbook, p. 224_ · [[PHB Ch 11 - Spells C#Compulsion|Read in your book]]
+_Source: Player's Handbook, p. 224_ [[PHB Ch 11 - Spells C#Compulsion|· Read in your book]]
 
 *4th-level enchantment*
 
@@ -1966,7 +1966,7 @@ A target isn't compelled to move into an obviously  deadly hazard, such
 
 #### Cone of Cold
 
-_Source: Player's Handbook, p. 224_ · [[PHB Ch 11 - Spells C#Cone of Cold|Read in your book]]
+_Source: Player's Handbook, p. 224_ [[PHB Ch 11 - Spells C#Cone of Cold|· Read in your book]]
 
 *5th-level evocation*
 
@@ -1988,7 +1988,7 @@ A creature killed by this spell becomes a frozen statue until it thaws.
 
 #### Confusion
 
-_Source: Player's Handbook, p. 224_ · [[PHB Ch 11 - Spells C#Confusion|Read in your book]]
+_Source: Player's Handbook, p. 224_ [[PHB Ch 11 - Spells C#Confusion|· Read in your book]]
 
 *4th-level enchantment*
 
@@ -2022,7 +2022,7 @@ At the end of each of its turns, an affected target can make a Wisdom saving thr
 
 #### Conjure Animals
 
-_Source: Player's Handbook, p. 225_ · [[PHB Ch 11 - Spells C#Conjure Animals|Read in your book]]
+_Source: Player's Handbook, p. 225_ [[PHB Ch 11 - Spells C#Conjure Animals|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -2053,7 +2053,7 @@ The GM has the creatures' statistics.
 
 #### Conjure Barrage
 
-_Source: Player's Handbook, p. 225_ · [[PHB Ch 11 - Spells C#Conjure Barrage|Read in your book]]
+_Source: Player's Handbook, p. 225_ [[PHB Ch 11 - Spells C#Conjure Barrage|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -2071,7 +2071,7 @@ You throw a nonmagical weapon or fire a piece of nonmagical ammunition into the 
 
 #### Conjure Celestial
 
-_Source: Player's Handbook, p. 225_ · [[PHB Ch 11 - Spells C#Conjure Celestial|Read in your book]]
+_Source: Player's Handbook, p. 225_ [[PHB Ch 11 - Spells C#Conjure Celestial|· Read in your book]]
 
 *7th-level conjuration*
 
@@ -2095,7 +2095,7 @@ The GM has the celestial's statistics.
 
 #### Conjure Elemental
 
-_Source: Player's Handbook, p. 225_ · [[PHB Ch 11 - Spells C#Conjure Elemental|Read in your book]]
+_Source: Player's Handbook, p. 225_ [[PHB Ch 11 - Spells C#Conjure Elemental|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -2121,7 +2121,7 @@ The GM has the elemental's statistics.
 
 #### Conjure Fey
 
-_Source: Player's Handbook, p. 226_ · [[PHB Ch 11 - Spells C#Conjure Fey|Read in your book]]
+_Source: Player's Handbook, p. 226_ [[PHB Ch 11 - Spells C#Conjure Fey|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -2147,7 +2147,7 @@ The GM has the fey creature's statistics.
 
 #### Conjure Minor Elementals
 
-_Source: Player's Handbook, p. 226_ · [[PHB Ch 11 - Spells C#Conjure Minor Elementals|Read in your book]]
+_Source: Player's Handbook, p. 226_ [[PHB Ch 11 - Spells C#Conjure Minor Elementals|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -2178,7 +2178,7 @@ The GM has the creatures' statistics.
 
 #### Conjure Volley
 
-_Source: Player's Handbook, p. 226_ · [[PHB Ch 11 - Spells C#Conjure Volley|Read in your book]]
+_Source: Player's Handbook, p. 226_ [[PHB Ch 11 - Spells C#Conjure Volley|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -2196,7 +2196,7 @@ You fire a piece of nonmagical ammunition from a ranged weapon or throw a nonmag
 
 #### Conjure Woodland Beings
 
-_Source: Player's Handbook, p. 226_ · [[PHB Ch 11 - Spells C#Conjure Woodland Beings|Read in your book]]
+_Source: Player's Handbook, p. 226_ [[PHB Ch 11 - Spells C#Conjure Woodland Beings|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -2227,7 +2227,7 @@ The GM has the creatures' statistics.
 
 #### Contact Other Plane
 
-_Source: Player's Handbook, p. 226_ · [[PHB Ch 11 - Spells C#Contact Other Plane|Read in your book]]
+_Source: Player's Handbook, p. 226_ [[PHB Ch 11 - Spells C#Contact Other Plane|· Read in your book]]
 
 *5th-level divination (ritual)*
 
@@ -2247,7 +2247,7 @@ On a successful save, you can ask the entity up to five questions. You must ask 
 
 #### Contagion
 
-_Source: Player's Handbook, p. 227_ · [[PHB Ch 11 - Spells C#Contagion|Read in your book]]
+_Source: Player's Handbook, p. 227_ [[PHB Ch 11 - Spells C#Contagion|· Read in your book]]
 
 *5th-level necromancy*
 
@@ -2280,7 +2280,7 @@ Since this spell induces a natural disease in its target, any effect that remove
 
 #### Contingency
 
-_Source: Player's Handbook, p. 227_ · [[PHB Ch 11 - Spells C#Contingency|Read in your book]]
+_Source: Player's Handbook, p. 227_ [[PHB Ch 11 - Spells C#Contingency|· Read in your book]]
 
 *6th-level evocation*
 
@@ -2302,7 +2302,7 @@ The contingent spell takes effect only on you, even if it can normally target ot
 
 #### Continual Flame
 
-_Source: Player's Handbook, p. 227_ · [[PHB Ch 11 - Spells C#Continual Flame|Read in your book]]
+_Source: Player's Handbook, p. 227_ [[PHB Ch 11 - Spells C#Continual Flame|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -2320,7 +2320,7 @@ A flame, equivalent in brightness to a torch, springs forth from an object that 
 
 #### Control Flames
 
-_Source: Xanathar's Guide to Everything, p. 152_ · [[XGE Ch 3 - Spells A-M#Control Flames|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 152_ [[XGE Ch 3 - Spells A-M#Control Flames|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -2350,7 +2350,7 @@ If you cast this spell multiple times, you can have up to three non-instantaneou
 
 #### Control Water
 
-_Source: Player's Handbook, p. 227_ · [[PHB Ch 11 - Spells C#Control Water|Read in your book]]
+_Source: Player's Handbook, p. 227_ [[PHB Ch 11 - Spells C#Control Water|· Read in your book]]
 
 *4th-level transmutation*
 
@@ -2384,7 +2384,7 @@ The first time each turn that an object enters the vortex, the object takes 2d8 
 
 #### Control Weather
 
-_Source: Player's Handbook, p. 228_ · [[PHB Ch 11 - Spells C#Control Weather|Read in your book]]
+_Source: Player's Handbook, p. 228_ [[PHB Ch 11 - Spells C#Control Weather|· Read in your book]]
 
 *8th-level transmutation*
 
@@ -2440,7 +2440,7 @@ When you change the weather conditions, find a current condition on the followin
 
 #### Control Winds
 
-_Source: Xanathar's Guide to Everything, p. 152_ · [[XGE Ch 3 - Spells A-M#Control Winds|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 152_ [[XGE Ch 3 - Spells A-M#Control Winds|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -2464,7 +2464,7 @@ You take control of the air in a 100-foot cube that you can see within range. Ch
 
 #### Cordon of Arrows
 
-_Source: Player's Handbook, p. 228_ · [[PHB Ch 11 - Spells C#Cordon of Arrows|Read in your book]]
+_Source: Player's Handbook, p. 228_ [[PHB Ch 11 - Spells C#Cordon of Arrows|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -2486,7 +2486,7 @@ When you cast this spell, you can designate any creatures you choose, and the sp
 
 #### Counterspell
 
-_Source: Player's Handbook, p. 228_ · [[PHB Ch 11 - Spells C#Counterspell|Read in your book]]
+_Source: Player's Handbook, p. 228_ [[PHB Ch 11 - Spells C#Counterspell|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -2506,7 +2506,7 @@ You attempt to interrupt a creature in the process of casting a spell. If the cr
 
 #### Create Bonfire
 
-_Source: Xanathar's Guide to Everything, p. 152_ · [[XGE Ch 3 - Spells A-M#Create Bonfire|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 152_ [[XGE Ch 3 - Spells A-M#Create Bonfire|· Read in your book]]
 
 *Conjuration cantrip*
 
@@ -2528,7 +2528,7 @@ The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (
 
 #### Create Food and Water
 
-_Source: Player's Handbook, p. 229_ · [[PHB Ch 11 - Spells C#Create Food and Water|Read in your book]]
+_Source: Player's Handbook, p. 229_ [[PHB Ch 11 - Spells C#Create Food and Water|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -2546,7 +2546,7 @@ You create 45 pounds of food and 30 gallons of water on the ground or in contain
 
 #### Create Homunculus
 
-_Source: Xanathar's Guide to Everything, p. 152_ · [[XGE Ch 3 - Spells A-M#Create Homunculus|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 152_ [[XGE Ch 3 - Spells A-M#Create Homunculus|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -2568,7 +2568,7 @@ You can have only one homunculus at a time. If you cast this spell while your ho
 
 #### Create or Destroy Water
 
-_Source: Player's Handbook, p. 229_ · [[PHB Ch 11 - Spells C#Create or Destroy Water|Read in your book]]
+_Source: Player's Handbook, p. 229_ [[PHB Ch 11 - Spells C#Create or Destroy Water|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -2592,7 +2592,7 @@ You either create or destroy water.
 
 #### Create Undead
 
-_Source: Player's Handbook, p. 229_ · [[PHB Ch 11 - Spells C#Create Undead|Read in your book]]
+_Source: Player's Handbook, p. 229_ [[PHB Ch 11 - Spells C#Create Undead|· Read in your book]]
 
 *6th-level necromancy*
 
@@ -2616,7 +2616,7 @@ The creature is under your control for 24 hours, after which it stops obeying an
 
 #### Creation
 
-_Source: Player's Handbook, p. 229_ · [[PHB Ch 11 - Spells C#Creation|Read in your book]]
+_Source: Player's Handbook, p. 229_ [[PHB Ch 11 - Spells C#Creation|· Read in your book]]
 
 *5th-level illusion*
 
@@ -2651,7 +2651,7 @@ Using any material created by this spell as another spell's material component c
 
 #### Crown of Madness
 
-_Source: Player's Handbook, p. 229_ · [[PHB Ch 11 - Spells C#Crown of Madness|Read in your book]]
+_Source: Player's Handbook, p. 229_ [[PHB Ch 11 - Spells C#Crown of Madness|· Read in your book]]
 
 *2nd-level enchantment*
 
@@ -2671,7 +2671,7 @@ The charmed target must use its action before moving on each of its turns to mak
 
 #### Crown of Stars
 
-_Source: Xanathar's Guide to Everything, p. 152_ · [[XGE Ch 3 - Spells A-M#Crown of Stars|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 152_ [[XGE Ch 3 - Spells A-M#Crown of Stars|· Read in your book]]
 
 *7th-level evocation*
 
@@ -2693,7 +2693,7 @@ If you have four or more motes remaining, they shed bright light in a 30-foot ra
 
 #### Crusader's Mantle
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells C#Crusader's Mantle|Read in your book]]
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells C#Crusader's Mantle|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -2711,7 +2711,7 @@ Holy power radiates from you in an aura with a 30-foot radius, awakening boldnes
 
 #### Cure Wounds
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells C#Cure Wounds|Read in your book]]
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells C#Cure Wounds|· Read in your book]]
 
 *1st-level evocation*
 
@@ -2731,7 +2731,7 @@ A creature you touch regains a number of hit points equal to 1d8 + your spellcas
 
 #### Dancing Lights
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells D-E#Dancing Lights|Read in your book]]
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells D-E#Dancing Lights|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -2751,7 +2751,7 @@ As a bonus action on your turn, you can move the lights up to 60 feet to a new s
 
 #### Danse Macabre
 
-_Source: Xanathar's Guide to Everything, p. 153_ · [[XGE Ch 3 - Spells A-M#Danse Macabre|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 153_ [[XGE Ch 3 - Spells A-M#Danse Macabre|· Read in your book]]
 
 *5th-level necromancy*
 
@@ -2775,7 +2775,7 @@ The creatures are under your control until the spell ends, after which they beco
 
 #### Darkness
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells D-E#Darkness|Read in your book]]
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells D-E#Darkness|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -2797,7 +2797,7 @@ If any of this spell's area overlaps with an area of light created by a spell of
 
 #### Darkvision
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells D-E#Darkness|Read in your book]] (just after Darkness)
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells D-E#Darkness|· Read in your book]] (just after Darkness)
 
 *2nd-level transmutation*
 
@@ -2815,7 +2815,7 @@ You touch a willing creature to grant it the ability to see in the dark. For the
 
 #### Dawn
 
-_Source: Xanathar's Guide to Everything, p. 153_ · [[XGE Ch 3 - Spells A-M#Dawn|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 153_ [[XGE Ch 3 - Spells A-M#Dawn|· Read in your book]]
 
 *5th-level evocation*
 
@@ -2837,7 +2837,7 @@ If you're within 60 feet of the cylinder, you can move it up to 60 feet as a bon
 
 #### Daylight
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells D-E#Daylight|Read in your book]]
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells D-E#Daylight|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -2859,7 +2859,7 @@ If any of this spell's area overlaps with an area of darkness created by a spell
 
 #### Death Ward
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells D-E#Death Ward|Read in your book]]
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells D-E#Death Ward|· Read in your book]]
 
 *4th-level abjuration*
 
@@ -2881,7 +2881,7 @@ If the spell is still in effect when the target is subjected to an effect that w
 
 #### Delayed Blast Fireball
 
-_Source: Player's Handbook, p. 230_ · [[PHB Ch 11 - Spells D-E#Delayed Blast Fireball|Read in your book]]
+_Source: Player's Handbook, p. 230_ [[PHB Ch 11 - Spells D-E#Delayed Blast Fireball|· Read in your book]]
 
 *7th-level evocation*
 
@@ -2907,7 +2907,7 @@ The fire damages objects in the area and ignites flammable objects that aren't b
 
 #### Demiplane
 
-_Source: Player's Handbook, p. 231_ · [[PHB Ch 11 - Spells D-E#Demiplane|Read in your book]]
+_Source: Player's Handbook, p. 231_ [[PHB Ch 11 - Spells D-E#Demiplane|· Read in your book]]
 
 *8th-level conjuration*
 
@@ -2927,7 +2927,7 @@ Each time you cast this spell, you can create a new demiplane, or have the shado
 
 #### Destructive Wave
 
-_Source: Player's Handbook, p. 231_ · [[PHB Ch 11 - Spells D-E#Destructive Wave|Read in your book]]
+_Source: Player's Handbook, p. 231_ [[PHB Ch 11 - Spells D-E#Destructive Wave|· Read in your book]]
 
 *5th-level evocation*
 
@@ -2945,7 +2945,7 @@ You strike the ground, creating a burst of divine energy that ripples outward fr
 
 #### Detect Evil and Good
 
-_Source: Player's Handbook, p. 231_ · [[PHB Ch 11 - Spells D-E#Detect Evil and Gooo|Read in your book]]
+_Source: Player's Handbook, p. 231_ [[PHB Ch 11 - Spells D-E#Detect Evil and Gooo|· Read in your book]]
 
 *1st-level divination*
 
@@ -2965,7 +2965,7 @@ The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 i
 
 #### Detect Magic
 
-_Source: Player's Handbook, p. 231_ · [[PHB Ch 11 - Spells D-E#Detect Magic|Read in your book]]
+_Source: Player's Handbook, p. 231_ [[PHB Ch 11 - Spells D-E#Detect Magic|· Read in your book]]
 
 *1st-level divination (ritual)*
 
@@ -2985,7 +2985,7 @@ The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 i
 
 #### Detect Poison and Disease
 
-_Source: Player's Handbook, p. 231_ · [[PHB Ch 11 - Spells D-E#Detect Poison and Disease|Read in your book]]
+_Source: Player's Handbook, p. 231_ [[PHB Ch 11 - Spells D-E#Detect Poison and Disease|· Read in your book]]
 
 *1st-level divination (ritual)*
 
@@ -3005,7 +3005,7 @@ The spell can penetrate most barriers, but it is blocked by 1 foot of stone, 1 i
 
 #### Detect Thoughts
 
-_Source: Player's Handbook, p. 231_ · [[PHB Ch 11 - Spells D-E#Detect Thoughts|Read in your book]]
+_Source: Player's Handbook, p. 231_ [[PHB Ch 11 - Spells D-E#Detect Thoughts|· Read in your book]]
 
 *2nd-level divination*
 
@@ -3031,7 +3031,7 @@ Once you detect the presence of a creature in this way, you can read its thought
 
 #### Dimension Door
 
-_Source: Player's Handbook, p. 233_ · [[PHB Ch 11 - Spells D-E#Dimension Door|Read in your book]]
+_Source: Player's Handbook, p. 233_ [[PHB Ch 11 - Spells D-E#Dimension Door|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -3053,7 +3053,7 @@ If you would arrive in a place already occupied by an object or a creature, you 
 
 #### Disguise Self
 
-_Source: Player's Handbook, p. 233_ · [[PHB Ch 11 - Spells D-E#Disguise Self|Read in your book]]
+_Source: Player's Handbook, p. 233_ [[PHB Ch 11 - Spells D-E#Disguise Self|· Read in your book]]
 
 *1st-level illusion*
 
@@ -3075,7 +3075,7 @@ To discern that you are disguised, a creature can use its action to inspect your
 
 #### Disintegrate
 
-_Source: Player's Handbook, p. 233_ · [[PHB Ch 11 - Spells D-E#Disintegrate|Read in your book]]
+_Source: Player's Handbook, p. 233_ [[PHB Ch 11 - Spells D-E#Disintegrate|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -3101,7 +3101,7 @@ This spell automatically disintegrates a Large or smaller nonmagical object or a
 
 #### Dispel Evil and Good
 
-_Source: Player's Handbook, p. 233_ · [[PHB Ch 11 - Spells D-E#Dispel Evil and Good|Read in your book]]
+_Source: Player's Handbook, p. 233_ [[PHB Ch 11 - Spells D-E#Dispel Evil and Good|· Read in your book]]
 
 *5th-level abjuration*
 
@@ -3125,7 +3125,7 @@ You can end the spell early by using either of the following special functions.
 
 #### Dispel Magic
 
-_Source: Player's Handbook, p. 234_ · [[PHB Ch 11 - Spells D-E#Dispel Magic|Read in your book]]
+_Source: Player's Handbook, p. 234_ [[PHB Ch 11 - Spells D-E#Dispel Magic|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -3145,7 +3145,7 @@ Choose one creature, object, or magical effect within range. Any spell of 3rd le
 
 #### Dissonant Whispers
 
-_Source: Player's Handbook, p. 234_ · [[PHB Ch 11 - Spells D-E#Dissonant Whispers|Read in your book]]
+_Source: Player's Handbook, p. 234_ [[PHB Ch 11 - Spells D-E#Dissonant Whispers|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -3165,7 +3165,7 @@ You whisper a discordant melody that only one creature of your choice within ran
 
 #### Divination
 
-_Source: Player's Handbook, p. 234_ · [[PHB Ch 11 - Spells D-E#Divination|Read in your book]]
+_Source: Player's Handbook, p. 234_ [[PHB Ch 11 - Spells D-E#Divination|· Read in your book]]
 
 *4th-level divination (ritual)*
 
@@ -3187,7 +3187,7 @@ If you cast the spell two or more times before finishing your next long rest, th
 
 #### Divine Favor
 
-_Source: Player's Handbook, p. 234_ · [[PHB Ch 11 - Spells D-E#Divine Favor|Read in your book]]
+_Source: Player's Handbook, p. 234_ [[PHB Ch 11 - Spells D-E#Divine Favor|· Read in your book]]
 
 *1st-level evocation*
 
@@ -3205,7 +3205,7 @@ Your prayer empowers you with divine radiance. Until the spell ends, your weapon
 
 #### Divine Word
 
-_Source: Player's Handbook, p. 234_ · [[PHB Ch 11 - Spells D-E#Divine Word|Read in your book]]
+_Source: Player's Handbook, p. 234_ [[PHB Ch 11 - Spells D-E#Divine Word|· Read in your book]]
 
 *7th-level evocation*
 
@@ -3228,7 +3228,7 @@ You utter a divine word, imbued with the power that shaped the world at the dawn
 
 #### Dominate Beast
 
-_Source: Player's Handbook, p. 234_ · [[PHB Ch 11 - Spells D-E#Dominate Beast|Read in your book]]
+_Source: Player's Handbook, p. 234_ [[PHB Ch 11 - Spells D-E#Dominate Beast|· Read in your book]]
 
 *4th-level enchantment*
 
@@ -3254,7 +3254,7 @@ Each time the target takes damage, it makes a new Wisdom saving throw against th
 
 #### Dominate Monster
 
-_Source: Player's Handbook, p. 235_ · [[PHB Ch 11 - Spells D-E#Dominate Monster|Read in your book]]
+_Source: Player's Handbook, p. 235_ [[PHB Ch 11 - Spells D-E#Dominate Monster|· Read in your book]]
 
 *8th-level enchantment*
 
@@ -3280,7 +3280,7 @@ Each time the target takes damage, it makes a new Wisdom saving throw against th
 
 #### Dominate Person
 
-_Source: Player's Handbook, p. 235_ · [[PHB Ch 11 - Spells D-E#Dominate Person|Read in your book]]
+_Source: Player's Handbook, p. 235_ [[PHB Ch 11 - Spells D-E#Dominate Person|· Read in your book]]
 
 *5th-level enchantment*
 
@@ -3306,7 +3306,7 @@ Each time the target takes damage, it makes a new Wisdom saving throw against th
 
 #### Draconic Transformation
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 2 - Spells#Draconic Transformation|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 2 - Spells#Draconic Transformation|· Read in your book]]
 
 *7th-level transmutation*
 
@@ -3330,7 +3330,7 @@ With a roar, you draw on the magic of dragons to transform yourself, taking on d
 
 #### Dragon's Breath
 
-_Source: Xanathar's Guide to Everything, p. 154_ · [[XGE Ch 3 - Spells A-M#Dragon's Breath|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 154_ [[XGE Ch 3 - Spells A-M#Dragon's Breath|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -3350,7 +3350,7 @@ You touch one willing creature and imbue it with the power to spew magical energ
 
 #### Dream
 
-_Source: Player's Handbook, p. 236_ · [[PHB Ch 11 - Spells D-E#Dream|Read in your book]]
+_Source: Player's Handbook, p. 236_ [[PHB Ch 11 - Spells D-E#Dream|· Read in your book]]
 
 *5th-level illusion*
 
@@ -3374,7 +3374,7 @@ If you have a body part, lock of hair, clipping from a nail, or similar portion 
 
 #### Dream of the Blue Veil
 
-_Source: Tasha's Cauldron of Everything, p. 106_ · [[TCE Ch 3 - Spells#Dream of the Blue Veil|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 106_ [[TCE Ch 3 - Spells#Dream of the Blue Veil|· Read in your book]]
 
 *7th-level conjuration*
 
@@ -3396,7 +3396,7 @@ The spell ends early on a creature if that creature takes any damage, and the cr
 
 #### Druid Grove
 
-_Source: Xanathar's Guide to Everything, p. 154_ · [[XGE Ch 3 - Spells A-M#Druid Grove|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 154_ [[XGE Ch 3 - Spells A-M#Druid Grove|· Read in your book]]
 
 *6th-level abjuration*
 
@@ -3428,7 +3428,7 @@ The entire warded area radiates magic. A dispel magic cast on the area, if succe
 
 #### Druidcraft
 
-_Source: Player's Handbook, p. 236_ · [[PHB Ch 11 - Spells D-E#Druidcraft|Read in your book]]
+_Source: Player's Handbook, p. 236_ [[PHB Ch 11 - Spells D-E#Druidcraft|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -3451,7 +3451,7 @@ Whispering to the spirits of nature, you create one of the following effects wit
 
 #### Dust Devil
 
-_Source: Xanathar's Guide to Everything, p. 154_ · [[XGE Ch 3 - Spells A-M#Dust Devil|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 154_ [[XGE Ch 3 - Spells A-M#Dust Devil|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -3475,7 +3475,7 @@ As a bonus action, you can move the dust devil up to 30 feet in any direction. I
 
 #### Earth Tremor
 
-_Source: Xanathar's Guide to Everything, p. 155_ · [[XGE Ch 3 - Spells A-M#Earth Tremor|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 155_ [[XGE Ch 3 - Spells A-M#Earth Tremor|· Read in your book]]
 
 *1st-level evocation*
 
@@ -3495,7 +3495,7 @@ You cause a tremor in the ground within range. Each creature other than you in t
 
 #### Earthbind
 
-_Source: Xanathar's Guide to Everything, p. 154_ · [[XGE Ch 3 - Spells A-M#Earthbind|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 154_ [[XGE Ch 3 - Spells A-M#Earthbind|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -3513,7 +3513,7 @@ Choose one creature you can see within range. Yellow strips of magical energy lo
 
 #### Earthquake
 
-_Source: Player's Handbook, p. 236_ · [[PHB Ch 11 - Spells D-E#Earthquake|Read in your book]]
+_Source: Player's Handbook, p. 236_ [[PHB Ch 11 - Spells D-E#Earthquake|· Read in your book]]
 
 *8th-level evocation*
 
@@ -3545,7 +3545,7 @@ A fissure that opens beneath a structure causes it to automatically collapse (se
 
 #### Eldritch Blast
 
-_Source: Player's Handbook, p. 237_ · [[PHB Ch 11 - Spells D-E#Eldritch Blast|Read in your book]]
+_Source: Player's Handbook, p. 237_ [[PHB Ch 11 - Spells D-E#Eldritch Blast|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -3565,7 +3565,7 @@ The spell creates more than one beam when you reach higher levels: two 
 
 #### Elemental Bane
 
-_Source: Xanathar's Guide to Everything, p. 155_ · [[XGE Ch 3 - Spells A-M#Elemental Bane|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 155_ [[XGE Ch 3 - Spells A-M#Elemental Bane|· Read in your book]]
 
 *4th-level transmutation*
 
@@ -3585,7 +3585,7 @@ Choose one creature you can see within range, and choose one of the following da
 
 #### Elemental Weapon
 
-_Source: Player's Handbook, p. 237_ · [[PHB Ch 11 - Spells D-E#Elemental Weapon|Read in your book]]
+_Source: Player's Handbook, p. 237_ [[PHB Ch 11 - Spells D-E#Elemental Weapon|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -3605,7 +3605,7 @@ A nonmagical weapon you touch becomes a magic weapon. Choose one of the followin
 
 #### Enemies Abound
 
-_Source: Xanathar's Guide to Everything, p. 155_ · [[XGE Ch 3 - Spells A-M#Enemies Abound|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 155_ [[XGE Ch 3 - Spells A-M#Enemies Abound|· Read in your book]]
 
 *3rd-level enchantment*
 
@@ -3625,7 +3625,7 @@ Whenever the affected creature chooses another creature as a target, it must cho
 
 #### Enervation
 
-_Source: Xanathar's Guide to Everything, p. 155_ · [[XGE Ch 3 - Spells A-M#Enervation|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 155_ [[XGE Ch 3 - Spells A-M#Enervation|· Read in your book]]
 
 *5th-level necromancy*
 
@@ -3647,7 +3647,7 @@ Whenever the spell deals damage to a target, you regain hit points equal to half
 
 #### Enhance Ability
 
-_Source: Player's Handbook, p. 237_ · [[PHB Ch 11 - Spells D-E#Enhance Ability|Read in your book]]
+_Source: Player's Handbook, p. 237_ [[PHB Ch 11 - Spells D-E#Enhance Ability|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -3679,7 +3679,7 @@ You touch a creature and bestow upon it a magical enhancement. Choose one of the
 
 #### Enlarge/Reduce
 
-_Source: Player's Handbook, p. 237_ · [[PHB Ch 11 - Spells D-E#Enlarge/Reduce|Read in your book]]
+_Source: Player's Handbook, p. 237_ [[PHB Ch 11 - Spells D-E#Enlarge/Reduce|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -3703,7 +3703,7 @@ If the target is a creature, everything it is wearing and carrying changes size 
 
 #### Ensnaring Strike
 
-_Source: Player's Handbook, p. 237_ · [[PHB Ch 11 - Spells D-E#Ensnaring Strike|Read in your book]]
+_Source: Player's Handbook, p. 237_ [[PHB Ch 11 - Spells D-E#Ensnaring Strike|· Read in your book]]
 
 *1st-level conjuration*
 
@@ -3725,7 +3725,7 @@ While restrained by this spell, the target takes 1d6 piercing damage at the star
 
 #### Entangle
 
-_Source: Player's Handbook, p. 238_ · [[PHB Ch 11 - Spells D-E#Entangle|Read in your book]]
+_Source: Player's Handbook, p. 238_ [[PHB Ch 11 - Spells D-E#Entangle|· Read in your book]]
 
 *1st-level conjuration*
 
@@ -3747,7 +3747,7 @@ When the spell ends, the conjured plants wilt away.
 
 #### Enthrall
 
-_Source: Player's Handbook, p. 238_ · [[PHB Ch 11 - Spells D-E#Enthrall|Read in your book]]
+_Source: Player's Handbook, p. 238_ [[PHB Ch 11 - Spells D-E#Enthrall|· Read in your book]]
 
 *2nd-level enchantment*
 
@@ -3765,7 +3765,7 @@ You weave a distracting string of words, causing creatures of your choice that y
 
 #### Erupting Earth
 
-_Source: Xanathar's Guide to Everything, p. 155_ · [[XGE Ch 3 - Spells A-M#Erupting Earth|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 155_ [[XGE Ch 3 - Spells A-M#Erupting Earth|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -3785,7 +3785,7 @@ Choose a point you can see on the ground within range. A fountain of churned ear
 
 #### Etherealness
 
-_Source: Player's Handbook, p. 238_ · [[PHB Ch 11 - Spells D-E#Etherealness|Read in your book]]
+_Source: Player's Handbook, p. 238_ [[PHB Ch 11 - Spells D-E#Etherealness|· Read in your book]]
 
 *7th-level transmutation*
 
@@ -3813,7 +3813,7 @@ This spell has no effect if you cast it while you are on the Ethereal Plane or a
 
 #### Expeditious Retreat
 
-_Source: Player's Handbook, p. 238_ · [[PHB Ch 11 - Spells D-E#Expeditious Retreat|Read in your book]]
+_Source: Player's Handbook, p. 238_ [[PHB Ch 11 - Spells D-E#Expeditious Retreat|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -3831,7 +3831,7 @@ This spell allows you to move at an incredible pace. When you cast this spell, a
 
 #### Eyebite
 
-_Source: Player's Handbook, p. 238_ · [[PHB Ch 11 - Spells D-E#Eyebite|Read in your book]]
+_Source: Player's Handbook, p. 238_ [[PHB Ch 11 - Spells D-E#Eyebite|· Read in your book]]
 
 *6th-level necromancy*
 
@@ -3855,7 +3855,7 @@ For the spell's duration, your eyes become an inky void imbued with dread power.
 
 #### Fabricate
 
-_Source: Player's Handbook, p. 239_ · [[PHB Ch 11 - Spells F-G#Fabricate|Read in your book]]
+_Source: Player's Handbook, p. 239_ [[PHB Ch 11 - Spells F-G#Fabricate|· Read in your book]]
 
 *4th-level transmutation*
 
@@ -3877,7 +3877,7 @@ Creatures or magic items can't be created or transmuted by this spell. You also 
 
 #### Faerie Fire
 
-_Source: Player's Handbook, p. 239_ · [[PHB Ch 11 - Spells F-G#Faerie Fire|Read in your book]]
+_Source: Player's Handbook, p. 239_ [[PHB Ch 11 - Spells F-G#Faerie Fire|· Read in your book]]
 
 *1st-level evocation*
 
@@ -3897,7 +3897,7 @@ Any attack roll against an affected creature or object has advantage if the atta
 
 #### Faithful Hound
 
-_Source: Player's Handbook, p. 261_ · Called *Mordenkainen's Faithful Hound* in the book · [[PHB Ch 11 - Spells M-O#Mordenkainen's Faithful Hound|Read in your book]]
+_Source: Player's Handbook, p. 261_ · Called *Mordenkainen's Faithful Hound* in the book [[PHB Ch 11 - Spells M-O#Mordenkainen's Faithful Hound|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -3919,7 +3919,7 @@ At the start of each of your turns, the hound attempts to bite one creature with
 
 #### False Life
 
-_Source: Player's Handbook, p. 239_ · [[PHB Ch 11 - Spells F-G#False Life|Read in your book]]
+_Source: Player's Handbook, p. 239_ [[PHB Ch 11 - Spells F-G#False Life|· Read in your book]]
 
 *1st-level necromancy*
 
@@ -3939,7 +3939,7 @@ Bolstering yourself with a necromantic facsimile of life, you gain 1d4 + 4 tempo
 
 #### Far Step
 
-_Source: Xanathar's Guide to Everything, p. 155_ · [[XGE Ch 3 - Spells A-M#Far Step|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 155_ [[XGE Ch 3 - Spells A-M#Far Step|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -3957,7 +3957,7 @@ You teleport up to 60 feet to an unoccupied space you can see. On each of your t
 
 #### Fear
 
-_Source: Player's Handbook, p. 239_ · [[PHB Ch 11 - Spells F-G#Fear|Read in your book]]
+_Source: Player's Handbook, p. 239_ [[PHB Ch 11 - Spells F-G#Fear|· Read in your book]]
 
 *3rd-level illusion*
 
@@ -3977,7 +3977,7 @@ While frightened by this spell, a creature must take the Dash action and move aw
 
 #### Feather Fall
 
-_Source: Player's Handbook, p. 239_ · [[PHB Ch 11 - Spells F-G#Feather Fall|Read in your book]]
+_Source: Player's Handbook, p. 239_ [[PHB Ch 11 - Spells F-G#Feather Fall|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -3995,7 +3995,7 @@ Choose up to five falling creatures within range. A falling creature's rate of d
 
 #### Feeblemind
 
-_Source: Player's Handbook, p. 239_ · [[PHB Ch 11 - Spells F-G#Feeblemind|Read in your book]]
+_Source: Player's Handbook, p. 239_ [[PHB Ch 11 - Spells F-G#Feeblemind|· Read in your book]]
 
 *8th-level enchantment*
 
@@ -4019,7 +4019,7 @@ The spell can also be ended by *greater restoration*, *heal*, or *wish*.
 
 #### Feign Death
 
-_Source: Player's Handbook, p. 240_ · [[PHB Ch 11 - Spells F-G#Feign Death|Read in your book]]
+_Source: Player's Handbook, p. 240_ [[PHB Ch 11 - Spells F-G#Feign Death|· Read in your book]]
 
 *3rd-level necromancy (ritual)*
 
@@ -4039,7 +4039,7 @@ For the spell's duration, or until you use an action to touch the target and dis
 
 #### Find Familiar
 
-_Source: Player's Handbook, p. 240_ · [[PHB Ch 11 - Spells F-G#Find Familiar|Read in your book]]
+_Source: Player's Handbook, p. 240_ [[PHB Ch 11 - Spells F-G#Find Familiar|· Read in your book]]
 
 *1st-level conjuration (ritual)*
 
@@ -4069,7 +4069,7 @@ Finally, when you cast a spell with a range of touch, your familiar c
 
 #### Find Greater Steed
 
-_Source: Xanathar's Guide to Everything, p. 156_ · [[XGE Ch 3 - Spells A-M#Find Greater Steed|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 156_ [[XGE Ch 3 - Spells A-M#Find Greater Steed|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -4095,7 +4095,7 @@ Whenever the mount disappears, it leaves behind any objects it was wearing or ca
 
 #### Find Steed
 
-_Source: Player's Handbook, p. 240_ · [[PHB Ch 11 - Spells F-G#Find Steed|Read in your book]]
+_Source: Player's Handbook, p. 240_ [[PHB Ch 11 - Spells F-G#Find Steed|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -4121,7 +4121,7 @@ You can't have more than one steed bonded by this spell at a time. As an action,
 
 #### Find the Path
 
-_Source: Player's Handbook, p. 240_ · [[PHB Ch 11 - Spells F-G#Find the Path|Read in your book]]
+_Source: Player's Handbook, p. 240_ [[PHB Ch 11 - Spells F-G#Find the Path|· Read in your book]]
 
 *6th-level divination*
 
@@ -4141,7 +4141,7 @@ For the duration, as long as you are on the same plane of existence as the desti
 
 #### Find Traps
 
-_Source: Player's Handbook, p. 241_ · [[PHB Ch 11 - Spells F-G#Find Traps|Read in your book]]
+_Source: Player's Handbook, p. 241_ [[PHB Ch 11 - Spells F-G#Find Traps|· Read in your book]]
 
 *2nd-level divination*
 
@@ -4163,7 +4163,7 @@ You don't learn the location of each trap, but you do learn the general nature o
 
 #### Finger of Death
 
-_Source: Player's Handbook, p. 241_ · [[PHB Ch 11 - Spells F-G#Finger of Death|Read in your book]]
+_Source: Player's Handbook, p. 241_ [[PHB Ch 11 - Spells F-G#Finger of Death|· Read in your book]]
 
 *7th-level necromancy*
 
@@ -4183,7 +4183,7 @@ A humanoid killed by this spell rises at the start of your next turn as a zombie
 
 #### Fire Bolt
 
-_Source: Player's Handbook, p. 242_ · [[PHB Ch 11 - Spells F-G#Fire Bolt|Read in your book]]
+_Source: Player's Handbook, p. 242_ [[PHB Ch 11 - Spells F-G#Fire Bolt|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -4203,7 +4203,7 @@ This spell's damage increases by 1d10 when you  reach 5th level (2d10), 
 
 #### Fire Shield
 
-_Source: Player's Handbook, p. 242_ · [[PHB Ch 11 - Spells F-G#Fire Shield|Read in your book]]
+_Source: Player's Handbook, p. 242_ [[PHB Ch 11 - Spells F-G#Fire Shield|· Read in your book]]
 
 *4th-level evocation*
 
@@ -4225,7 +4225,7 @@ In addition, whenever a creature within 5 feet of you hits you with a melee atta
 
 #### Fire Storm
 
-_Source: Player's Handbook, p. 242_ · [[PHB Ch 11 - Spells F-G#Fire Storm|Read in your book]]
+_Source: Player's Handbook, p. 242_ [[PHB Ch 11 - Spells F-G#Fire Storm|· Read in your book]]
 
 *7th-level evocation*
 
@@ -4245,7 +4245,7 @@ The fire damages objects in the area and ignites flammable objects that aren't b
 
 #### Fireball
 
-_Source: Player's Handbook, p. 241_ · [[PHB Ch 11 - Spells F-G#Fireball|Read in your book]]
+_Source: Player's Handbook, p. 241_ [[PHB Ch 11 - Spells F-G#Fireball|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -4267,7 +4267,7 @@ The fire spreads around corners. It ignites flammable objects in the area that a
 
 #### Fizban's Platinum Shield
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 2 - Spells#Fizban’s Platinum Shield|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 2 - Spells#Fizban’s Platinum Shield|· Read in your book]]
 
 *6th-level abjuration*
 
@@ -4293,7 +4293,7 @@ As a bonus action on subsequent turns, you can move the field to another creatur
 
 #### Flame Arrows
 
-_Source: Xanathar's Guide to Everything, p. 156_ · [[XGE Ch 3 - Spells A-M#Flame Arrows|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 156_ [[XGE Ch 3 - Spells A-M#Flame Arrows|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -4313,7 +4313,7 @@ You touch a quiver containing arrows or bolts. When a target is hit by a ranged 
 
 #### Flame Blade
 
-_Source: Player's Handbook, p. 242_ · [[PHB Ch 11 - Spells F-G#Flame Blade|Read in your book]]
+_Source: Player's Handbook, p. 242_ [[PHB Ch 11 - Spells F-G#Flame Blade|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -4337,7 +4337,7 @@ The flaming blade sheds bright light in a 10-foot radius and dim light for an ad
 
 #### Flame Strike
 
-_Source: Player's Handbook, p. 242_ · [[PHB Ch 11 - Spells F-G#Flame Strike|Read in your book]]
+_Source: Player's Handbook, p. 242_ [[PHB Ch 11 - Spells F-G#Flame Strike|· Read in your book]]
 
 *5th-level evocation*
 
@@ -4357,7 +4357,7 @@ A vertical column of divine fire roars down from the heavens in a location you s
 
 #### Flaming Sphere
 
-_Source: Player's Handbook, p. 242_ · [[PHB Ch 11 - Spells F-G#Flaming Sphere|Read in your book]]
+_Source: Player's Handbook, p. 242_ [[PHB Ch 11 - Spells F-G#Flaming Sphere|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -4381,7 +4381,7 @@ When you move the sphere, you can direct it over barriers up to 5 feet tall and 
 
 #### Flesh to Stone
 
-_Source: Player's Handbook, p. 243_ · [[PHB Ch 11 - Spells F-G#Flesh to Stone|Read in your book]]
+_Source: Player's Handbook, p. 243_ [[PHB Ch 11 - Spells F-G#Flesh to Stone|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -4405,7 +4405,7 @@ If you maintain your concentration on this spell for the entire possible duratio
 
 #### Floating Disk
 
-_Source: Player's Handbook, p. 282_ · Called *Tenser's Floating Disk* in the book · [[PHB Ch 11 - Spells T-Z#Tenser's Floating Disk|Read in your book]]
+_Source: Player's Handbook, p. 282_ · Called *Tenser's Floating Disk* in the book [[PHB Ch 11 - Spells T-Z#Tenser's Floating Disk|· Read in your book]]
 
 *1st-level conjuration (ritual)*
 
@@ -4427,7 +4427,7 @@ If you move more than 100 feet from the disk (typically because it can't move ar
 
 #### Fly
 
-_Source: Player's Handbook, p. 243_ · [[PHB Ch 11 - Spells F-G#Fly|Read in your book]]
+_Source: Player's Handbook, p. 243_ [[PHB Ch 11 - Spells F-G#Fly|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -4447,7 +4447,7 @@ You touch a willing creature. The target gains a flying speed of 60 feet for the
 
 #### Fog Cloud
 
-_Source: Player's Handbook, p. 243_ · [[PHB Ch 11 - Spells F-G#Fog Cloud|Read in your book]]
+_Source: Player's Handbook, p. 243_ [[PHB Ch 11 - Spells F-G#Fog Cloud|· Read in your book]]
 
 *1st-level conjuration*
 
@@ -4467,7 +4467,7 @@ You create a 20-foot radius sphere of fog centered on a point within range. The 
 
 #### Forbiddance
 
-_Source: Player's Handbook, p. 243_ · [[PHB Ch 11 - Spells F-G#Forbiddance|Read in your book]]
+_Source: Player's Handbook, p. 243_ [[PHB Ch 11 - Spells F-G#Forbiddance|· Read in your book]]
 
 *6th-level abjuration (ritual)*
 
@@ -4491,7 +4491,7 @@ The spell's area can't overlap with the area of another *forbiddance* spell. If 
 
 #### Forcecage
 
-_Source: Player's Handbook, p. 243_ · [[PHB Ch 11 - Spells F-G#Forcecage|Read in your book]]
+_Source: Player's Handbook, p. 243_ [[PHB Ch 11 - Spells F-G#Forcecage|· Read in your book]]
 
 *7th-level evocation*
 
@@ -4519,7 +4519,7 @@ This spell can't be dispelled by *dispel magic*.
 
 #### Foresight
 
-_Source: Player's Handbook, p. 244_ · [[PHB Ch 11 - Spells F-G#Foresight|Read in your book]]
+_Source: Player's Handbook, p. 244_ [[PHB Ch 11 - Spells F-G#Foresight|· Read in your book]]
 
 *9th-level divination*
 
@@ -4539,7 +4539,7 @@ This spell immediately ends if you cast it again before its duration ends.
 
 #### Freedom of Movement
 
-_Source: Player's Handbook, p. 244_ · [[PHB Ch 11 - Spells F-G#Freedom of Movement|Read in your book]]
+_Source: Player's Handbook, p. 244_ [[PHB Ch 11 - Spells F-G#Freedom of Movement|· Read in your book]]
 
 *4th-level abjuration*
 
@@ -4559,7 +4559,7 @@ The target can also spend 5 feet of movement to automatically escape from nonmag
 
 #### Freezing Sphere
 
-_Source: Player's Handbook, p. 263_ · Called *Otiluke's Freezing Sphere* in the book · [[PHB Ch 11 - Spells M-O#Otiluke's Freezing Sphere|Read in your book]]
+_Source: Player's Handbook, p. 263_ · Called *Otiluke's Freezing Sphere* in the book [[PHB Ch 11 - Spells M-O#Otiluke's Freezing Sphere|· Read in your book]]
 
 *6th-level evocation*
 
@@ -4583,7 +4583,7 @@ You can refrain from firing the globe after completing the spell, if you wish. A
 
 #### Friends
 
-_Source: Player's Handbook, p. 244_ · [[PHB Ch 11 - Spells F-G#Friends|Read in your book]]
+_Source: Player's Handbook, p. 244_ [[PHB Ch 11 - Spells F-G#Friends|· Read in your book]]
 
 *Enchantment cantrip*
 
@@ -4601,7 +4601,7 @@ For the duration, you have advantage on all Charisma checks directed at one crea
 
 #### Frostbite
 
-_Source: Xanathar's Guide to Everything, p. 156_ · [[XGE Ch 3 - Spells A-M#Frostbite|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 156_ [[XGE Ch 3 - Spells A-M#Frostbite|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -4621,7 +4621,7 @@ The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (
 
 #### Gaseous Form
 
-_Source: Player's Handbook, p. 244_ · [[PHB Ch 11 - Spells F-G#Gaseous Form|Read in your book]]
+_Source: Player's Handbook, p. 244_ [[PHB Ch 11 - Spells F-G#Gaseous Form|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -4643,7 +4643,7 @@ While in the form of a misty cloud, the target can't talk or manipulate objects,
 
 #### Gate
 
-_Source: Player's Handbook, p. 244_ · [[PHB Ch 11 - Spells F-G#Gate|Read in your book]]
+_Source: Player's Handbook, p. 244_ [[PHB Ch 11 - Spells F-G#Gate|· Read in your book]]
 
 *9th-level conjuration*
 
@@ -4667,7 +4667,7 @@ When you cast this spell, you can speak the name of a specific creature (a pseud
 
 #### Geas
 
-_Source: Player's Handbook, p. 244_ · [[PHB Ch 11 - Spells F-G#Geas|Read in your book]]
+_Source: Player's Handbook, p. 244_ [[PHB Ch 11 - Spells F-G#Geas|· Read in your book]]
 
 *5th-level enchantment*
 
@@ -4691,7 +4691,7 @@ You can end the spell early by using an action to dismiss it. A *remove curse*, 
 
 #### Gentle Repose
 
-_Source: Player's Handbook, p. 245_ · [[PHB Ch 11 - Spells F-G#Gentle Repose|Read in your book]]
+_Source: Player's Handbook, p. 245_ [[PHB Ch 11 - Spells F-G#Gentle Repose|· Read in your book]]
 
 *2nd-level necromancy (ritual)*
 
@@ -4711,7 +4711,7 @@ The spell also effectively extends the time limit on raising the target from the
 
 #### Giant Insect
 
-_Source: Player's Handbook, p. 245_ · [[PHB Ch 11 - Spells F-G#Giant Insect|Read in your book]]
+_Source: Player's Handbook, p. 245_ [[PHB Ch 11 - Spells F-G#Giant Insect|· Read in your book]]
 
 *4th-level transmutation*
 
@@ -4735,7 +4735,7 @@ The GM might allow you to choose different targets. For example, if you transfor
 
 #### Glibness
 
-_Source: Player's Handbook, p. 245_ · [[PHB Ch 11 - Spells F-G#Glibness|Read in your book]]
+_Source: Player's Handbook, p. 245_ [[PHB Ch 11 - Spells F-G#Glibness|· Read in your book]]
 
 *8th-level transmutation*
 
@@ -4753,7 +4753,7 @@ Until the spell ends, when you make a Charisma check, you can replace the number
 
 #### Globe of Invulnerability
 
-_Source: Player's Handbook, p. 245_ · [[PHB Ch 11 - Spells F-G#Globe of Invulnerability|Read in your book]]
+_Source: Player's Handbook, p. 245_ [[PHB Ch 11 - Spells F-G#Globe of Invulnerability|· Read in your book]]
 
 *6th-level abjuration*
 
@@ -4775,7 +4775,7 @@ Any spell of 5th level or lower cast from outside the barrier can't affect creat
 
 #### Glyph of Warding
 
-_Source: Player's Handbook, p. 245_ · [[PHB Ch 11 - Spells F-G#Glyph of Warding|Read in your book]]
+_Source: Player's Handbook, p. 245_ [[PHB Ch 11 - Spells F-G#Glyph of Warding|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -4807,7 +4807,7 @@ When you inscribe the glyph, choose *explosive runes* or a *spell glyph*.
 
 #### Goodberry
 
-_Source: Player's Handbook, p. 246_ · [[PHB Ch 11 - Spells F-G#Goodberry|Read in your book]]
+_Source: Player's Handbook, p. 246_ [[PHB Ch 11 - Spells F-G#Goodberry|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -4828,7 +4828,7 @@ The berries lose their potency if they have not  been consumed within 2
 
 #### Grasping Vine
 
-_Source: Player's Handbook, p. 246_ · [[PHB Ch 11 - Spells F-G#Grasping Vine|Read in your book]]
+_Source: Player's Handbook, p. 246_ [[PHB Ch 11 - Spells F-G#Grasping Vine|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -4848,7 +4848,7 @@ Until the spell ends, you can direct the vine to lash out at the same creature o
 
 #### Grease
 
-_Source: Player's Handbook, p. 246_ · [[PHB Ch 11 - Spells F-G#Grease|Read in your book]]
+_Source: Player's Handbook, p. 246_ [[PHB Ch 11 - Spells F-G#Grease|· Read in your book]]
 
 *1st-level conjuration*
 
@@ -4868,7 +4868,7 @@ When the grease appears, each creature standing in its area must succeed on a De
 
 #### Greater Invisibility
 
-_Source: Player's Handbook, p. 246_ · [[PHB Ch 11 - Spells F-G#Greater Invisibility|Read in your book]]
+_Source: Player's Handbook, p. 246_ [[PHB Ch 11 - Spells F-G#Greater Invisibility|· Read in your book]]
 
 *4th-level illusion*
 
@@ -4886,7 +4886,7 @@ You or a creature you touch becomes invisible until the spell ends. Anything the
 
 #### Greater Restoration
 
-_Source: Player's Handbook, p. 246_ · [[PHB Ch 11 - Spells F-G#Greater Restoration|Read in your book]]
+_Source: Player's Handbook, p. 246_ [[PHB Ch 11 - Spells F-G#Greater Restoration|· Read in your book]]
 
 *5th-level abjuration*
 
@@ -4909,7 +4909,7 @@ You imbue a creature you touch with positive energy to undo a debilitating effec
 
 #### Green-Flame Blade
 
-_Source: Tasha's Cauldron of Everything, p. 107_ · [[TCE Ch 3 - Spells#Green-Flame Blade|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 107_ [[TCE Ch 3 - Spells#Green-Flame Blade|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -4929,7 +4929,7 @@ This spell's damage increases when you reach certain levels. At 5th level, the m
 
 #### Guardian of Faith
 
-_Source: Player's Handbook, p. 246_ · [[PHB Ch 11 - Spells F-G#Guardian of Faith|Read in your book]]
+_Source: Player's Handbook, p. 246_ [[PHB Ch 11 - Spells F-G#Guardian of Faith|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -4949,7 +4949,7 @@ Any creature hostile to you that moves to a space within 10 feet of the guardian
 
 #### Guardian of Nature
 
-_Source: Xanathar's Guide to Everything, p. 157_ · [[XGE Ch 3 - Spells A-M#Guardian of Nature|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 157_ [[XGE Ch 3 - Spells A-M#Guardian of Nature|· Read in your book]]
 
 *4th-level transmutation*
 
@@ -4987,7 +4987,7 @@ A nature spirit answers your call and transforms you into a powerful guardian. T
 
 #### Guards and Wards
 
-_Source: Player's Handbook, p. 248_ · [[PHB Ch 11 - Spells F-G#Guards and Wards|Read in your book]]
+_Source: Player's Handbook, p. 248_ [[PHB Ch 11 - Spells F-G#Guards and Wards|· Read in your book]]
 
 *6th-level abjuration*
 
@@ -5027,7 +5027,7 @@ You can create a permanently guarded and warded structure by casting this spell 
 
 #### Guidance
 
-_Source: Player's Handbook, p. 248_ · [[PHB Ch 11 - Spells F-G#Guidance|Read in your book]]
+_Source: Player's Handbook, p. 248_ [[PHB Ch 11 - Spells F-G#Guidance|· Read in your book]]
 
 *Divination cantrip*
 
@@ -5045,7 +5045,7 @@ You touch one willing creature. Once before the spell ends, the target can roll 
 
 #### Guiding Bolt
 
-_Source: Player's Handbook, p. 248_ · [[PHB Ch 11 - Spells F-G#Guiding Bolt|Read in your book]]
+_Source: Player's Handbook, p. 248_ [[PHB Ch 11 - Spells F-G#Guiding Bolt|· Read in your book]]
 
 *1st-level evocation*
 
@@ -5065,7 +5065,7 @@ A flash of light streaks toward a creature of your choice within range. Make a r
 
 #### Gust
 
-_Source: Xanathar's Guide to Everything, p. 157_ · [[XGE Ch 3 - Spells A-M#Gust|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 157_ [[XGE Ch 3 - Spells A-M#Gust|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -5089,7 +5089,7 @@ You create a harmless sensory effect using air, such as causing leaves to rustle
 
 #### Gust of Wind
 
-_Source: Player's Handbook, p. 248_ · [[PHB Ch 11 - Spells F-G#Gust of Wind|Read in your book]]
+_Source: Player's Handbook, p. 248_ [[PHB Ch 11 - Spells F-G#Gust of Wind|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -5113,7 +5113,7 @@ As a bonus action on each of your turns before the spell ends, you can change th
 
 #### Hail of Thorns
 
-_Source: Player's Handbook, p. 249_ · [[PHB Ch 11 - Spells H-L#Hail of Thorns|Read in your book]]
+_Source: Player's Handbook, p. 249_ [[PHB Ch 11 - Spells H-L#Hail of Thorns|· Read in your book]]
 
 *1st-level conjuration*
 
@@ -5133,7 +5133,7 @@ The next time you hit a creature with a ranged weapon attack before the spell en
 
 #### Hallow
 
-_Source: Player's Handbook, p. 249_ · [[PHB Ch 11 - Spells H-L#Hallow|Read in your book]]
+_Source: Player's Handbook, p. 249_ [[PHB Ch 11 - Spells H-L#Hallow|· Read in your book]]
 
 *5th-level evocation*
 
@@ -5175,7 +5175,7 @@ Second, you can bind an extra effect to the area. Choose the effect from the fol
 
 #### Hallucinatory Terrain
 
-_Source: Player's Handbook, p. 249_ · [[PHB Ch 11 - Spells H-L#Hallucinatory Terrain|Read in your book]]
+_Source: Player's Handbook, p. 249_ [[PHB Ch 11 - Spells H-L#Hallucinatory Terrain|· Read in your book]]
 
 *4th-level illusion*
 
@@ -5195,7 +5195,7 @@ The tactile characteristics of the terrain are unchanged, so creatures entering 
 
 #### Harm
 
-_Source: Player's Handbook, p. 249_ · [[PHB Ch 11 - Spells H-L#Harm|Read in your book]]
+_Source: Player's Handbook, p. 249_ [[PHB Ch 11 - Spells H-L#Harm|· Read in your book]]
 
 *6th-level necromancy*
 
@@ -5213,7 +5213,7 @@ You unleash a virulent disease on a creature that you can see within range. The 
 
 #### Haste
 
-_Source: Player's Handbook, p. 250_ · [[PHB Ch 11 - Spells H-L#Haste|Read in your book]]
+_Source: Player's Handbook, p. 250_ [[PHB Ch 11 - Spells H-L#Haste|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -5233,7 +5233,7 @@ When the spell ends, the target can't move or take actions until after its next 
 
 #### Heal
 
-_Source: Player's Handbook, p. 250_ · [[PHB Ch 11 - Spells H-L#Heal|Read in your book]]
+_Source: Player's Handbook, p. 250_ [[PHB Ch 11 - Spells H-L#Heal|· Read in your book]]
 
 *6th-level evocation*
 
@@ -5253,7 +5253,7 @@ Choose a creature that you can see within range. A surge of positive energy wash
 
 #### Healing Spirit
 
-_Source: Xanathar's Guide to Everything, p. 157_ · [[XGE Ch 3 - Spells A-M#Healing Spirit|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 157_ [[XGE Ch 3 - Spells A-M#Healing Spirit|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -5277,7 +5277,7 @@ As a bonus action on your turn, you can move the spirit up to 30 feet to a space
 
 #### Healing Word
 
-_Source: Player's Handbook, p. 250_ · [[PHB Ch 11 - Spells H-L#Healing Word|Read in your book]]
+_Source: Player's Handbook, p. 250_ [[PHB Ch 11 - Spells H-L#Healing Word|· Read in your book]]
 
 *1st-level evocation*
 
@@ -5297,7 +5297,7 @@ A creature of your choice that you can see within range regains hit points equal
 
 #### Heat Metal
 
-_Source: Player's Handbook, p. 250_ · [[PHB Ch 11 - Spells H-L#Heat Metal|Read in your book]]
+_Source: Player's Handbook, p. 250_ [[PHB Ch 11 - Spells H-L#Heat Metal|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -5319,7 +5319,7 @@ If a creature is holding or wearing the object and takes the damage from it, the
 
 #### Hellish Rebuke
 
-_Source: Player's Handbook, p. 250_ · [[PHB Ch 11 - Spells H-L#Hellish Rebuke|Read in your book]]
+_Source: Player's Handbook, p. 250_ [[PHB Ch 11 - Spells H-L#Hellish Rebuke|· Read in your book]]
 
 *1st-level evocation*
 
@@ -5339,7 +5339,7 @@ You point your finger, and the creature that damaged you is momentarily surround
 
 #### Heroes' Feast
 
-_Source: Player's Handbook, p. 250_ · [[PHB Ch 11 - Spells H-L#Heroes' Feast|Read in your book]]
+_Source: Player's Handbook, p. 250_ [[PHB Ch 11 - Spells H-L#Heroes' Feast|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -5359,7 +5359,7 @@ A creature that partakes of the feast gains several benefits. The creature is cu
 
 #### Heroism
 
-_Source: Player's Handbook, p. 250_ · [[PHB Ch 11 - Spells H-L#Heroism|Read in your book]]
+_Source: Player's Handbook, p. 250_ [[PHB Ch 11 - Spells H-L#Heroism|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -5379,7 +5379,7 @@ A willing creature you touch is imbued with bravery. Until the spell ends, the c
 
 #### Hex
 
-_Source: Player's Handbook, p. 251_ · [[PHB Ch 11 - Spells H-L#Hex|Read in your book]]
+_Source: Player's Handbook, p. 251_ [[PHB Ch 11 - Spells H-L#Hex|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -5403,7 +5403,7 @@ A remove curse cast on the target ends this spell early.
 
 #### Hideous Laughter
 
-_Source: Player's Handbook, p. 280_ · Called *Tasha's Hideous Laughter* in the book · [[PHB Ch 11 - Spells T-Z#Tasha's Hideous Laughter|Read in your book]]
+_Source: Player's Handbook, p. 280_ · Called *Tasha's Hideous Laughter* in the book [[PHB Ch 11 - Spells T-Z#Tasha's Hideous Laughter|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -5423,7 +5423,7 @@ At the end of each of its turns, and each time it takes damage, the target can m
 
 #### Hold Monster
 
-_Source: Player's Handbook, p. 251_ · [[PHB Ch 11 - Spells H-L#Hold Monster|Read in your book]]
+_Source: Player's Handbook, p. 251_ [[PHB Ch 11 - Spells H-L#Hold Monster|· Read in your book]]
 
 *5th-level enchantment*
 
@@ -5443,7 +5443,7 @@ Choose a creature that you can see within range. The target must succeed on a Wi
 
 #### Hold Person
 
-_Source: Player's Handbook, p. 251_ · [[PHB Ch 11 - Spells H-L#Hold Person|Read in your book]]
+_Source: Player's Handbook, p. 251_ [[PHB Ch 11 - Spells H-L#Hold Person|· Read in your book]]
 
 *2nd-level enchantment*
 
@@ -5463,7 +5463,7 @@ Choose a humanoid that you can see within range. The target must succeed on a Wi
 
 #### Holy Aura
 
-_Source: Player's Handbook, p. 251_ · [[PHB Ch 11 - Spells H-L#Holy Aura|Read in your book]]
+_Source: Player's Handbook, p. 251_ [[PHB Ch 11 - Spells H-L#Holy Aura|· Read in your book]]
 
 *8th-level abjuration*
 
@@ -5481,7 +5481,7 @@ Divine light washes out from you and coalesces in a soft radiance in a 30-foot r
 
 #### Holy Weapon
 
-_Source: Xanathar's Guide to Everything, p. 157_ · [[XGE Ch 3 - Spells A-M#Holy Weapon|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 157_ [[XGE Ch 3 - Spells A-M#Holy Weapon|· Read in your book]]
 
 *5th-level evocation*
 
@@ -5501,7 +5501,7 @@ As a bonus action on your turn, you can dismiss this spell and cause the weapon 
 
 #### Hunger of Hadar
 
-_Source: Player's Handbook, p. 251_ · [[PHB Ch 11 - Spells H-L#Hunger of Hadar|Read in your book]]
+_Source: Player's Handbook, p. 251_ [[PHB Ch 11 - Spells H-L#Hunger of Hadar|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -5521,7 +5521,7 @@ The void creates a warp in the fabric of space, and the area is difficult terrai
 
 #### Hunter's Mark
 
-_Source: Player's Handbook, p. 251_ · [[PHB Ch 11 - Spells H-L#Hunter's Mark|Read in your book]]
+_Source: Player's Handbook, p. 251_ [[PHB Ch 11 - Spells H-L#Hunter's Mark|· Read in your book]]
 
 *1st-level divination*
 
@@ -5541,7 +5541,7 @@ You choose a creature you can see within range and mystically mark it as your qu
 
 #### Hypnotic Pattern
 
-_Source: Player's Handbook, p. 252_ · [[PHB Ch 11 - Spells H-L#Hypnotic Pattern|Read in your book]]
+_Source: Player's Handbook, p. 252_ [[PHB Ch 11 - Spells H-L#Hypnotic Pattern|· Read in your book]]
 
 *3rd-level illusion*
 
@@ -5561,7 +5561,7 @@ The spell ends for an affected creature if it takes any damage or if someone els
 
 #### Ice Knife
 
-_Source: Xanathar's Guide to Everything, p. 157_ · [[XGE Ch 3 - Spells A-M#I Ce Knife|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 157_ [[XGE Ch 3 - Spells A-M#I Ce Knife|· Read in your book]]
 
 *1st-level conjuration*
 
@@ -5581,7 +5581,7 @@ You create a shard of ice and fling it at one creature within range. Make a rang
 
 #### Ice Storm
 
-_Source: Player's Handbook, p. 252_ · [[PHB Ch 11 - Spells H-L#Ice Storm|Read in your book]]
+_Source: Player's Handbook, p. 252_ [[PHB Ch 11 - Spells H-L#Ice Storm|· Read in your book]]
 
 *4th-level evocation*
 
@@ -5603,7 +5603,7 @@ Hailstones turn the storm's area of effect into difficult terrain until the end 
 
 #### Identify
 
-_Source: Player's Handbook, p. 252_ · [[PHB Ch 11 - Spells H-L#Identify|Read in your book]]
+_Source: Player's Handbook, p. 252_ [[PHB Ch 11 - Spells H-L#Identify|· Read in your book]]
 
 *1st-level divination (ritual)*
 
@@ -5623,7 +5623,7 @@ If you instead touch a creature throughout the casting, you learn what spells, i
 
 #### Illusory Dragon
 
-_Source: Xanathar's Guide to Everything, p. 157_ · [[XGE Ch 3 - Spells A-M#Illusory Dragon|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 157_ [[XGE Ch 3 - Spells A-M#Illusory Dragon|· Read in your book]]
 
 *8th-level illusion*
 
@@ -5647,7 +5647,7 @@ The illusion is tangible because of the shadow stuff used to create it, but atta
 
 #### Illusory Script
 
-_Source: Player's Handbook, p. 252_ · [[PHB Ch 11 - Spells H-L#Illusory Script|Read in your book]]
+_Source: Player's Handbook, p. 252_ [[PHB Ch 11 - Spells H-L#Illusory Script|· Read in your book]]
 
 *1st-level illusion (ritual)*
 
@@ -5671,7 +5671,7 @@ A creature with truesight can read the hidden message.
 
 #### Immolation
 
-_Source: Xanathar's Guide to Everything, p. 158_ · [[XGE Ch 3 - Spells A-M#Immolation|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 158_ [[XGE Ch 3 - Spells A-M#Immolation|· Read in your book]]
 
 *5th-level evocation*
 
@@ -5691,7 +5691,7 @@ If damage from this spell kills a target, the target is turned to ash.
 
 #### Imprisonment
 
-_Source: Player's Handbook, p. 252_ · [[PHB Ch 11 - Spells H-L#Imprisonment|Read in your book]]
+_Source: Player's Handbook, p. 252_ [[PHB Ch 11 - Spells H-L#Imprisonment|· Read in your book]]
 
 *9th-level abjuration*
 
@@ -5735,7 +5735,7 @@ You can use a particular special component to create only one prison at a time. 
 
 #### Incendiary Cloud
 
-_Source: Player's Handbook, p. 253_ · [[PHB Ch 11 - Spells H-L#Incendiary Cloud|Read in your book]]
+_Source: Player's Handbook, p. 253_ [[PHB Ch 11 - Spells H-L#Incendiary Cloud|· Read in your book]]
 
 *8th-level conjuration*
 
@@ -5757,7 +5757,7 @@ The cloud moves 10 feet directly away from you in a direction that you choose at
 
 #### Infernal Calling
 
-_Source: Xanathar's Guide to Everything, p. 158_ · [[XGE Ch 3 - Spells A-M#Infernal Calling|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 158_ [[XGE Ch 3 - Spells A-M#Infernal Calling|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -5787,7 +5787,7 @@ If you possess an individual devil's talisman, you can summon that devil if it i
 
 #### Infestation
 
-_Source: Xanathar's Guide to Everything, p. 158_ · [[XGE Ch 3 - Spells A-M#Infestation|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 158_ [[XGE Ch 3 - Spells A-M#Infestation|· Read in your book]]
 
 *Conjuration cantrip*
 
@@ -5807,7 +5807,7 @@ The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (
 
 #### Inflict Wounds
 
-_Source: Player's Handbook, p. 253_ · [[PHB Ch 11 - Spells H-L#Inflict Wounds|Read in your book]]
+_Source: Player's Handbook, p. 253_ [[PHB Ch 11 - Spells H-L#Inflict Wounds|· Read in your book]]
 
 *1st-level necromancy*
 
@@ -5827,7 +5827,7 @@ Make a melee spell attack against a creature you can reach. On a hit, the target
 
 #### Insect Plague
 
-_Source: Player's Handbook, p. 254_ · [[PHB Ch 11 - Spells H-L#Insect Plague|Read in your book]]
+_Source: Player's Handbook, p. 254_ [[PHB Ch 11 - Spells H-L#Insect Plague|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -5849,7 +5849,7 @@ When the area appears, each creature in it must make a Constitution saving throw
 
 #### Instant Summons
 
-_Source: Player's Handbook, p. 235_ · Called *Drawmij's Instant Summons* in the book · [[PHB Ch 11 - Spells D-E#Drawmij's Instant Summons|Read in your book]]
+_Source: Player's Handbook, p. 235_ · Called *Drawmij's Instant Summons* in the book [[PHB Ch 11 - Spells D-E#Drawmij's Instant Summons|· Read in your book]]
 
 *6th-level conjuration (ritual)*
 
@@ -5873,7 +5873,7 @@ If another creature is holding or carrying the item, crushing the sapphire doesn
 
 #### Intellect Fortress
 
-_Source: Tasha's Cauldron of Everything, p. 107_ · [[TCE Ch 3 - Spells#Intellect Fortress|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 107_ [[TCE Ch 3 - Spells#Intellect Fortress|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -5893,7 +5893,7 @@ For the duration, you or one willing creature you can see within range has resis
 
 #### Investiture of Flame
 
-_Source: Xanathar's Guide to Everything, p. 159_ · [[XGE Ch 3 - Spells A-M#Investiture of Flame|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 159_ [[XGE Ch 3 - Spells A-M#Investiture of Flame|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -5917,7 +5917,7 @@ You can use your action to create a line of fire 15 feet long and 5 feet wide ex
 
 #### Investiture of Ice
 
-_Source: Xanathar's Guide to Everything, p. 159_ · [[XGE Ch 3 - Spells A-M#Investiture of Ice|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 159_ [[XGE Ch 3 - Spells A-M#Investiture of Ice|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -5937,7 +5937,7 @@ Until the spell ends, ice rimes your body, and you gain the following benefits:
 
 #### Investiture of Stone
 
-_Source: Xanathar's Guide to Everything, p. 159_ · [[XGE Ch 3 - Spells A-M#Investiture of Stone|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 159_ [[XGE Ch 3 - Spells A-M#Investiture of Stone|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -5961,7 +5961,7 @@ You can move across difficult terrain made of earth or stone without spending ex
 
 #### Investiture of Wind
 
-_Source: Xanathar's Guide to Everything, p. 160_ · [[XGE Ch 3 - Spells A-M#Investiture of Wind|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 160_ [[XGE Ch 3 - Spells A-M#Investiture of Wind|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -5985,7 +5985,7 @@ Until the spell ends, wind whirls around you, and you gain the following benefit
 
 #### Invisibility
 
-_Source: Player's Handbook, p. 254_ · [[PHB Ch 11 - Spells H-L#Invisibility|Read in your book]]
+_Source: Player's Handbook, p. 254_ [[PHB Ch 11 - Spells H-L#Invisibility|· Read in your book]]
 
 *2nd-level illusion*
 
@@ -6005,7 +6005,7 @@ A creature you touch becomes invisible until the spell ends. Anything the target
 
 #### Invulnerability
 
-_Source: Xanathar's Guide to Everything, p. 160_ · [[XGE Ch 3 - Spells A-M#Invulnerability|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 160_ [[XGE Ch 3 - Spells A-M#Invulnerability|· Read in your book]]
 
 *9th-level abjuration*
 
@@ -6023,7 +6023,7 @@ You are immune to all damage until the spell ends.
 
 #### Irresistible Dance
 
-_Source: Player's Handbook, p. 264_ · Called *Otto's Irresistible Dance* in the book · [[PHB Ch 11 - Spells M-O#Otto's Irresistible Dance|Read in your book]]
+_Source: Player's Handbook, p. 264_ · Called *Otto's Irresistible Dance* in the book [[PHB Ch 11 - Spells M-O#Otto's Irresistible Dance|· Read in your book]]
 
 *6th-level enchantment*
 
@@ -6043,7 +6043,7 @@ A dancing creature must use all its movement to dance without leaving its space 
 
 #### Jump
 
-_Source: Player's Handbook, p. 254_ · [[PHB Ch 11 - Spells H-L#Jump|Read in your book]]
+_Source: Player's Handbook, p. 254_ [[PHB Ch 11 - Spells H-L#Jump|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -6061,7 +6061,7 @@ You touch a creature. The creature's jump distance is tripled until the spell en
 
 #### Knock
 
-_Source: Player's Handbook, p. 254_ · [[PHB Ch 11 - Spells H-L#Knock|Read in your book]]
+_Source: Player's Handbook, p. 254_ [[PHB Ch 11 - Spells H-L#Knock|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -6085,7 +6085,7 @@ When you cast the spell, a loud knock, audible from as far away as 300 feet, ema
 
 #### Legend Lore
 
-_Source: Player's Handbook, p. 254_ · [[PHB Ch 11 - Spells H-L#Legend Lore|Read in your book]]
+_Source: Player's Handbook, p. 254_ [[PHB Ch 11 - Spells H-L#Legend Lore|· Read in your book]]
 
 *5th-level divination*
 
@@ -6105,7 +6105,7 @@ The information you learn is accurate but might be couched in figurative languag
 
 #### Lesser Restoration
 
-_Source: Player's Handbook, p. 255_ · [[PHB Ch 11 - Spells H-L#Lesser Restoration|Read in your book]]
+_Source: Player's Handbook, p. 255_ [[PHB Ch 11 - Spells H-L#Lesser Restoration|· Read in your book]]
 
 *2nd-level abjuration*
 
@@ -6123,7 +6123,7 @@ You touch a creature and can end either one disease or one condition afflicting 
 
 #### Levitate
 
-_Source: Player's Handbook, p. 255_ · [[PHB Ch 11 - Spells H-L#Levitate|Read in your book]]
+_Source: Player's Handbook, p. 255_ [[PHB Ch 11 - Spells H-L#Levitate|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -6145,7 +6145,7 @@ When the spell ends, the target floats gently to the ground if it is still aloft
 
 #### Life Transference
 
-_Source: Xanathar's Guide to Everything, p. 160_ · [[XGE Ch 3 - Spells A-M#Life Transference|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 160_ [[XGE Ch 3 - Spells A-M#Life Transference|· Read in your book]]
 
 *3rd-level necromancy*
 
@@ -6165,7 +6165,7 @@ You sacrifice some of your health to mend another creature's injuries. You take 
 
 #### Light
 
-_Source: Player's Handbook, p. 255_ · [[PHB Ch 11 - Spells H-L#Light|Read in your book]]
+_Source: Player's Handbook, p. 255_ [[PHB Ch 11 - Spells H-L#Light|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -6185,7 +6185,7 @@ If you target an object held or worn by a hostile creature, that creature must s
 
 #### Lightning Arrow
 
-_Source: Player's Handbook, p. 255_ · [[PHB Ch 11 - Spells H-L#Lightning Arrow|Read in your book]]
+_Source: Player's Handbook, p. 255_ [[PHB Ch 11 - Spells H-L#Lightning Arrow|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -6209,7 +6209,7 @@ At Higher Levels, When you cast this spell using a spell slot of 4th level or hi
 
 #### Lightning Bolt
 
-_Source: Player's Handbook, p. 255_ · [[PHB Ch 11 - Spells H-L#Lightning Bolt|Read in your book]]
+_Source: Player's Handbook, p. 255_ [[PHB Ch 11 - Spells H-L#Lightning Bolt|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -6231,7 +6231,7 @@ The lightning ignites flammable objects in the area that aren't being worn or ca
 
 #### Lightning Lure
 
-_Source: Tasha's Cauldron of Everything, p. 107_ · [[TCE Ch 3 - Spells#Lightning Lure|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 107_ [[TCE Ch 3 - Spells#Lightning Lure|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -6251,7 +6251,7 @@ This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level 
 
 #### Locate Animals or Plants
 
-_Source: Player's Handbook, p. 256_ · [[PHB Ch 11 - Spells H-L#Locate Animals or Plants|Read in your book]]
+_Source: Player's Handbook, p. 256_ [[PHB Ch 11 - Spells H-L#Locate Animals or Plants|· Read in your book]]
 
 *2nd-level divination (ritual)*
 
@@ -6269,7 +6269,7 @@ Describe or name a specific kind of beast or plant. Concentrating on the voice o
 
 #### Locate Creature
 
-_Source: Player's Handbook, p. 256_ · [[PHB Ch 11 - Spells H-L#Locate Creature|Read in your book]]
+_Source: Player's Handbook, p. 256_ [[PHB Ch 11 - Spells H-L#Locate Creature|· Read in your book]]
 
 *4th-level divination*
 
@@ -6291,7 +6291,7 @@ This spell can't locate a creature if running water at least 10 feet wide blocks
 
 #### Locate Object
 
-_Source: Player's Handbook, p. 256_ · [[PHB Ch 11 - Spells H-L#Locate Object|Read in your book]]
+_Source: Player's Handbook, p. 256_ [[PHB Ch 11 - Spells H-L#Locate Object|· Read in your book]]
 
 *2nd-level divination*
 
@@ -6313,7 +6313,7 @@ This spell can't locate an object if any thickness of lead, even a thin sheet, b
 
 #### Longstrider
 
-_Source: Player's Handbook, p. 256_ · [[PHB Ch 11 - Spells H-L#Longstrider|Read in your book]]
+_Source: Player's Handbook, p. 256_ [[PHB Ch 11 - Spells H-L#Longstrider|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -6333,7 +6333,7 @@ You touch a creature. The target's speed increases by 10 feet until the spell en
 
 #### Maddening Darkness
 
-_Source: Xanathar's Guide to Everything, p. 160_ · [[XGE Ch 3 - Spells A-M#Maddening Darkness|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 160_ [[XGE Ch 3 - Spells A-M#Maddening Darkness|· Read in your book]]
 
 *8th-level evocation*
 
@@ -6353,7 +6353,7 @@ Shrieks, gibbering, and mad laughter can be heard within the sphere. Whenever a 
 
 #### Maelstrom
 
-_Source: Xanathar's Guide to Everything, p. 160_ · [[XGE Ch 3 - Spells A-M#Maelstrom|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 160_ [[XGE Ch 3 - Spells A-M#Maelstrom|· Read in your book]]
 
 *5th-level evocation*
 
@@ -6371,7 +6371,7 @@ A swirling mass of 5-foot-deep water appears in a 30- foot radius centered on a 
 
 #### Mage Armor
 
-_Source: Player's Handbook, p. 256_ · [[PHB Ch 11 - Spells M-O#Mage Armor|Read in your book]]
+_Source: Player's Handbook, p. 256_ [[PHB Ch 11 - Spells M-O#Mage Armor|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -6389,7 +6389,7 @@ You touch a willing creature who isn't wearing armor, and a protective magical f
 
 #### Mage Hand
 
-_Source: Player's Handbook, p. 256_ · [[PHB Ch 11 - Spells M-O#Mage Hand|Read in your book]]
+_Source: Player's Handbook, p. 256_ [[PHB Ch 11 - Spells M-O#Mage Hand|· Read in your book]]
 
 *Conjuration cantrip*
 
@@ -6411,7 +6411,7 @@ The hand can't attack, activate magic items, or carry more than 10 pounds.
 
 #### Magic Circle
 
-_Source: Player's Handbook, p. 256_ · [[PHB Ch 11 - Spells M-O#Magic Circle|Read in your book]]
+_Source: Player's Handbook, p. 256_ [[PHB Ch 11 - Spells M-O#Magic Circle|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -6439,7 +6439,7 @@ When you cast this spell, you can elect to cause its magic to operate in the rev
 
 #### Magic Jar
 
-_Source: Player's Handbook, p. 257_ · [[PHB Ch 11 - Spells M-O#Magic Jar|Read in your book]]
+_Source: Player's Handbook, p. 257_ [[PHB Ch 11 - Spells M-O#Magic Jar|· Read in your book]]
 
 *6th-level necromancy*
 
@@ -6469,7 +6469,7 @@ When the spell ends, the container is destroyed.
 
 #### Magic Missile
 
-_Source: Player's Handbook, p. 257_ · [[PHB Ch 11 - Spells M-O#Magic Missile|Read in your book]]
+_Source: Player's Handbook, p. 257_ [[PHB Ch 11 - Spells M-O#Magic Missile|· Read in your book]]
 
 *1st-level evocation*
 
@@ -6489,7 +6489,7 @@ You create three glowing darts of magical force. Each dart hits a creature of yo
 
 #### Magic Mouth
 
-_Source: Player's Handbook, p. 257_ · [[PHB Ch 11 - Spells M-O#Magic Mouth|Read in your book]]
+_Source: Player's Handbook, p. 257_ [[PHB Ch 11 - Spells M-O#Magic Mouth|· Read in your book]]
 
 *2nd-level illusion (ritual)*
 
@@ -6511,7 +6511,7 @@ The triggering circumstance can be as general or as detailed as you like, though
 
 #### Magic Stone
 
-_Source: Xanathar's Guide to Everything, p. 160_ · [[XGE Ch 3 - Spells A-M#Magic Stone|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 160_ [[XGE Ch 3 - Spells A-M#Magic Stone|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -6531,7 +6531,7 @@ If you cast this spell again, the spell ends on any pebbles still affected by yo
 
 #### Magic Weapon
 
-_Source: Player's Handbook, p. 257_ · [[PHB Ch 11 - Spells M-O#Magic Weapon|Read in your book]]
+_Source: Player's Handbook, p. 257_ [[PHB Ch 11 - Spells M-O#Magic Weapon|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -6551,7 +6551,7 @@ You touch a nonmagical weapon. Until the spell ends, that weapon becomes a magic
 
 #### Magnificent Mansion
 
-_Source: Player's Handbook, p. 261_ · Called *Mordenkainen's Magnificent Mansion* in the book · [[PHB Ch 11 - Spells M-O#Mordenkainen's Magnificent Mansion|Read in your book]]
+_Source: Player's Handbook, p. 261_ · Called *Mordenkainen's Magnificent Mansion* in the book [[PHB Ch 11 - Spells M-O#Mordenkainen's Magnificent Mansion|· Read in your book]]
 
 *7th-level conjuration*
 
@@ -6573,7 +6573,7 @@ You can create any floor plan you like, but the space can't exceed 50 cubes, eac
 
 #### Major Image
 
-_Source: Player's Handbook, p. 258_ · [[PHB Ch 11 - Spells M-O#Major Image|Read in your book]]
+_Source: Player's Handbook, p. 258_ [[PHB Ch 11 - Spells M-O#Major Image|· Read in your book]]
 
 *3rd-level illusion*
 
@@ -6597,7 +6597,7 @@ Physical interaction with the image reveals it to be an illusion, because things
 
 #### Mass Cure Wounds
 
-_Source: Player's Handbook, p. 258_ · The free SRD rules list it as a different school · [[PHB Ch 11 - Spells M-O#Mass Cure Wounds|Read in your book]]
+_Source: Player's Handbook, p. 258_ · The free SRD rules list it as a different school [[PHB Ch 11 - Spells M-O#Mass Cure Wounds|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -6617,7 +6617,7 @@ A wave of healing energy washes out from a point of your choice within range. Ch
 
 #### Mass Heal
 
-_Source: Player's Handbook, p. 258_ · The free SRD rules list it as a different school · [[PHB Ch 11 - Spells M-O#Mass Heal|Read in your book]]
+_Source: Player's Handbook, p. 258_ · The free SRD rules list it as a different school [[PHB Ch 11 - Spells M-O#Mass Heal|· Read in your book]]
 
 *9th-level conjuration*
 
@@ -6635,7 +6635,7 @@ A flood of healing energy flows from you into injured creatures around you. You 
 
 #### Mass Healing Word
 
-_Source: Player's Handbook, p. 258_ · [[PHB Ch 11 - Spells M-O#Mass Healing Word|Read in your book]]
+_Source: Player's Handbook, p. 258_ [[PHB Ch 11 - Spells M-O#Mass Healing Word|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -6655,7 +6655,7 @@ As you call out words of restoration, up to six creatures of your choice that yo
 
 #### Mass Polymorph
 
-_Source: Xanathar's Guide to Everything, p. 160_ · [[XGE Ch 3 - Spells A-M#Mass Polymorph|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 160_ [[XGE Ch 3 - Spells A-M#Mass Polymorph|· Read in your book]]
 
 *9th-level transmutation*
 
@@ -6681,7 +6681,7 @@ The target's gear melds into the new form. The target can't activate, use, wield
 
 #### Mass Suggestion
 
-_Source: Player's Handbook, p. 258_ · [[PHB Ch 11 - Spells M-O#Mass Suggestion|Read in your book]]
+_Source: Player's Handbook, p. 258_ [[PHB Ch 11 - Spells M-O#Mass Suggestion|· Read in your book]]
 
 *6th-level enchantment*
 
@@ -6707,7 +6707,7 @@ If you or any of your companions damage a creature affected by this spell, the s
 
 #### Maximilian's Earthen Grasp
 
-_Source: Xanathar's Guide to Everything, p. 161_ · [[XGE Ch 3 - Spells A-M#Maximilian's Earthen Grasp|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 161_ [[XGE Ch 3 - Spells A-M#Maximilian's Earthen Grasp|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -6731,7 +6731,7 @@ As an action, you can cause the hand to reach for a different creature or to mov
 
 #### Maze
 
-_Source: Player's Handbook, p. 258_ · [[PHB Ch 11 - Spells M-O#Maze|Read in your book]]
+_Source: Player's Handbook, p. 258_ [[PHB Ch 11 - Spells M-O#Maze|· Read in your book]]
 
 *8th-level conjuration*
 
@@ -6753,7 +6753,7 @@ When the spell ends, the target reappears in the space it left or, if that space
 
 #### Meld into Stone
 
-_Source: Player's Handbook, p. 259_ · [[PHB Ch 11 - Spells M-O#Meld Into Stone|Read in your book]]
+_Source: Player's Handbook, p. 259_ [[PHB Ch 11 - Spells M-O#Meld Into Stone|· Read in your book]]
 
 *3rd-level transmutation (ritual)*
 
@@ -6775,7 +6775,7 @@ Minor physical damage to the stone doesn't harm you, but its partial destruction
 
 #### Melf's Minute Meteors
 
-_Source: Xanathar's Guide to Everything, p. 161_ · [[XGE Ch 3 - Spells A-M#Melf 1 S Minute Meteors|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 161_ [[XGE Ch 3 - Spells A-M#Melf 1 S Minute Meteors|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -6795,7 +6795,7 @@ You create six tiny meteors in your space. They float in the air and orbit you f
 
 #### Mending
 
-_Source: Player's Handbook, p. 259_ · [[PHB Ch 11 - Spells M-O#Mending|Read in your book]]
+_Source: Player's Handbook, p. 259_ [[PHB Ch 11 - Spells M-O#Mending|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -6815,7 +6815,7 @@ This spell can physically repair a magic item or construct, but the spell can't 
 
 #### Mental Prison
 
-_Source: Xanathar's Guide to Everything, p. 161_ · [[XGE Ch 3 - Spells A-M#Mental Prison|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 161_ [[XGE Ch 3 - Spells A-M#Mental Prison|· Read in your book]]
 
 *6th-level illusion*
 
@@ -6833,7 +6833,7 @@ You attempt to bind a creature within an illusory cell that only it perceives. O
 
 #### Message
 
-_Source: Player's Handbook, p. 259_ · [[PHB Ch 11 - Spells M-O#Message|Read in your book]]
+_Source: Player's Handbook, p. 259_ [[PHB Ch 11 - Spells M-O#Message|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -6853,7 +6853,7 @@ You can cast this spell through solid objects if you are familiar with the targe
 
 #### Meteor Swarm
 
-_Source: Player's Handbook, p. 259_ · [[PHB Ch 11 - Spells M-O#Meteor Swarm|Read in your book]]
+_Source: Player's Handbook, p. 259_ [[PHB Ch 11 - Spells M-O#Meteor Swarm|· Read in your book]]
 
 *9th-level evocation*
 
@@ -6873,7 +6873,7 @@ The spell damages objects in the area and ignites flammable objects that aren't 
 
 #### Mighty Fortress
 
-_Source: Xanathar's Guide to Everything, p. 161_ · [[XGE Ch 3 - Spells A-M#Mighty Fortress|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 161_ [[XGE Ch 3 - Spells A-M#Mighty Fortress|· Read in your book]]
 
 *8th-level conjuration*
 
@@ -6903,7 +6903,7 @@ Casting this spell on the same spot once every 7 days for a year makes the fortr
 
 #### Mind Blank
 
-_Source: Player's Handbook, p. 259_ · [[PHB Ch 11 - Spells M-O#Mind Blank|Read in your book]]
+_Source: Player's Handbook, p. 259_ [[PHB Ch 11 - Spells M-O#Mind Blank|· Read in your book]]
 
 *8th-level abjuration*
 
@@ -6921,7 +6921,7 @@ Until the spell ends, one willing creature you touch is immune to psychic damage
 
 #### Mind Sliver
 
-_Source: Tasha's Cauldron of Everything, p. 108_ · [[TCE Ch 3 - Spells#Mind Sliver|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 108_ [[TCE Ch 3 - Spells#Mind Sliver|· Read in your book]]
 
 *Enchantment cantrip*
 
@@ -6941,7 +6941,7 @@ This spell's damage increases by 1d6 when you reach certain levels: 5th level (2
 
 #### Mind Spike
 
-_Source: Xanathar's Guide to Everything, p. 162_ · [[XGE Ch 3 - Spells A-M#Mind Spike|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 162_ [[XGE Ch 3 - Spells A-M#Mind Spike|· Read in your book]]
 
 *2nd-level divination*
 
@@ -6961,7 +6961,7 @@ You reach into the mind of one creature you can see within range. The target mus
 
 #### Minor Illusion
 
-_Source: Player's Handbook, p. 260_ · [[PHB Ch 11 - Spells M-O#Minor Illusion|Read in your book]]
+_Source: Player's Handbook, p. 260_ [[PHB Ch 11 - Spells M-O#Minor Illusion|· Read in your book]]
 
 *Illusion cantrip*
 
@@ -6985,7 +6985,7 @@ If a creature uses its action to examine the sound or image, the creature can de
 
 #### Mirage Arcane
 
-_Source: Player's Handbook, p. 260_ · [[PHB Ch 11 - Spells M-O#Mirage Arcane|Read in your book]]
+_Source: Player's Handbook, p. 260_ [[PHB Ch 11 - Spells M-O#Mirage Arcane|· Read in your book]]
 
 *7th-level illusion*
 
@@ -7009,7 +7009,7 @@ Creatures with truesight can see through the illusion to the terrain's true form
 
 #### Mirror Image
 
-_Source: Player's Handbook, p. 260_ · [[PHB Ch 11 - Spells M-O#Mirror Image|Read in your book]]
+_Source: Player's Handbook, p. 260_ [[PHB Ch 11 - Spells M-O#Mirror Image|· Read in your book]]
 
 *2nd-level illusion*
 
@@ -7035,7 +7035,7 @@ A creature is unaffected by this spell if it can't see, if it relies on senses o
 
 #### Mislead
 
-_Source: Player's Handbook, p. 260_ · [[PHB Ch 11 - Spells M-O#Mislead|Read in your book]]
+_Source: Player's Handbook, p. 260_ [[PHB Ch 11 - Spells M-O#Mislead|· Read in your book]]
 
 *5th-level illusion*
 
@@ -7057,7 +7057,7 @@ You can see through its eyes and hear through its ears as if you were located wh
 
 #### Misty Step
 
-_Source: Player's Handbook, p. 260_ · [[PHB Ch 11 - Spells M-O#Misty Step|Read in your book]]
+_Source: Player's Handbook, p. 260_ [[PHB Ch 11 - Spells M-O#Misty Step|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -7075,7 +7075,7 @@ Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied 
 
 #### Modify Memory
 
-_Source: Player's Handbook, p. 261_ · [[PHB Ch 11 - Spells M-O#Modify Memory|Read in your book]]
+_Source: Player's Handbook, p. 261_ [[PHB Ch 11 - Spells M-O#Modify Memory|· Read in your book]]
 
 *5th-level enchantment*
 
@@ -7103,7 +7103,7 @@ A *remove curse* or *greater restoration* spell cast on the target restores the 
 
 #### Mold Earth
 
-_Source: Xanathar's Guide to Everything, p. 162_ · [[XGE Ch 3 - Spells A-M#Mold Earth|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 162_ [[XGE Ch 3 - Spells A-M#Mold Earth|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -7131,7 +7131,7 @@ If you cast this spell multiple times, you can have no more than two of its non-
 
 #### Moonbeam
 
-_Source: Player's Handbook, p. 261_ · [[PHB Ch 11 - Spells M-O#Moonbeam|Read in your book]]
+_Source: Player's Handbook, p. 261_ [[PHB Ch 11 - Spells M-O#Moonbeam|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -7157,7 +7157,7 @@ On each of your turns after you cast this spell, you can use an action to move t
 
 #### Move Earth
 
-_Source: Player's Handbook, p. 263_ · [[PHB Ch 11 - Spells M-O#Move Earth|Read in your book]]
+_Source: Player's Handbook, p. 263_ [[PHB Ch 11 - Spells M-O#Move Earth|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -7183,7 +7183,7 @@ Similarly, this spell doesn't directly affect plant growth. The moved earth carr
 
 #### Nathair's Mischief
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 2 - Spells#Nathair’s Mischief|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 2 - Spells#Nathair’s Mischief|· Read in your book]]
 
 *2nd-level illusion*
 
@@ -7210,7 +7210,7 @@ You fill a 20-foot cube you can see within range with fey and draconic magic. Ro
 
 #### Negative Energy Flood
 
-_Source: Xanathar's Guide to Everything, p. 163_ · [[XGE Ch 3 - Spells N-Z#Negative Energy Flood|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 163_ [[XGE Ch 3 - Spells N-Z#Negative Energy Flood|· Read in your book]]
 
 *5th-level necromancy*
 
@@ -7230,7 +7230,7 @@ If you target an undead with this spell, the target doesn't make a saving throw.
 
 #### Nondetection
 
-_Source: Player's Handbook, p. 263_ · [[PHB Ch 11 - Spells M-O#Nondetection|Read in your book]]
+_Source: Player's Handbook, p. 263_ [[PHB Ch 11 - Spells M-O#Nondetection|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -7250,7 +7250,7 @@ none.
 
 #### Pass without Trace
 
-_Source: Player's Handbook, p. 264_ · [[PHB Ch 11 - Spells P-R#Pass Without Trace|Read in your book]]
+_Source: Player's Handbook, p. 264_ [[PHB Ch 11 - Spells P-R#Pass Without Trace|· Read in your book]]
 
 *2nd-level abjuration*
 
@@ -7268,7 +7268,7 @@ A veil of shadows and silence radiates from you, masking you and your companions
 
 #### Passwall
 
-_Source: Player's Handbook, p. 264_ · [[PHB Ch 11 - Spells P-R#Passwall|Read in your book]]
+_Source: Player's Handbook, p. 264_ [[PHB Ch 11 - Spells P-R#Passwall|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -7288,7 +7288,7 @@ When the opening disappears, any creatures or objects still in the passage creat
 
 #### Phantasmal Force
 
-_Source: Player's Handbook, p. 264_ · [[PHB Ch 11 - Spells P-R#Phantasmal Force|Read in your book]]
+_Source: Player's Handbook, p. 264_ [[PHB Ch 11 - Spells P-R#Phantasmal Force|· Read in your book]]
 
 *2nd-level illusion*
 
@@ -7314,7 +7314,7 @@ An affected target is so convinced of the phantasm's reality that it can even ta
 
 #### Phantasmal Killer
 
-_Source: Player's Handbook, p. 265_ · [[PHB Ch 11 - Spells P-R#Phantasmal Killer|Read in your book]]
+_Source: Player's Handbook, p. 265_ [[PHB Ch 11 - Spells P-R#Phantasmal Killer|· Read in your book]]
 
 *4th-level illusion*
 
@@ -7334,7 +7334,7 @@ You tap into the nightmares of a creature you can see within range and create an
 
 #### Phantom Steed
 
-_Source: Player's Handbook, p. 265_ · [[PHB Ch 11 - Spells P-R#Phantom Steed|Read in your book]]
+_Source: Player's Handbook, p. 265_ [[PHB Ch 11 - Spells P-R#Phantom Steed|· Read in your book]]
 
 *3rd-level illusion (ritual)*
 
@@ -7354,7 +7354,7 @@ For the duration, you or a creature you choose can ride the steed. The creature 
 
 #### Planar Ally
 
-_Source: Player's Handbook, p. 265_ · [[PHB Ch 11 - Spells P-R#Planar Ally|Read in your book]]
+_Source: Player's Handbook, p. 265_ [[PHB Ch 11 - Spells P-R#Planar Ally|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -7382,7 +7382,7 @@ A creature enlisted to join your group counts as a member of it, receiving a ful
 
 #### Planar Binding
 
-_Source: Player's Handbook, p. 265_ · [[PHB Ch 11 - Spells P-R#Planar Binding|Read in your book]]
+_Source: Player's Handbook, p. 265_ [[PHB Ch 11 - Spells P-R#Planar Binding|· Read in your book]]
 
 *5th-level abjuration*
 
@@ -7404,7 +7404,7 @@ A bound creature must follow your instructions to the best of its ability. You m
 
 #### Plane Shift
 
-_Source: Player's Handbook, p. 266_ · [[PHB Ch 11 - Spells P-R#Plane Shift|Read in your book]]
+_Source: Player's Handbook, p. 266_ [[PHB Ch 11 - Spells P-R#Plane Shift|· Read in your book]]
 
 *7th-level conjuration*
 
@@ -7426,7 +7426,7 @@ You can use this spell to banish an unwilling creature to another plane. Choose 
 
 #### Plant Growth
 
-_Source: Player's Handbook, p. 266_ · [[PHB Ch 11 - Spells P-R#Plant Growth|Read in your book]]
+_Source: Player's Handbook, p. 266_ [[PHB Ch 11 - Spells P-R#Plant Growth|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -7450,7 +7450,7 @@ If you cast this spell over 8 hours, you enrich the land. All plants in a half-m
 
 #### Poison Spray
 
-_Source: Player's Handbook, p. 266_ · [[PHB Ch 11 - Spells P-R#Poison Spray|Read in your book]]
+_Source: Player's Handbook, p. 266_ [[PHB Ch 11 - Spells P-R#Poison Spray|· Read in your book]]
 
 *Conjuration cantrip*
 
@@ -7470,7 +7470,7 @@ This spell's damage increases by 1d12 when you  reach 5th level (2d12), 
 
 #### Polymorph
 
-_Source: Player's Handbook, p. 266_ · [[PHB Ch 11 - Spells P-R#Polymorph|Read in your book]]
+_Source: Player's Handbook, p. 266_ [[PHB Ch 11 - Spells P-R#Polymorph|· Read in your book]]
 
 *4th-level transmutation*
 
@@ -7496,7 +7496,7 @@ The target's gear melds into the new form. The creature can't activate, use, wie
 
 #### Power Word Heal
 
-_Source: Player's Handbook, p. 266_ · [[PHB Ch 11 - Spells P-R#Power Word Heal|Read in your book]]
+_Source: Player's Handbook, p. 266_ [[PHB Ch 11 - Spells P-R#Power Word Heal|· Read in your book]]
 
 *9th-level evocation*
 
@@ -7514,7 +7514,7 @@ A wave of healing energy washes over the creature you touch. The target regains 
 
 #### Power Word Kill
 
-_Source: Player's Handbook, p. 266_ · [[PHB Ch 11 - Spells P-R#Power Word Kill|Read in your book]]
+_Source: Player's Handbook, p. 266_ [[PHB Ch 11 - Spells P-R#Power Word Kill|· Read in your book]]
 
 *9th-level enchantment*
 
@@ -7532,7 +7532,7 @@ You utter a word of power that can compel one creature you can see within range 
 
 #### Power Word Pain
 
-_Source: Xanathar's Guide to Everything, p. 163_ · [[XGE Ch 3 - Spells N-Z#Power Word Pain|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 163_ [[XGE Ch 3 - Spells N-Z#Power Word Pain|· Read in your book]]
 
 *7th-level enchantment*
 
@@ -7556,7 +7556,7 @@ A target suffering this pain can make a Constitution saving throw at the end of 
 
 #### Power Word Stun
 
-_Source: Player's Handbook, p. 267_ · [[PHB Ch 11 - Spells P-R#Power Word Stun|Read in your book]]
+_Source: Player's Handbook, p. 267_ [[PHB Ch 11 - Spells P-R#Power Word Stun|· Read in your book]]
 
 *8th-level enchantment*
 
@@ -7576,7 +7576,7 @@ The stunned target must make a Constitution saving throw at the end of each of i
 
 #### Prayer of Healing
 
-_Source: Player's Handbook, p. 267_ · [[PHB Ch 11 - Spells P-R#Prayer of Healing|Read in your book]]
+_Source: Player's Handbook, p. 267_ [[PHB Ch 11 - Spells P-R#Prayer of Healing|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -7596,7 +7596,7 @@ Up to six creatures of your choice that you can see within range each regain hit
 
 #### Prestidigitation
 
-_Source: Player's Handbook, p. 267_ · [[PHB Ch 11 - Spells P-R#Prestidigitation|Read in your book]]
+_Source: Player's Handbook, p. 267_ [[PHB Ch 11 - Spells P-R#Prestidigitation|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -7623,7 +7623,7 @@ If you cast this spell multiple times, you can have up to three of its non-insta
 
 #### Primal Savagery
 
-_Source: Xanathar's Guide to Everything, p. 163_ · [[XGE Ch 3 - Spells N-Z#Primal Savagery|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 163_ [[XGE Ch 3 - Spells N-Z#Primal Savagery|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -7643,7 +7643,7 @@ The spell's damage increases by 1d10 when you reach 5th level (2d10), 11th level
 
 #### Primordial Ward
 
-_Source: Xanathar's Guide to Everything, p. 163_ · [[XGE Ch 3 - Spells N-Z#Primordial Ward|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 163_ [[XGE Ch 3 - Spells N-Z#Primordial Ward|· Read in your book]]
 
 *6th-level abjuration*
 
@@ -7663,7 +7663,7 @@ When you take damage of one of those types, you can use your reaction to gain im
 
 #### Prismatic Spray
 
-_Source: Player's Handbook, p. 267_ · [[PHB Ch 11 - Spells P-R#Prismatic Spray|Read in your book]]
+_Source: Player's Handbook, p. 267_ [[PHB Ch 11 - Spells P-R#Prismatic Spray|· Read in your book]]
 
 *7th-level evocation*
 
@@ -7690,7 +7690,7 @@ Eight multicolored rays of light flash from your hand. Each ray is a different c
 
 #### Prismatic Wall
 
-_Source: Player's Handbook, p. 267_ · [[PHB Ch 11 - Spells P-R#Prismatic Wall|Read in your book]]
+_Source: Player's Handbook, p. 267_ [[PHB Ch 11 - Spells P-R#Prismatic Wall|· Read in your book]]
 
 *9th-level abjuration*
 
@@ -7724,7 +7724,7 @@ The wall can be destroyed, also one layer at a time, in order from red to violet
 
 #### Private Sanctum
 
-_Source: Player's Handbook, p. 262_ · Called *Mordenkainen's Private Sanctum* in the book · [[PHB Ch 11 - Spells M-O#Mordenkainen's Private Sanctum|Read in your book]]
+_Source: Player's Handbook, p. 262_ · Called *Mordenkainen's Private Sanctum* in the book [[PHB Ch 11 - Spells M-O#Mordenkainen's Private Sanctum|· Read in your book]]
 
 *4th-level abjuration*
 
@@ -7753,7 +7753,7 @@ When you cast the spell, you decide what sort of security the spell provides, ch
 
 #### Produce Flame
 
-_Source: Player's Handbook, p. 269_ · [[PHB Ch 11 - Spells P-R#Produce Flame|Read in your book]]
+_Source: Player's Handbook, p. 269_ [[PHB Ch 11 - Spells P-R#Produce Flame|· Read in your book]]
 
 *Conjuration cantrip*
 
@@ -7775,7 +7775,7 @@ This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level 
 
 #### Programmed Illusion
 
-_Source: Player's Handbook, p. 269_ · [[PHB Ch 11 - Spells P-R#Programmed Illusion|Read in your book]]
+_Source: Player's Handbook, p. 269_ [[PHB Ch 11 - Spells P-R#Programmed Illusion|· Read in your book]]
 
 *6th-level illusion*
 
@@ -7799,7 +7799,7 @@ Physical interaction with the image reveals it to be an illusion, because things
 
 #### Project Image
 
-_Source: Player's Handbook, p. 270_ · [[PHB Ch 11 - Spells P-R#Project Image|Read in your book]]
+_Source: Player's Handbook, p. 270_ [[PHB Ch 11 - Spells P-R#Project Image|· Read in your book]]
 
 *7th-level illusion*
 
@@ -7825,7 +7825,7 @@ creature that uses its action to examine the image can determine that it is an i
 
 #### Protection from Energy
 
-_Source: Player's Handbook, p. 270_ · [[PHB Ch 11 - Spells P-R#Protection from Energy|Read in your book]]
+_Source: Player's Handbook, p. 270_ [[PHB Ch 11 - Spells P-R#Protection from Energy|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -7843,7 +7843,7 @@ For the duration, the willing creature you touch has resistance to one damage ty
 
 #### Protection from Evil and Good
 
-_Source: Player's Handbook, p. 270_ · [[PHB Ch 11 - Spells P-R#Protection from Evil and Good|Read in your book]]
+_Source: Player's Handbook, p. 270_ [[PHB Ch 11 - Spells P-R#Protection from Evil and Good|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -7863,7 +7863,7 @@ The protection grants several benefits. Creatures of those types have disadvanta
 
 #### Protection from Poison
 
-_Source: Player's Handbook, p. 270_ · [[PHB Ch 11 - Spells P-R#Protection from Poison|Read in your book]]
+_Source: Player's Handbook, p. 270_ [[PHB Ch 11 - Spells P-R#Protection from Poison|· Read in your book]]
 
 *2nd-level abjuration*
 
@@ -7883,7 +7883,7 @@ For the duration, the target has advantage on saving throws against being poison
 
 #### Psychic Scream
 
-_Source: Xanathar's Guide to Everything, p. 163_ · [[XGE Ch 3 - Spells N-Z#Psychic Scream|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 163_ [[XGE Ch 3 - Spells N-Z#Psychic Scream|· Read in your book]]
 
 *9th-level enchantment*
 
@@ -7905,7 +7905,7 @@ A stunned target can make an Intelligence saving throw at the end of each of its
 
 #### Purify Food and Drink
 
-_Source: Player's Handbook, p. 270_ · [[PHB Ch 11 - Spells P-R#Purify Food and Drink|Read in your book]]
+_Source: Player's Handbook, p. 270_ [[PHB Ch 11 - Spells P-R#Purify Food and Drink|· Read in your book]]
 
 *1st-level transmutation (ritual)*
 
@@ -7925,7 +7925,7 @@ None.
 
 #### Pyrotechnics
 
-_Source: Xanathar's Guide to Everything, p. 163_ · [[XGE Ch 3 - Spells N-Z#Pyrotechnics|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 163_ [[XGE Ch 3 - Spells N-Z#Pyrotechnics|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -7947,7 +7947,7 @@ Choose an area of nonmagical flame that you can see and that fits within a 5-foo
 
 #### Raise Dead
 
-_Source: Player's Handbook, p. 270_ · [[PHB Ch 11 - Spells P-R#Raise Dead|Read in your book]]
+_Source: Player's Handbook, p. 270_ [[PHB Ch 11 - Spells P-R#Raise Dead|· Read in your book]]
 
 *5th-level necromancy*
 
@@ -7971,7 +7971,7 @@ Coming back from the dead is an ordeal. The target takes a -4 penalty to all att
 
 #### Raulothim's Psychic Lance
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 2 - Spells#Raulothim’s Psychic Lance|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 2 - Spells#Raulothim’s Psychic Lance|· Read in your book]]
 
 *4th-level enchantment*
 
@@ -7993,7 +7993,7 @@ The target must make an Intelligence saving throw. On a failed save, the target 
 
 #### Ray of Enfeeblement
 
-_Source: Player's Handbook, p. 271_ · [[PHB Ch 11 - Spells P-R#Ray of Enfeeblement|Read in your book]]
+_Source: Player's Handbook, p. 271_ [[PHB Ch 11 - Spells P-R#Ray of Enfeeblement|· Read in your book]]
 
 *2nd-level necromancy*
 
@@ -8013,7 +8013,7 @@ At the end of each of the target's turns, it can make a Constitution saving thro
 
 #### Ray of Frost
 
-_Source: Player's Handbook, p. 271_ · [[PHB Ch 11 - Spells P-R#Ray of Frost|Read in your book]]
+_Source: Player's Handbook, p. 271_ [[PHB Ch 11 - Spells P-R#Ray of Frost|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -8033,7 +8033,7 @@ The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (
 
 #### Ray of Sickness
 
-_Source: Player's Handbook, p. 271_ · [[PHB Ch 11 - Spells P-R#Ray of Sickness|Read in your book]]
+_Source: Player's Handbook, p. 271_ [[PHB Ch 11 - Spells P-R#Ray of Sickness|· Read in your book]]
 
 *1st-level necromancy*
 
@@ -8053,7 +8053,7 @@ A ray of sickening greenish energy lashes out toward a creature within range. Ma
 
 #### Regenerate
 
-_Source: Player's Handbook, p. 271_ · [[PHB Ch 11 - Spells P-R#Regenerate|Read in your book]]
+_Source: Player's Handbook, p. 271_ [[PHB Ch 11 - Spells P-R#Regenerate|· Read in your book]]
 
 *7th-level transmutation*
 
@@ -8073,7 +8073,7 @@ The target's severed body members (fingers, legs, tails, and so on), if any, are
 
 #### Reincarnate
 
-_Source: Player's Handbook, p. 271_ · [[PHB Ch 11 - Spells P-R#Reincarnate|Read in your book]]
+_Source: Player's Handbook, p. 271_ [[PHB Ch 11 - Spells P-R#Reincarnate|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -8117,7 +8117,7 @@ The reincarnated creature recalls its former life and experiences. It retains th
 
 #### Remove Curse
 
-_Source: Player's Handbook, p. 271_ · [[PHB Ch 11 - Spells P-R#Remove Curse|Read in your book]]
+_Source: Player's Handbook, p. 271_ [[PHB Ch 11 - Spells P-R#Remove Curse|· Read in your book]]
 
 *3rd-level abjuration*
 
@@ -8135,7 +8135,7 @@ At your touch, all curses affecting one creature or object end. If the object is
 
 #### Resilient Sphere
 
-_Source: Player's Handbook, p. 264_ · Called *Otiluke's Resilient Sphere* in the book · [[PHB Ch 11 - Spells M-O#Otiluke's Resilient Sphere|Read in your book]]
+_Source: Player's Handbook, p. 264_ · Called *Otiluke's Resilient Sphere* in the book [[PHB Ch 11 - Spells M-O#Otiluke's Resilient Sphere|· Read in your book]]
 
 *4th-level evocation*
 
@@ -8159,7 +8159,7 @@ A *disintegrate* spell targeting the globe destroys it without harming anything 
 
 #### Resistance
 
-_Source: Player's Handbook, p. 272_ · [[PHB Ch 11 - Spells P-R#Resistance|Read in your book]]
+_Source: Player's Handbook, p. 272_ [[PHB Ch 11 - Spells P-R#Resistance|· Read in your book]]
 
 *Abjuration cantrip*
 
@@ -8177,7 +8177,7 @@ You touch one willing creature. Once before the spell ends, the target can roll 
 
 #### Resurrection
 
-_Source: Player's Handbook, p. 272_ · [[PHB Ch 11 - Spells P-R#Resurrection|Read in your book]]
+_Source: Player's Handbook, p. 272_ [[PHB Ch 11 - Spells P-R#Resurrection|· Read in your book]]
 
 *7th-level necromancy*
 
@@ -8203,7 +8203,7 @@ Casting this spell to restore life to a creature that has been dead for one year
 
 #### Reverse Gravity
 
-_Source: Player's Handbook, p. 272_ · [[PHB Ch 11 - Spells P-R#Reverse Gravity|Read in your book]]
+_Source: Player's Handbook, p. 272_ [[PHB Ch 11 - Spells P-R#Reverse Gravity|· Read in your book]]
 
 *7th-level transmutation*
 
@@ -8225,7 +8225,7 @@ At the end of the duration, affected objects and creatures fall back down.
 
 #### Revivify
 
-_Source: Player's Handbook, p. 272_ · The free SRD rules list it as a different school · [[PHB Ch 11 - Spells P-R#Revivify|Read in your book]]
+_Source: Player's Handbook, p. 272_ · The free SRD rules list it as a different school [[PHB Ch 11 - Spells P-R#Revivify|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -8243,7 +8243,7 @@ You touch a creature that has died within the last minute. That creature returns
 
 #### Rime's Binding Ice
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 2 - Spells#Rime’s Binding Ice|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 2 - Spells#Rime’s Binding Ice|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -8263,7 +8263,7 @@ A burst of cold energy emanates from you in a 30-foot cone. Each creature in tha
 
 #### Rope Trick
 
-_Source: Player's Handbook, p. 272_ · [[PHB Ch 11 - Spells P-R#Rope Trick|Read in your book]]
+_Source: Player's Handbook, p. 272_ [[PHB Ch 11 - Spells P-R#Rope Trick|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -8287,7 +8287,7 @@ Anything inside the extradimensional space drops out when the spell ends.
 
 #### Sacred Flame
 
-_Source: Player's Handbook, p. 272_ · [[PHB Ch 11 - Spells S#Sacred Flame|Read in your book]]
+_Source: Player's Handbook, p. 272_ [[PHB Ch 11 - Spells S#Sacred Flame|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -8307,7 +8307,7 @@ The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (
 
 #### Sanctuary
 
-_Source: Player's Handbook, p. 272_ · [[PHB Ch 11 - Spells S#Sanctuary|Read in your book]]
+_Source: Player's Handbook, p. 272_ [[PHB Ch 11 - Spells S#Sanctuary|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -8327,7 +8327,7 @@ If the warded creature makes an attack, casts a spell that affects an enemy, or 
 
 #### Scatter
 
-_Source: Xanathar's Guide to Everything, p. 164_ · [[XGE Ch 3 - Spells N-Z#Scatter|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 164_ [[XGE Ch 3 - Spells N-Z#Scatter|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -8345,7 +8345,7 @@ The air quivers around up to five creatures of your choice that you can see with
 
 #### Scorching Ray
 
-_Source: Player's Handbook, p. 273_ · [[PHB Ch 11 - Spells S#Scorching Ray|Read in your book]]
+_Source: Player's Handbook, p. 273_ [[PHB Ch 11 - Spells S#Scorching Ray|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -8367,7 +8367,7 @@ Make a ranged spell attack for each ray. On a hit, the target takes 2d6 fire dam
 
 #### Scrying
 
-_Source: Player's Handbook, p. 273_ · [[PHB Ch 11 - Spells S#Scrying|Read in your book]]
+_Source: Player's Handbook, p. 273_ [[PHB Ch 11 - Spells S#Scrying|· Read in your book]]
 
 *5th-level divination*
 
@@ -8404,7 +8404,7 @@ Instead of targeting a creature, you can choose a location you have seen before 
 
 #### Searing Smite
 
-_Source: Player's Handbook, p. 274_ · [[PHB Ch 11 - Spells S#Searing Smite|Read in your book]]
+_Source: Player's Handbook, p. 274_ [[PHB Ch 11 - Spells S#Searing Smite|· Read in your book]]
 
 *1st-level evocation*
 
@@ -8424,7 +8424,7 @@ The next time you hit a creature with a melee weapon attack during the spell's d
 
 #### Secret Chest
 
-_Source: Player's Handbook, p. 254_ · Called *Leomund's Secret Chest* in the book · [[PHB Ch 11 - Spells H-L#Leomund's Secret Chest|Read in your book]]
+_Source: Player's Handbook, p. 254_ · Called *Leomund's Secret Chest* in the book [[PHB Ch 11 - Spells H-L#Leomund's Secret Chest|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -8446,7 +8446,7 @@ After 60 days, there is a cumulative 5 percent chance per day that the spell's e
 
 #### See Invisibility
 
-_Source: Player's Handbook, p. 274_ · [[PHB Ch 11 - Spells S#See Invisibility|Read in your book]]
+_Source: Player's Handbook, p. 274_ [[PHB Ch 11 - Spells S#See Invisibility|· Read in your book]]
 
 *2nd-level divination*
 
@@ -8464,7 +8464,7 @@ For the duration, you see invisible creatures and objects as if they were visibl
 
 #### Seeming
 
-_Source: Player's Handbook, p. 274_ · [[PHB Ch 11 - Spells S#Seeming|Read in your book]]
+_Source: Player's Handbook, p. 274_ [[PHB Ch 11 - Spells S#Seeming|· Read in your book]]
 
 *5th-level illusion*
 
@@ -8488,7 +8488,7 @@ A creature can use its action to inspect a target and make an Intelligence (Inve
 
 #### Sending
 
-_Source: Player's Handbook, p. 274_ · [[PHB Ch 11 - Spells S#Sending|Read in your book]]
+_Source: Player's Handbook, p. 274_ [[PHB Ch 11 - Spells S#Sending|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -8508,7 +8508,7 @@ You can send the message across any distance and even to other planes of existen
 
 #### Sequester
 
-_Source: Player's Handbook, p. 274_ · [[PHB Ch 11 - Spells S#Sequester|Read in your book]]
+_Source: Player's Handbook, p. 274_ [[PHB Ch 11 - Spells S#Sequester|· Read in your book]]
 
 *7th-level transmutation*
 
@@ -8530,7 +8530,7 @@ You can set a condition for the spell to end early. The condition can be anythin
 
 #### Shadow Blade
 
-_Source: Xanathar's Guide to Everything, p. 164_ · [[XGE Ch 3 - Spells N-Z#Shadowblade|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 164_ [[XGE Ch 3 - Spells N-Z#Shadowblade|· Read in your book]]
 
 *2nd-level illusion*
 
@@ -8552,7 +8552,7 @@ If you drop the weapon or throw it, it dissipates at the end of the turn. Therea
 
 #### Shadow of Moil
 
-_Source: Xanathar's Guide to Everything, p. 164_ · [[XGE Ch 3 - Spells N-Z#Shadow of Moil|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 164_ [[XGE Ch 3 - Spells N-Z#Shadow of Moil|· Read in your book]]
 
 *4th-level necromancy*
 
@@ -8570,7 +8570,7 @@ Flame-like shadows wreathe your body until the spell ends, causing you to become
 
 #### Shape Water
 
-_Source: Xanathar's Guide to Everything, p. 164_ · [[XGE Ch 3 - Spells N-Z#Shape Water|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 164_ [[XGE Ch 3 - Spells N-Z#Shape Water|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -8600,7 +8600,7 @@ If you cast this spell multiple times, you can have no more than two of its non-
 
 #### Shapechange
 
-_Source: Player's Handbook, p. 274_ · [[PHB Ch 11 - Spells S#Shapechange|Read in your book]]
+_Source: Player's Handbook, p. 274_ [[PHB Ch 11 - Spells S#Shapechange|· Read in your book]]
 
 *9th-level transmutation*
 
@@ -8628,7 +8628,7 @@ During this spell's duration, you can use your action to assume a different form
 
 #### Shatter
 
-_Source: Player's Handbook, p. 275_ · [[PHB Ch 11 - Spells S#Shatter|Read in your book]]
+_Source: Player's Handbook, p. 275_ [[PHB Ch 11 - Spells S#Shatter|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -8650,7 +8650,7 @@ A nonmagical object that isn't being worn or carried also takes the damage if it
 
 #### Shield
 
-_Source: Player's Handbook, p. 275_ · [[PHB Ch 11 - Spells S#Shield|Read in your book]]
+_Source: Player's Handbook, p. 275_ [[PHB Ch 11 - Spells S#Shield|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -8668,7 +8668,7 @@ An invisible barrier of magical force appears and protects you. Until the start 
 
 #### Shield of Faith
 
-_Source: Player's Handbook, p. 275_ · [[PHB Ch 11 - Spells S#Shield of Faith|Read in your book]]
+_Source: Player's Handbook, p. 275_ [[PHB Ch 11 - Spells S#Shield of Faith|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -8686,7 +8686,7 @@ A shimmering field appears and surrounds a creature of your choice within range,
 
 #### Shillelagh
 
-_Source: Player's Handbook, p. 275_ · [[PHB Ch 11 - Spells S#Shillelagh|Read in your book]]
+_Source: Player's Handbook, p. 275_ [[PHB Ch 11 - Spells S#Shillelagh|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -8704,7 +8704,7 @@ The wood of a club or quarterstaff you are holding is imbued with nature's power
 
 #### Shocking Grasp
 
-_Source: Player's Handbook, p. 275_ · [[PHB Ch 11 - Spells S#Shocking Grasp|Read in your book]]
+_Source: Player's Handbook, p. 275_ [[PHB Ch 11 - Spells S#Shocking Grasp|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -8724,7 +8724,7 @@ The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (
 
 #### Sickening Radiance
 
-_Source: Xanathar's Guide to Everything, p. 164_ · [[XGE Ch 3 - Spells N-Z#Sickening Radiance|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 164_ [[XGE Ch 3 - Spells N-Z#Sickening Radiance|· Read in your book]]
 
 *4th-level evocation*
 
@@ -8744,7 +8744,7 @@ When a creature moves into the spell's area for the first time on a turn or star
 
 #### Silence
 
-_Source: Player's Handbook, p. 275_ · [[PHB Ch 11 - Spells S#Silence|Read in your book]]
+_Source: Player's Handbook, p. 275_ [[PHB Ch 11 - Spells S#Silence|· Read in your book]]
 
 *2nd-level illusion (ritual)*
 
@@ -8762,7 +8762,7 @@ For the duration, no sound can be created within or pass through a 20-foot radiu
 
 #### Silent Image
 
-_Source: Player's Handbook, p. 276_ · [[PHB Ch 11 - Spells S#Silent Image|Read in your book]]
+_Source: Player's Handbook, p. 276_ [[PHB Ch 11 - Spells S#Silent Image|· Read in your book]]
 
 *1st-level illusion*
 
@@ -8784,7 +8784,7 @@ Physical interaction with the image reveals it to be an illusion, because things
 
 #### Simulacrum
 
-_Source: Player's Handbook, p. 276_ · [[PHB Ch 11 - Spells S#Simulacrum|Read in your book]]
+_Source: Player's Handbook, p. 276_ [[PHB Ch 11 - Spells S#Simulacrum|· Read in your book]]
 
 *7th-level illusion*
 
@@ -8808,7 +8808,7 @@ If you cast this spell again, any currently active duplicates you created with t
 
 #### Skill Empowerment
 
-_Source: Xanathar's Guide to Everything, p. 165_ · [[XGE Ch 3 - Spells N-Z#Skill Empowerment|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 165_ [[XGE Ch 3 - Spells N-Z#Skill Empowerment|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -8828,7 +8828,7 @@ You must choose a skill in which the target is proficient and that isn't already
 
 #### Skywrite
 
-_Source: Xanathar's Guide to Everything, p. 165_ · [[XGE Ch 3 - Spells N-Z#Skywrite|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 165_ [[XGE Ch 3 - Spells N-Z#Skywrite|· Read in your book]]
 
 *2nd-level transmutation (ritual)*
 
@@ -8846,7 +8846,7 @@ You cause up to ten words to form in a part of the sky you can see. The words ap
 
 #### Sleep
 
-_Source: Player's Handbook, p. 276_ · [[PHB Ch 11 - Spells S#Sleep|Read in your book]]
+_Source: Player's Handbook, p. 276_ [[PHB Ch 11 - Spells S#Sleep|· Read in your book]]
 
 *1st-level enchantment*
 
@@ -8870,7 +8870,7 @@ Undead and creatures immune to being charmed aren't affected by this spell.
 
 #### Sleet Storm
 
-_Source: Player's Handbook, p. 276_ · [[PHB Ch 11 - Spells S#Sleet Storm|Read in your book]]
+_Source: Player's Handbook, p. 276_ [[PHB Ch 11 - Spells S#Sleet Storm|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -8892,7 +8892,7 @@ If a creature starts its turn in the spell's area and is concentrating on a spel
 
 #### Slow
 
-_Source: Player's Handbook, p. 277_ · [[PHB Ch 11 - Spells S#Slow|Read in your book]]
+_Source: Player's Handbook, p. 277_ [[PHB Ch 11 - Spells S#Slow|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -8916,7 +8916,7 @@ A creature affected by this spell makes another Wisdom saving throw at the end o
 
 #### Snare
 
-_Source: Xanathar's Guide to Everything, p. 165_ · [[XGE Ch 3 - Spells N-Z#Snare|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 165_ [[XGE Ch 3 - Spells N-Z#Snare|· Read in your book]]
 
 *1st-level abjuration*
 
@@ -8942,7 +8942,7 @@ After the trap is triggered, the spell ends when no creature is restrained by it
 
 #### Snilloc's Snowball Swarm
 
-_Source: Xanathar's Guide to Everything, p. 165_ · [[XGE Ch 3 - Spells N-Z#Snilloc's Snowball Swarm|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 165_ [[XGE Ch 3 - Spells N-Z#Snilloc's Snowball Swarm|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -8962,7 +8962,7 @@ A flurry of magic snowballs erupts from a point you choose within range. Each cr
 
 #### Soul Cage
 
-_Source: Xanathar's Guide to Everything, p. 165_ · [[XGE Ch 3 - Spells N-Z#Soul Cage|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 165_ [[XGE Ch 3 - Spells N-Z#Soul Cage|· Read in your book]]
 
 *6th-level necromancy*
 
@@ -8990,7 +8990,7 @@ A creature that can see the sensor (such as one using see invisibility or truesi
 
 #### Spare the Dying
 
-_Source: Player's Handbook, p. 277_ · [[PHB Ch 11 - Spells S#Spare the Dying|Read in your book]]
+_Source: Player's Handbook, p. 277_ [[PHB Ch 11 - Spells S#Spare the Dying|· Read in your book]]
 
 *Necromancy cantrip*
 
@@ -9008,7 +9008,7 @@ You touch a living creature that has 0 hit points. The creature becomes stable. 
 
 #### Speak with Animals
 
-_Source: Player's Handbook, p. 277_ · [[PHB Ch 11 - Spells S#Speak with Animals|Read in your book]]
+_Source: Player's Handbook, p. 277_ [[PHB Ch 11 - Spells S#Speak with Animals|· Read in your book]]
 
 *1st-level divination (ritual)*
 
@@ -9026,7 +9026,7 @@ You gain the ability to comprehend and verbally communicate with beasts for the 
 
 #### Speak with Dead
 
-_Source: Player's Handbook, p. 277_ · [[PHB Ch 11 - Spells S#Speak with Dead|Read in your book]]
+_Source: Player's Handbook, p. 277_ [[PHB Ch 11 - Spells S#Speak with Dead|· Read in your book]]
 
 *3rd-level necromancy*
 
@@ -9046,7 +9046,7 @@ Until the spell ends, you can ask the corpse up to five questions. The corpse kn
 
 #### Speak with Plants
 
-_Source: Player's Handbook, p. 277_ · [[PHB Ch 11 - Spells S#Speak with Plants|Read in your book]]
+_Source: Player's Handbook, p. 277_ [[PHB Ch 11 - Spells S#Speak with Plants|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -9072,7 +9072,7 @@ This spell can cause the plants created by the *entangle* spell to release a res
 
 #### Spider Climb
 
-_Source: Player's Handbook, p. 277_ · [[PHB Ch 11 - Spells S#Spider Climb|Read in your book]]
+_Source: Player's Handbook, p. 277_ [[PHB Ch 11 - Spells S#Spider Climb|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -9090,7 +9090,7 @@ Until the spell ends, one willing creature you touch gains the ability to move u
 
 #### Spike Growth
 
-_Source: Player's Handbook, p. 277_ · [[PHB Ch 11 - Spells S#Spike Growth|Read in your book]]
+_Source: Player's Handbook, p. 277_ [[PHB Ch 11 - Spells S#Spike Growth|· Read in your book]]
 
 *2nd-level transmutation*
 
@@ -9110,7 +9110,7 @@ The transformation of the ground is camouflaged to look natural. Any creature th
 
 #### Spirit Guardians
 
-_Source: Player's Handbook, p. 278_ · [[PHB Ch 11 - Spells S#Spirit Guardians|Read in your book]]
+_Source: Player's Handbook, p. 278_ [[PHB Ch 11 - Spells S#Spirit Guardians|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -9132,7 +9132,7 @@ When you cast this spell, you can designate any number of creatures you can see 
 
 #### Spirit Shroud
 
-_Source: Tasha's Cauldron of Everything, p. 108_ · [[TCE Ch 3 - Spells#Spirit Shroud|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 108_ [[TCE Ch 3 - Spells#Spirit Shroud|· Read in your book]]
 
 *3rd-level necromancy*
 
@@ -9156,7 +9156,7 @@ In addition, any creature of your choice that you can see that starts its turn w
 
 #### Spiritual Weapon
 
-_Source: Player's Handbook, p. 278_ · [[PHB Ch 11 - Spells S#Spiritual Weapon|Read in your book]]
+_Source: Player's Handbook, p. 278_ [[PHB Ch 11 - Spells S#Spiritual Weapon|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -9180,7 +9180,7 @@ The weapon can take whatever form you choose. Clerics of deities who are associa
 
 #### Staggering Smite
 
-_Source: Player's Handbook, p. 278_ · [[PHB Ch 11 - Spells S#Staggering Smite|Read in your book]]
+_Source: Player's Handbook, p. 278_ [[PHB Ch 11 - Spells S#Staggering Smite|· Read in your book]]
 
 *4th-level evocation*
 
@@ -9198,7 +9198,7 @@ The next time you hit a creature with a melee weapon attack during this spell's 
 
 #### Steel Wind Strike
 
-_Source: Xanathar's Guide to Everything, p. 166_ · [[XGE Ch 3 - Spells N-Z#Steel Wind Strike|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 166_ [[XGE Ch 3 - Spells N-Z#Steel Wind Strike|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -9218,7 +9218,7 @@ You can then teleport to an unoccupied space you can see within 5 feet of one of
 
 #### Stinking Cloud
 
-_Source: Player's Handbook, p. 278_ · [[PHB Ch 11 - Spells S#Stinking Cloud|Read in your book]]
+_Source: Player's Handbook, p. 278_ [[PHB Ch 11 - Spells S#Stinking Cloud|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -9240,7 +9240,7 @@ A moderate wind (at least 10 miles per hour) disperses the cloud after 4 rounds.
 
 #### Stone Shape
 
-_Source: Player's Handbook, p. 278_ · [[PHB Ch 11 - Spells S#Stone Shape|Read in your book]]
+_Source: Player's Handbook, p. 278_ [[PHB Ch 11 - Spells S#Stone Shape|· Read in your book]]
 
 *4th-level transmutation*
 
@@ -9258,7 +9258,7 @@ You touch a stone object of Medium size or smaller or a section of stone no more
 
 #### Stoneskin
 
-_Source: Player's Handbook, p. 278_ · [[PHB Ch 11 - Spells S#Stoneskin|Read in your book]]
+_Source: Player's Handbook, p. 278_ [[PHB Ch 11 - Spells S#Stoneskin|· Read in your book]]
 
 *4th-level abjuration*
 
@@ -9276,7 +9276,7 @@ This spell turns the flesh of a willing creature you touch as hard as stone. Unt
 
 #### Storm of Vengeance
 
-_Source: Player's Handbook, p. 279_ · [[PHB Ch 11 - Spells S#Storm of Vengeance|Read in your book]]
+_Source: Player's Handbook, p. 279_ [[PHB Ch 11 - Spells S#Storm of Vengeance|· Read in your book]]
 
 *9th-level conjuration*
 
@@ -9304,7 +9304,7 @@ Each round you maintain concentration on this spell, the storm produces differen
 
 #### Storm Sphere
 
-_Source: Xanathar's Guide to Everything, p. 166_ · [[XGE Ch 3 - Spells N-Z#Storm Sphere|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 166_ [[XGE Ch 3 - Spells N-Z#Storm Sphere|· Read in your book]]
 
 *4th-level evocation*
 
@@ -9330,7 +9330,7 @@ Creatures within 30 feet of the sphere have disadvantage on Wisdom (Perception) 
 
 #### Suggestion
 
-_Source: Player's Handbook, p. 279_ · [[PHB Ch 11 - Spells S#Suggestion|Read in your book]]
+_Source: Player's Handbook, p. 279_ [[PHB Ch 11 - Spells S#Suggestion|· Read in your book]]
 
 *2nd-level enchantment*
 
@@ -9354,7 +9354,7 @@ If you or any of your companions damage the target, the spell ends.
 
 #### Summon Aberration
 
-_Source: Tasha's Cauldron of Everything, p. 109_ · [[TCE Ch 3 - Spells#Summon Aberration|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 109_ [[TCE Ch 3 - Spells#Summon Aberration|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -9407,7 +9407,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Beast
 
-_Source: Tasha's Cauldron of Everything, p. 109_ · [[TCE Ch 3 - Spells#Summon Beast|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 109_ [[TCE Ch 3 - Spells#Summon Beast|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -9457,7 +9457,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Celestial
 
-_Source: Tasha's Cauldron of Everything, p. 110_ · [[TCE Ch 3 - Spells#Summon Celestial|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 110_ [[TCE Ch 3 - Spells#Summon Celestial|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -9507,7 +9507,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Construct
 
-_Source: Tasha's Cauldron of Everything, p. 111_ · [[TCE Ch 3 - Spells#Summon Construct|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 111_ [[TCE Ch 3 - Spells#Summon Construct|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -9561,7 +9561,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Draconic Spirit
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 2 - Spells#Summon Draconic Spirit|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 2 - Spells#Summon Draconic Spirit|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -9612,7 +9612,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Elemental
 
-_Source: Tasha's Cauldron of Everything, p. 111_ · [[TCE Ch 3 - Spells#Summon Elemental|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 111_ [[TCE Ch 3 - Spells#Summon Elemental|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -9661,7 +9661,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Fey
 
-_Source: Tasha's Cauldron of Everything, p. 112_ · [[TCE Ch 3 - Spells#Summon Fey|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 112_ [[TCE Ch 3 - Spells#Summon Fey|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -9714,7 +9714,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Fiend
 
-_Source: Tasha's Cauldron of Everything, p. 112_ · [[TCE Ch 3 - Spells#Summon Fiend|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 112_ [[TCE Ch 3 - Spells#Summon Fiend|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -9771,7 +9771,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Greater Demon
 
-_Source: Xanathar's Guide to Everything, p. 166_ · [[XGE Ch 3 - Spells N-Z#Summon Greater Demon|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 166_ [[XGE Ch 3 - Spells N-Z#Summon Greater Demon|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -9797,7 +9797,7 @@ As part of casting the spell, you can form a circle on the ground with the blood
 
 #### Summon Lesser Demons
 
-_Source: Xanathar's Guide to Everything, p. 167_ · [[XGE Ch 3 - Spells N-Z#Summon Lesser Demons|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 167_ [[XGE Ch 3 - Spells N-Z#Summon Lesser Demons|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -9825,7 +9825,7 @@ As part of casting the spell, you can form a circle on the ground with the blood
 
 #### Summon Shadowspawn
 
-_Source: Tasha's Cauldron of Everything, p. 113_ · [[TCE Ch 3 - Spells#Summon Shadowspawn|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 113_ [[TCE Ch 3 - Spells#Summon Shadowspawn|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -9881,7 +9881,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Summon Undead
 
-_Source: Tasha's Cauldron of Everything, p. 114_ · [[TCE Ch 3 - Spells#Summon Undead|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 114_ [[TCE Ch 3 - Spells#Summon Undead|· Read in your book]]
 
 *3rd-level necromancy*
 
@@ -9935,7 +9935,7 @@ The creature is an ally to you and your companions. In combat, the creature shar
 
 #### Sunbeam
 
-_Source: Player's Handbook, p. 279_ · [[PHB Ch 11 - Spells S#Sunbeam|Read in your book]]
+_Source: Player's Handbook, p. 279_ [[PHB Ch 11 - Spells S#Sunbeam|· Read in your book]]
 
 *6th-level evocation*
 
@@ -9957,7 +9957,7 @@ For the duration, a mote of brilliant radiance shines in your hand. It sheds bri
 
 #### Sunburst
 
-_Source: Player's Handbook, p. 279_ · [[PHB Ch 11 - Spells S#Sunburst|Read in your book]]
+_Source: Player's Handbook, p. 279_ [[PHB Ch 11 - Spells S#Sunburst|· Read in your book]]
 
 *8th-level evocation*
 
@@ -9979,7 +9979,7 @@ This spell dispels any darkness in its area that was created by a spell.
 
 #### Swift Quiver
 
-_Source: Player's Handbook, p. 279_ · [[PHB Ch 11 - Spells S#Swift Quiver|Read in your book]]
+_Source: Player's Handbook, p. 279_ [[PHB Ch 11 - Spells S#Swift Quiver|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -9999,7 +9999,7 @@ On each of your turns until the spell ends, you can use a bonus action to make t
 
 #### Sword Burst
 
-_Source: Tasha's Cauldron of Everything, p. 115_ · [[TCE Ch 3 - Spells#Sword Burst|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 115_ [[TCE Ch 3 - Spells#Sword Burst|· Read in your book]]
 
 *Conjuration cantrip*
 
@@ -10019,7 +10019,7 @@ This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level 
 
 #### Symbol
 
-_Source: Player's Handbook, p. 280_ · [[PHB Ch 11 - Spells S#Symbol|Read in your book]]
+_Source: Player's Handbook, p. 280_ [[PHB Ch 11 - Spells S#Symbol|· Read in your book]]
 
 *7th-level abjuration*
 
@@ -10061,7 +10061,7 @@ When you inscribe the glyph, choose one of the options below for its effect. Onc
 
 #### Synaptic Static
 
-_Source: Xanathar's Guide to Everything, p. 167_ · [[XGE Ch 3 - Spells N-Z#Synaptic Static|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 167_ [[XGE Ch 3 - Spells N-Z#Synaptic Static|· Read in your book]]
 
 *5th-level enchantment*
 
@@ -10081,7 +10081,7 @@ After a failed save, a target has muddled thoughts for 1 minute. During that tim
 
 #### Tasha's Caustic Brew
 
-_Source: Tasha's Cauldron of Everything, p. 115_ · [[TCE Ch 3 - Spells#Tasha's Caustic Brew|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 115_ [[TCE Ch 3 - Spells#Tasha's Caustic Brew|· Read in your book]]
 
 *1st-level evocation*
 
@@ -10101,7 +10101,7 @@ A stream of acid emanates from you in a line 30 feet long and 5 feet wide in a d
 
 #### Tasha's Mind Whip
 
-_Source: Tasha's Cauldron of Everything, p. 115_ · [[TCE Ch 3 - Spells#Tasha's Mind Whip|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 115_ [[TCE Ch 3 - Spells#Tasha's Mind Whip|· Read in your book]]
 
 *2nd-level enchantment*
 
@@ -10121,7 +10121,7 @@ You psychically lash out at one creature you can see within range. The target mu
 
 #### Tasha's Otherworldly Guise
 
-_Source: Tasha's Cauldron of Everything, p. 116_ · [[TCE Ch 3 - Spells#Tasha's Otherworldly Guise|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 116_ [[TCE Ch 3 - Spells#Tasha's Otherworldly Guise|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -10151,7 +10151,7 @@ Uttering an incantation, you draw on the magic of the Lower Planes or Upper Plan
 
 #### Telekinesis
 
-_Source: Player's Handbook, p. 280_ · [[PHB Ch 11 - Spells T-Z#Telekinesis|Read in your book]]
+_Source: Player's Handbook, p. 280_ [[PHB Ch 11 - Spells T-Z#Telekinesis|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -10179,7 +10179,7 @@ You can exert fine control on objects with your telekinetic grip, such as manipu
 
 #### Telepathic Bond
 
-_Source: Player's Handbook, p. 270_ · Called *Rary's Telepathic Bond* in the book · [[PHB Ch 11 - Spells P-R#Rary's Telepathic Bond|Read in your book]]
+_Source: Player's Handbook, p. 270_ · Called *Rary's Telepathic Bond* in the book [[PHB Ch 11 - Spells P-R#Rary's Telepathic Bond|· Read in your book]]
 
 *5th-level divination (ritual)*
 
@@ -10199,7 +10199,7 @@ Until the spell ends, the targets can communicate telepathically through the bon
 
 #### Telepathy
 
-_Source: Player's Handbook, p. 281_ · [[PHB Ch 11 - Spells T-Z#Telepathy|Read in your book]]
+_Source: Player's Handbook, p. 281_ [[PHB Ch 11 - Spells T-Z#Telepathy|· Read in your book]]
 
 *8th-level evocation*
 
@@ -10219,7 +10219,7 @@ Until the spell ends, you and the target can instantaneously share words, images
 
 #### Teleport
 
-_Source: Player's Handbook, p. 281_ · [[PHB Ch 11 - Spells T-Z#Teleport|Read in your book]]
+_Source: Player's Handbook, p. 281_ [[PHB Ch 11 - Spells T-Z#Teleport|· Read in your book]]
 
 *7th-level conjuration*
 
@@ -10266,7 +10266,7 @@ The destination you choose must be known to you, and it must be on the same plan
 
 #### Teleportation Circle
 
-_Source: Player's Handbook, p. 282_ · [[PHB Ch 11 - Spells T-Z#Teleportation Circle|Read in your book]]
+_Source: Player's Handbook, p. 282_ [[PHB Ch 11 - Spells T-Z#Teleportation Circle|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -10288,7 +10288,7 @@ You can create a permanent teleportation circle by casting this spell in the sam
 
 #### Temple of the Gods
 
-_Source: Xanathar's Guide to Everything, p. 167_ · [[XGE Ch 3 - Spells N-Z#Temple of the Gods|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 167_ [[XGE Ch 3 - Spells N-Z#Temple of the Gods|· Read in your book]]
 
 *7th-level conjuration*
 
@@ -10320,7 +10320,7 @@ Casting this spell on the same spot every day for a year makes this effect perma
 
 #### Tenser's Transformation
 
-_Source: Xanathar's Guide to Everything, p. 168_ · [[XGE Ch 3 - Spells N-Z#Tenser's Transformation|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 168_ [[XGE Ch 3 - Spells N-Z#Tenser's Transformation|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -10352,7 +10352,7 @@ Immediately after the spell ends, you must succeed on a DC 15 Constitution savin
 
 #### Thaumaturgy
 
-_Source: Player's Handbook, p. 282_ · [[PHB Ch 11 - Spells T-Z#Thaumaturgy|Read in your book]]
+_Source: Player's Handbook, p. 282_ [[PHB Ch 11 - Spells T-Z#Thaumaturgy|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -10377,7 +10377,7 @@ You manifest a minor wonder, a sign of supernatural power, within range. You cre
 
 #### Thorn Whip
 
-_Source: Player's Handbook, p. 282_ · [[PHB Ch 11 - Spells T-Z#Thorn Whip|Read in your book]]
+_Source: Player's Handbook, p. 282_ [[PHB Ch 11 - Spells T-Z#Thorn Whip|· Read in your book]]
 
 *Transmutation cantrip*
 
@@ -10397,7 +10397,7 @@ This spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level 
 
 #### Thunder Step
 
-_Source: Xanathar's Guide to Everything, p. 168_ · [[XGE Ch 3 - Spells N-Z#Thunder Step|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 168_ [[XGE Ch 3 - Spells N-Z#Thunder Step|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -10419,7 +10419,7 @@ You can bring along objects as long as their weight doesn't exceed what you can 
 
 #### Thunderclap
 
-_Source: Xanathar's Guide to Everything, p. 168_ · [[XGE Ch 3 - Spells N-Z#Thunderclap|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 168_ [[XGE Ch 3 - Spells N-Z#Thunderclap|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -10439,7 +10439,7 @@ The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (
 
 #### Thunderous Smite
 
-_Source: Player's Handbook, p. 282_ · [[PHB Ch 11 - Spells T-Z#Thunderous Smite|Read in your book]]
+_Source: Player's Handbook, p. 282_ [[PHB Ch 11 - Spells T-Z#Thunderous Smite|· Read in your book]]
 
 *1st-level evocation*
 
@@ -10457,7 +10457,7 @@ The first time you hit with a melee weapon attack during this spell's duration, 
 
 #### Thunderwave
 
-_Source: Player's Handbook, p. 282_ · [[PHB Ch 11 - Spells T-Z#Thunderwave|Read in your book]]
+_Source: Player's Handbook, p. 282_ [[PHB Ch 11 - Spells T-Z#Thunderwave|· Read in your book]]
 
 *1st-level evocation*
 
@@ -10479,7 +10479,7 @@ In addition, unsecured objects that are completely within the area of effect are
 
 #### Tidal Wave
 
-_Source: Xanathar's Guide to Everything, p. 168_ · [[XGE Ch 3 - Spells N-Z#Tidal Wave|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 168_ [[XGE Ch 3 - Spells N-Z#Tidal Wave|· Read in your book]]
 
 *3rd-level conjuration*
 
@@ -10497,7 +10497,7 @@ You conjure up a wave of water that crashes down on an area within range. The ar
 
 #### Time Stop
 
-_Source: Player's Handbook, p. 283_ · [[PHB Ch 11 - Spells T-Z#Time Stop|Read in your book]]
+_Source: Player's Handbook, p. 283_ [[PHB Ch 11 - Spells T-Z#Time Stop|· Read in your book]]
 
 *9th-level transmutation*
 
@@ -10517,7 +10517,7 @@ This spell ends if one of the actions you use during this period, or any effects
 
 #### Tiny Hut
 
-_Source: Player's Handbook, p. 255_ · Called *Leomund's Tiny Hut* in the book · [[PHB Ch 11 - Spells H-L#Leomund's Tiny Hut|Read in your book]]
+_Source: Player's Handbook, p. 255_ · Called *Leomund's Tiny Hut* in the book [[PHB Ch 11 - Spells H-L#Leomund's Tiny Hut|· Read in your book]]
 
 *3rd-level evocation (ritual)*
 
@@ -10539,7 +10539,7 @@ Until the spell ends, you can command the interior to become dimly lit or dark. 
 
 #### Tiny Servant
 
-_Source: Xanathar's Guide to Everything, p. 168_ · [[XGE Ch 3 - Spells N-Z#Tiny Servant|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 168_ [[XGE Ch 3 - Spells N-Z#Tiny Servant|· Read in your book]]
 
 *3rd-level transmutation*
 
@@ -10584,7 +10584,7 @@ When the creature drops to 0 hit points, it reverts to its original form, and an
 
 #### Toll the Dead
 
-_Source: Xanathar's Guide to Everything, p. 169_ · [[XGE Ch 3 - Spells N-Z#Toll the Dead|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 169_ [[XGE Ch 3 - Spells N-Z#Toll the Dead|· Read in your book]]
 
 *Necromancy cantrip*
 
@@ -10604,7 +10604,7 @@ The spell's damage increases by one die when you reach 5th level (2d8 or 2d12), 
 
 #### Tongues
 
-_Source: Player's Handbook, p. 283_ · [[PHB Ch 11 - Spells T-Z#Tongues|Read in your book]]
+_Source: Player's Handbook, p. 283_ [[PHB Ch 11 - Spells T-Z#Tongues|· Read in your book]]
 
 *3rd-level divination*
 
@@ -10622,7 +10622,7 @@ This spell grants the creature you touch the ability to understand any spoken la
 
 #### Transmute Rock
 
-_Source: Xanathar's Guide to Everything, p. 169_ · [[XGE Ch 3 - Spells N-Z#Transmute Rock|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 169_ [[XGE Ch 3 - Spells N-Z#Transmute Rock|· Read in your book]]
 
 *5th-level transmutation*
 
@@ -10648,7 +10648,7 @@ If you cast the spell on a ceiling, the mud falls. Any creature under the mud wh
 
 #### Transport via Plants
 
-_Source: Player's Handbook, p. 283_ · [[PHB Ch 11 - Spells T-Z#Transport Via Plants|Read in your book]]
+_Source: Player's Handbook, p. 283_ [[PHB Ch 11 - Spells T-Z#Transport Via Plants|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -10666,7 +10666,7 @@ This spell creates a magical link between a Large or larger inanimate plant with
 
 #### Tree Stride
 
-_Source: Player's Handbook, p. 283_ · [[PHB Ch 11 - Spells T-Z#Tree Stride|Read in your book]]
+_Source: Player's Handbook, p. 283_ [[PHB Ch 11 - Spells T-Z#Tree Stride|· Read in your book]]
 
 *5th-level conjuration*
 
@@ -10686,7 +10686,7 @@ You can use this transportation ability once per round for the duration. You mus
 
 #### True Polymorph
 
-_Source: Player's Handbook, p. 283_ · [[PHB Ch 11 - Spells T-Z#True Polymorph|Read in your book]]
+_Source: Player's Handbook, p. 283_ [[PHB Ch 11 - Spells T-Z#True Polymorph|· Read in your book]]
 
 *9th-level transmutation*
 
@@ -10720,7 +10720,7 @@ If the spell becomes permanent, you no longer control the creature. It might rem
 
 #### True Resurrection
 
-_Source: Player's Handbook, p. 284_ · [[PHB Ch 11 - Spells T-Z#True Resurrection|Read in your book]]
+_Source: Player's Handbook, p. 284_ [[PHB Ch 11 - Spells T-Z#True Resurrection|· Read in your book]]
 
 *9th-level necromancy*
 
@@ -10742,7 +10742,7 @@ The spell can even provide a new body if the original no longer exists, in which
 
 #### True Seeing
 
-_Source: Player's Handbook, p. 284_ · [[PHB Ch 11 - Spells T-Z#True Seeing|Read in your book]]
+_Source: Player's Handbook, p. 284_ [[PHB Ch 11 - Spells T-Z#True Seeing|· Read in your book]]
 
 *6th-level divination*
 
@@ -10760,7 +10760,7 @@ This spell gives the willing creature you touch the ability to see things as the
 
 #### True Strike
 
-_Source: Player's Handbook, p. 284_ · [[PHB Ch 11 - Spells T-Z#True Strike|Read in your book]]
+_Source: Player's Handbook, p. 284_ [[PHB Ch 11 - Spells T-Z#True Strike|· Read in your book]]
 
 *Divination cantrip*
 
@@ -10778,7 +10778,7 @@ You extend your hand and point a finger at a target in range. Your magic grants 
 
 #### Tsunami
 
-_Source: Player's Handbook, p. 284_ · [[PHB Ch 11 - Spells T-Z#Tsunami|Read in your book]]
+_Source: Player's Handbook, p. 284_ [[PHB Ch 11 - Spells T-Z#Tsunami|· Read in your book]]
 
 *8th-level conjuration*
 
@@ -10802,7 +10802,7 @@ A creature caught in the wall can move by swimming. Because of the force of the 
 
 #### Unseen Servant
 
-_Source: Player's Handbook, p. 284_ · [[PHB Ch 11 - Spells T-Z#Unseen Servant|Read in your book]]
+_Source: Player's Handbook, p. 284_ [[PHB Ch 11 - Spells T-Z#Unseen Servant|· Read in your book]]
 
 *1st-level conjuration (ritual)*
 
@@ -10824,7 +10824,7 @@ If you command the servant to perform a task that would move it more than 60 fee
 
 #### Vampiric Touch
 
-_Source: Player's Handbook, p. 285_ · [[PHB Ch 11 - Spells T-Z#Vampiric Touch|Read in your book]]
+_Source: Player's Handbook, p. 285_ [[PHB Ch 11 - Spells T-Z#Vampiric Touch|· Read in your book]]
 
 *3rd-level necromancy*
 
@@ -10844,7 +10844,7 @@ The touch of your shadow-wreathed hand can siphon life force from others to heal
 
 #### Vicious Mockery
 
-_Source: Player's Handbook, p. 285_ · [[PHB Ch 11 - Spells T-Z#Vicious Mockery|Read in your book]]
+_Source: Player's Handbook, p. 285_ [[PHB Ch 11 - Spells T-Z#Vicious Mockery|· Read in your book]]
 
 *Enchantment cantrip*
 
@@ -10864,7 +10864,7 @@ This spell's damage increases by 1d4 when you reach 5th level (2d4), 11t
 
 #### Vitriolic Sphere
 
-_Source: Xanathar's Guide to Everything, p. 170_ · [[XGE Ch 3 - Spells N-Z#Vitriolic Sphere|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 170_ [[XGE Ch 3 - Spells N-Z#Vitriolic Sphere|· Read in your book]]
 
 *4th-level evocation*
 
@@ -10884,7 +10884,7 @@ You point at a location within range, and a glowing, 1-foot-diameter ball of eme
 
 #### Wall of Fire
 
-_Source: Player's Handbook, p. 285_ · [[PHB Ch 11 - Spells T-Z#Wall of Fire|Read in your book]]
+_Source: Player's Handbook, p. 285_ [[PHB Ch 11 - Spells T-Z#Wall of Fire|· Read in your book]]
 
 *4th-level evocation*
 
@@ -10908,7 +10908,7 @@ One side of the wall, selected by you when you cast this spell, deals 5d8 fire d
 
 #### Wall of Force
 
-_Source: Player's Handbook, p. 285_ · [[PHB Ch 11 - Spells T-Z#Wall of Force|Read in your book]]
+_Source: Player's Handbook, p. 285_ [[PHB Ch 11 - Spells T-Z#Wall of Force|· Read in your book]]
 
 *5th-level evocation*
 
@@ -10928,7 +10928,7 @@ Nothing can physically pass through the wall. It is immune to all damage and can
 
 #### Wall of Ice
 
-_Source: Player's Handbook, p. 285_ · [[PHB Ch 11 - Spells T-Z#Wall of Ice|Read in your book]]
+_Source: Player's Handbook, p. 285_ [[PHB Ch 11 - Spells T-Z#Wall of Ice|· Read in your book]]
 
 *6th-level evocation*
 
@@ -10952,7 +10952,7 @@ The wall is an object that can be damaged and thus breached. It has AC 12 and 30
 
 #### Wall of Light
 
-_Source: Xanathar's Guide to Everything, p. 170_ · [[XGE Ch 3 - Spells N-Z#Wall of Light|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 170_ [[XGE Ch 3 - Spells N-Z#Wall of Light|· Read in your book]]
 
 *5th-level evocation*
 
@@ -10978,7 +10978,7 @@ Until the spell ends, you can use an action to launch a beam of radiance from th
 
 #### Wall of Sand
 
-_Source: Xanathar's Guide to Everything, p. 170_ · [[XGE Ch 3 - Spells N-Z#Wall of Sand|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 170_ [[XGE Ch 3 - Spells N-Z#Wall of Sand|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -10996,7 +10996,7 @@ You create a wall of swirling sand on the ground at a point you can see within r
 
 #### Wall of Stone
 
-_Source: Player's Handbook, p. 287_ · [[PHB Ch 11 - Spells T-Z#Wall of Stone|Read in your book]]
+_Source: Player's Handbook, p. 287_ [[PHB Ch 11 - Spells T-Z#Wall of Stone|· Read in your book]]
 
 *5th-level evocation*
 
@@ -11024,7 +11024,7 @@ If you maintain your concentration on this spell for its whole duration, the wal
 
 #### Wall of Thorns
 
-_Source: Player's Handbook, p. 287_ · [[PHB Ch 11 - Spells T-Z#Wall of Thorns|Read in your book]]
+_Source: Player's Handbook, p. 287_ [[PHB Ch 11 - Spells T-Z#Wall of Thorns|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -11048,7 +11048,7 @@ A creature can move through the wall, albeit slowly and painfully. For every 1 f
 
 #### Wall of Water
 
-_Source: Xanathar's Guide to Everything, p. 170_ · [[XGE Ch 3 - Spells N-Z#Wall of Water|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 170_ [[XGE Ch 3 - Spells N-Z#Wall of Water|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -11068,7 +11068,7 @@ Any ranged weapon attack that enters the wall's space has disadvantage on the at
 
 #### Warding Bond
 
-_Source: Player's Handbook, p. 287_ · [[PHB Ch 11 - Spells T-Z#Warding Bond|Read in your book]]
+_Source: Player's Handbook, p. 287_ [[PHB Ch 11 - Spells T-Z#Warding Bond|· Read in your book]]
 
 *2nd-level abjuration*
 
@@ -11088,7 +11088,7 @@ The spell ends if you drop to 0 hit points or if you and the target become separ
 
 #### Warding Wind
 
-_Source: Xanathar's Guide to Everything, p. 170_ · [[XGE Ch 3 - Spells N-Z#Warding Wind|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 170_ [[XGE Ch 3 - Spells N-Z#Warding Wind|· Read in your book]]
 
 *2nd-level evocation*
 
@@ -11118,7 +11118,7 @@ The attack rolls of ranged weapon attacks have disadvantage if the attacks pass 
 
 #### Water Breathing
 
-_Source: Player's Handbook, p. 287_ · [[PHB Ch 11 - Spells T-Z#Water Breathing|Read in your book]]
+_Source: Player's Handbook, p. 287_ [[PHB Ch 11 - Spells T-Z#Water Breathing|· Read in your book]]
 
 *3rd-level transmutation (ritual)*
 
@@ -11136,7 +11136,7 @@ This spell grants up to ten willing creatures you can see within range the abili
 
 #### Water Walk
 
-_Source: Player's Handbook, p. 287_ · [[PHB Ch 11 - Spells T-Z#Water Walk|Read in your book]]
+_Source: Player's Handbook, p. 287_ [[PHB Ch 11 - Spells T-Z#Water Walk|· Read in your book]]
 
 *3rd-level transmutation (ritual)*
 
@@ -11156,7 +11156,7 @@ If you target a creature submerged in a liquid, the spell carries the target to 
 
 #### Watery Sphere
 
-_Source: Xanathar's Guide to Everything, p. 170_ · [[XGE Ch 3 - Spells N-Z#Watery Sphere|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 170_ [[XGE Ch 3 - Spells N-Z#Watery Sphere|· Read in your book]]
 
 *4th-level conjuration*
 
@@ -11182,7 +11182,7 @@ When the spell ends, the sphere falls to the ground and extinguishes all normal 
 
 #### Web
 
-_Source: Player's Handbook, p. 287_ · [[PHB Ch 11 - Spells T-Z#Web|Read in your book]]
+_Source: Player's Handbook, p. 287_ [[PHB Ch 11 - Spells T-Z#Web|· Read in your book]]
 
 *2nd-level conjuration*
 
@@ -11210,7 +11210,7 @@ The webs are flammable. Any 5-foot cube of webs exposed to fire burns away in 1 
 
 #### Weird
 
-_Source: Player's Handbook, p. 288_ · [[PHB Ch 11 - Spells T-Z#Weird|Read in your book]]
+_Source: Player's Handbook, p. 288_ [[PHB Ch 11 - Spells T-Z#Weird|· Read in your book]]
 
 *9th-level illusion*
 
@@ -11228,7 +11228,7 @@ Drawing on the deepest fears of a group of creatures, you create illusory creatu
 
 #### Whirlwind
 
-_Source: Xanathar's Guide to Everything, p. 171_ · [[XGE Ch 3 - Spells N-Z#Whirlwind|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 171_ [[XGE Ch 3 - Spells N-Z#Whirlwind|· Read in your book]]
 
 *7th-level evocation*
 
@@ -11250,7 +11250,7 @@ A restrained creature can use an action to make a Strength or Dexterity check ag
 
 #### Wind Walk
 
-_Source: Player's Handbook, p. 288_ · [[PHB Ch 11 - Spells T-Z#Wind Walk|Read in your book]]
+_Source: Player's Handbook, p. 288_ [[PHB Ch 11 - Spells T-Z#Wind Walk|· Read in your book]]
 
 *6th-level transmutation*
 
@@ -11270,7 +11270,7 @@ If a creature is in cloud form and flying when the effect ends, the creature des
 
 #### Wind Wall
 
-_Source: Player's Handbook, p. 288_ · [[PHB Ch 11 - Spells T-Z#Wind Wall|Read in your book]]
+_Source: Player's Handbook, p. 288_ [[PHB Ch 11 - Spells T-Z#Wind Wall|· Read in your book]]
 
 *3rd-level evocation*
 
@@ -11292,7 +11292,7 @@ The strong wind keeps fog, smoke, and other gases at bay. Small or smaller flyin
 
 #### Wish
 
-_Source: Player's Handbook, p. 288_ · [[PHB Ch 11 - Spells T-Z#Wish|Read in your book]]
+_Source: Player's Handbook, p. 288_ [[PHB Ch 11 - Spells T-Z#Wish|· Read in your book]]
 
 *9th-level conjuration*
 
@@ -11324,7 +11324,7 @@ The stress of casting this spell to produce any effect other than duplicating an
 
 #### Witch Bolt
 
-_Source: Player's Handbook, p. 289_ · [[PHB Ch 11 - Spells T-Z#Witch Bolt|Read in your book]]
+_Source: Player's Handbook, p. 289_ [[PHB Ch 11 - Spells T-Z#Witch Bolt|· Read in your book]]
 
 *1st-level evocation*
 
@@ -11344,7 +11344,7 @@ A beam of crackling, blue energy lances out toward a creature within range, form
 
 #### Word of Radiance
 
-_Source: Xanathar's Guide to Everything, p. 171_ · [[XGE Ch 3 - Spells N-Z#Word of Radiance|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 171_ [[XGE Ch 3 - Spells N-Z#Word of Radiance|· Read in your book]]
 
 *Evocation cantrip*
 
@@ -11364,7 +11364,7 @@ The spell's damage increases by 1d6 when you reach 5th level (2d6), 11th level (
 
 #### Word of Recall
 
-_Source: Player's Handbook, p. 289_ · [[PHB Ch 11 - Spells T-Z#Word of Recall|Read in your book]]
+_Source: Player's Handbook, p. 289_ [[PHB Ch 11 - Spells T-Z#Word of Recall|· Read in your book]]
 
 *6th-level conjuration*
 
@@ -11388,7 +11388,7 @@ None.
 
 #### Wrath of Nature
 
-_Source: Xanathar's Guide to Everything, p. 171_ · [[XGE Ch 3 - Spells N-Z#Wrath of Nature|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 171_ [[XGE Ch 3 - Spells N-Z#Wrath of Nature|· Read in your book]]
 
 *5th-level evocation*
 
@@ -11414,7 +11414,7 @@ You call out to the spirits of nature to rouse them against your enemies. Choose
 
 #### Wrathful Smite
 
-_Source: Player's Handbook, p. 289_ · [[PHB Ch 11 - Spells T-Z#Wrathful Smite|Read in your book]]
+_Source: Player's Handbook, p. 289_ [[PHB Ch 11 - Spells T-Z#Wrathful Smite|· Read in your book]]
 
 *1st-level evocation*
 
@@ -11432,7 +11432,7 @@ The next time you hit with a melee weapon attack during this spell's duration, y
 
 #### Zephyr Strike
 
-_Source: Xanathar's Guide to Everything, p. 171_ · [[XGE Ch 3 - Spells N-Z#Zephyr Strike|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 171_ [[XGE Ch 3 - Spells N-Z#Zephyr Strike|· Read in your book]]
 
 *1st-level transmutation*
 
@@ -11452,7 +11452,7 @@ Once before the spell ends, you can give yourself advantage on one weapon attack
 
 #### Zone of Truth
 
-_Source: Player's Handbook, p. 289_ · [[PHB Ch 11 - Spells T-Z#Zone of Truth|Read in your book]]
+_Source: Player's Handbook, p. 289_ [[PHB Ch 11 - Spells T-Z#Zone of Truth|· Read in your book]]
 
 *2nd-level enchantment*
 

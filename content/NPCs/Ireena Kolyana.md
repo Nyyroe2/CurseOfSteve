@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Tatiana
 created: 2026-12-22T22:43:05.310Z
-modified: 2026-12-26T19:58:10.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - npc
 ---
@@ -70,6 +70,6 @@ In the handout portrait: long brown hair, ornate pale armor, a red scarf and a l
 
 | File                                                                             | Status |
 | -------------------------------------------------------------------------------- | ------ |
-| [[Session Notes/Quests/Protect Ireena.md\|Protect Ireena]]                       | Active |
 | [[Session Notes/Quests/Keep Ireena from the Pool.md\|Keep Ireena from the Pool]] | Active |
+| [[Session Notes/Quests/Protect Ireena.md\|Protect Ireena]]                       | Active |
 

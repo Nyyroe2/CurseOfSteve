@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-26T16:34:25.380Z
-modified: 2026-11-19T02:21:06.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - race
 ---
@@ -39,9 +39,9 @@ The most widespread and adaptable people, ambitious and short-lived.
 | [[Player Characters/Sorin/Sorin.md\|Sorin]]       | \-                                    | alive  |
 | [[NPCs/Vitalis.md\|Vitalis]]                      | Vistani                               | alive  |
 | [[NPCs/Madam Eva.md\|Madam Eva]]                  | Leader of the Vistani, fortune teller | dead   |
+| [[NPCs/Kolyan Indirovich.md\|Kolyan Indirovich]]  | Burgomaster                           | dead   |
 | [[NPCs/Roman.md\|Roman]]                          | Vistana storyteller                   | alive  |
 | [[NPCs/Ismark the Lesser.md\|Ismark the Lesser]]  | Burgomaster's son                     | alive  |
-| [[NPCs/Kolyan Indirovich.md\|Kolyan Indirovich]]  | Burgomaster                           | dead   |
 | [[NPCs/Ireena Kolyana.md\|Ireena Kolyana]]        | Burgomaster's daughter                | alive  |
 
 

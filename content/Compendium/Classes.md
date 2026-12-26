@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T23:07:22.340Z
-modified: 2026-12-26T17:25:12.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - reference
   - classes
@@ -17,7 +17,7 @@ Each class has its core features (free rules), its subclasses from the Player's 
 
 ## Artificer
 
-_Source: Tasha's Cauldron of Everything, p. 9_ · [[TCE Ch 1 - Artificer#Artificer|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 9_ [[TCE Ch 1 - Artificer#Artificer|· Read in your book]]
 
 ![[miscImgs/Artificer.png]]
 
@@ -279,7 +279,7 @@ Artificers pursue many disciplines. Here are specialist options you can choose f
 
 #### Alchemist
 
-_Source: Tasha's Cauldron of Everything, p. 14_ · [[TCE Ch 1 - Artificer#Alchemist|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 14_ [[TCE Ch 1 - Artificer#Alchemist|· Read in your book]]
 
 An Alchemist is an expert at combining reagents to produce mystical effects. Alchemists use their creations to give life and to leech it away. Alchemy is the oldest of artificer traditions, and its versatility has long been valued during times of war and peace.
 
@@ -354,7 +354,7 @@ You have been exposed to so many chemicals that they pose little risk to you, an
 
 #### Armorer
 
-_Source: Tasha's Cauldron of Everything, p. 15_ · [[TCE Ch 1 - Artificer#Armorer|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 15_ [[TCE Ch 1 - Artificer#Armorer|· Read in your book]]
 
 An artificer who specializes as an Armorer modifies armor to function almost like a second skin. The armor is enhanced to hone the artificer's magic, unleash potent attacks, and generate a formidable defense. The artificer bonds with this armor, becoming one with it even as they experiment with it and refine its magical capabilities.
 
@@ -443,7 +443,7 @@ You can use this reaction a number of times equal to your proficiency bonus, and
 
 #### Artillerist
 
-_Source: Tasha's Cauldron of Everything, p. 17_ · [[TCE Ch 1 - Artificer#Artillerist|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 17_ [[TCE Ch 1 - Artificer#Artillerist|· Read in your book]]
 
 An Artillerist specializes in using magic to hurl energy, projectiles, and explosions on a battlefield. This destructive power is valued by armies in the wars on many different worlds. And when war passes, some members of this specialization seek to build a more peaceful world by using their powers to fight the resurgence of strife. The world-hopping gnome artificer Vi has been especially vocal about making things right: "It's about time we fixed things instead of blowing them all to hell."
 
@@ -517,7 +517,7 @@ You're a master at forming well-defended emplacements using your Eldritch Cannon
 
 #### Battle Smith
 
-_Source: Tasha's Cauldron of Everything, p. 18_ · [[TCE Ch 1 - Artificer#Battle Smith|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 18_ [[TCE Ch 1 - Artificer#Battle Smith|· Read in your book]]
 
 Armies require protection, and someone has to put things back together if defenses fail. A combination of protector and medic, a Battle Smith is an expert at defending others and repairing both materiel and personnel. To aid in their work, Battle Smiths are accompanied bya steel defender, a protective companion of their own creation. Many soldiers tell stories of nearly dying before being saved by a Battle Smith and a steel defender.
 
@@ -990,7 +990,7 @@ While wearing this ring, the creature can recover one expended spell slot as an 
 
 ## Barbarian
 
-_Source: Player's Handbook, p. 46_ · [[PHB Ch 3 - Barbarian#Barbarian|Read in your book]]
+_Source: Player's Handbook, p. 46_ [[PHB Ch 3 - Barbarian#Barbarian|· Read in your book]]
 
 ![[miscImgs/Barbarian.png]]
 
@@ -1152,7 +1152,7 @@ Rage burns in every barbarian's heart, a furnace that drives him or her toward g
 
 #### Path of the Berserker
 
-_Source: Player's Handbook, p. 49_ · [[PHB Ch 3 - Barbarian#Path of the Berserker|Read in your book]]
+_Source: Player's Handbook, p. 49_ [[PHB Ch 3 - Barbarian#Path of the Berserker|· Read in your book]]
 
 For some barbarians, rage is a means to an end, that end being violence. The Path of the Berserker is a path of untrammeled fury, slick with blood. As you enter the berserker's rage, you thrill in the chaos of battle, heedless of your own health or well-being.
 
@@ -1178,7 +1178,7 @@ Starting at 14th level, when you take damage from a creature that is within 5 fe
 
 #### Path of the Totem Warrior
 
-_Source: Player's Handbook, p. 50_ · [[PHB Ch 3 - Barbarian#Path of the Totem Warrior|Read in your book]]
+_Source: Player's Handbook, p. 50_ [[PHB Ch 3 - Barbarian#Path of the Totem Warrior|· Read in your book]]
 
 The Path of the Totem Warrior is a spiritual journey, as the barbarian accepts a spirit animal as guide, protector, and inspiration. In battle, your totem spirit fills you with supernatural might, adding magical fuel to your barbarian rage.
 
@@ -1228,7 +1228,7 @@ Wolf, While you're raging, you can use a bonus action on your turn to knock a La
 
 #### Path of Wild Magic
 
-_Source: Tasha's Cauldron of Everything, p. 25_ · [[TCE Ch 1 - Barbarian#Path of Wild Magic|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 25_ [[TCE Ch 1 - Barbarian#Path of Wild Magic|· Read in your book]]
 
 I don't recommend letting magic take the reins, but I'm not your mom. Live deliciously.
 
@@ -1287,7 +1287,7 @@ Whenever you roll on the Wild Magic table, you can roll the die twice and choose
 
 #### Path of the Ancestral Guardian
 
-_Source: Xanathar's Guide to Everything, p. 9_ · [[XGE Ch 1 - Barbarian#Path of the Ancestral Guardian|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 9_ [[XGE Ch 1 - Barbarian#Path of the Ancestral Guardian|· Read in your book]]
 
 Some barbarians hail from cultures that revere their ancestors. These tribes teach that the warriors of the past linger in the world as mighty spirits, who can guide and protect the living. When a barbarian who follows this path rages, the barbarian contacts the spirit world and calls on these guardian spirits for aid.
 
@@ -1321,7 +1321,7 @@ At 14th level, your ancestral spirits grow powerful enough to retaliate. When yo
 
 #### Path of the Beast
 
-_Source: Tasha's Cauldron of Everything, p. 24_ · [[TCE Ch 1 - Barbarian#Path of Beast|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 24_ [[TCE Ch 1 - Barbarian#Path of Beast|· Read in your book]]
 
 Barbarians who walk the Path of the Beast draw their rage from a bestial spark burning within their souls. That beast bursts forth in the throes of rage, physically transforming the barbarian.
 
@@ -1385,7 +1385,7 @@ You can use this feature a number of times equal to your proficiency bonus, and 
 
 #### Path of the Storm Herald
 
-_Source: Xanathar's Guide to Everything, p. 10_ · [[XGE Ch 1 - Barbarian#Path of the Storm Herald|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 10_ [[XGE Ch 1 - Barbarian#Path of the Storm Herald|· Read in your book]]
 
 All barbarians harbor a fury within. Their rage grants them superior strength, durability, and speed. Barbarians who follow the Path of the Storm Herald learn to transform that rage into a mantle of primal magic, which swirls around them. When in a fury, a barbarian of this path taps into the forces of nature to create powerful magical effects.
 
@@ -1437,7 +1437,7 @@ At 14th level, the power of the storm you channel grows mightier, lashing out at
 
 #### Path of the Zealot
 
-_Source: Xanathar's Guide to Everything, p. 11_ · [[XGE Ch 1 - Barbarian#Path of the Zealot|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 11_ [[XGE Ch 1 - Barbarian#Path of the Zealot|· Read in your book]]
 
 Some deities inspire their followers to pitch themselves into a ferocious battle fury. These barbarians are zealots, warriors who channel their rage into powerful displays of divine power.
 
@@ -1477,13 +1477,13 @@ While you're raging, having 0 hit points doesn't knock you unconscious. You stil
 
 ## Bard
 
-_Source: Player's Handbook, p. 51_ · [[PHB Ch 3 - Bard#Bard|Read in your book]]
+_Source: Player's Handbook, p. 51_ [[PHB Ch 3 - Bard#Bard|· Read in your book]]
 
 ![[miscImgs/Bard.png]]
 
 #### Class Features
 
-_Source: Player's Handbook, p. 47_ · [[PHB Ch 3 - Barbarian#Class Features|Read in your book]]
+_Source: Player's Handbook, p. 47_ [[PHB Ch 3 - Barbarian#Class Features|· Read in your book]]
 
 As a bard, you gain the following class features.
 
@@ -1542,7 +1542,7 @@ You start with the following equipment, in addition to the equipment granted by 
 | 20th  | +6                | Superior Inspiration                                 | 4              | 22           | 4   | 3   | 3   | 3   | 3   | 2   | 2   | 1   | 1   |
 #### Spellcasting
 
-_Source: Player's Handbook, p. 52_ · [[PHB Ch 3 - Bard#Spellcasting|Read in your book]]
+_Source: Player's Handbook, p. 52_ [[PHB Ch 3 - Bard#Spellcasting|· Read in your book]]
 
 You have learned to untangle and reshape the fabric of reality in harmony with your wishes and music.
 
@@ -1584,7 +1584,7 @@ You can use a musical instrument as a spellcasting focus for your bard spells.
 
 #### Bardic Inspiration
 
-_Source: Player's Handbook, p. 53_ · [[PHB Ch 3 - Bard#Bardic Inspiration|Read in your book]]
+_Source: Player's Handbook, p. 53_ [[PHB Ch 3 - Bard#Bardic Inspiration|· Read in your book]]
 
 You can inspire others through stirring words or music. To do so, you use a bonus action on your turn to choose one creature other than yourself within 60 feet of you who can hear you. That creature gains one Bardic Inspiration die, a d6.
 
@@ -1600,7 +1600,7 @@ Starting at 2nd level, you can add half your proficiency bonus, rounded down, to
 
 #### Song of Rest
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#Song of Rest|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#Song of Rest|· Read in your book]]
 
 Beginning at 2nd level, you can use soothing music or oration to help revitalize your wounded allies during a short rest. If you or any friendly creatures who can hear your performance regain hit points at the end of the short rest by spending one or more Hit Dice, each of those creatures regains an extra 1d6 hit points.
 
@@ -1608,13 +1608,13 @@ The extra hit points increase when you reach certain levels in this class: to 1d
 
 #### Bard College
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#Bard College|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#Bard College|· Read in your book]]
 
 At 3rd level, you delve into the advanced techniques of a bard college of your choice: the College of Lore or the College of Valor, both detailed at the end of the class description. Your choice grants you features at 3rd level and again at 6th and 14th level.
 
 #### Expertise
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#Expertise|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#Expertise|· Read in your book]]
 
 At 3rd level, choose two of your skill proficiencies. Your proficiency bonus is doubled for any ability check you make that uses either of the chosen proficiencies.
 
@@ -1622,25 +1622,25 @@ At 10th level, you can choose another two skill proficiencies to gain this benef
 
 #### Ability Score Improvement
 
-_Source: Player's Handbook, p. 49_ · [[PHB Ch 3 - Barbarian#Ability Score Improvement|Read in your book]]
+_Source: Player's Handbook, p. 49_ [[PHB Ch 3 - Barbarian#Ability Score Improvement|· Read in your book]]
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
 #### Font of Inspiration
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#Font of Inspiration|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#Font of Inspiration|· Read in your book]]
 
 Beginning when you reach 5th level, you regain all of your expended uses of Bardic Inspiration when you finish a short or long rest.
 
 #### Countercharm
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#Countercharm|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#Countercharm|· Read in your book]]
 
 At 6th level, you gain the ability to use musical notes or words of power to disrupt mind-influencing effects. As an action, you can start a performance that lasts until the end of your next turn. During that time, you and any friendly creatures within 30 feet of you have advantage on saving throws against being frightened or charmed. A creature must be able to hear you to gain this benefit. The performance ends early if you are incapacitated or silenced or if you voluntarily end it (no action required).
 
 #### Magical Secrets
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#Magical Secrets|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#Magical Secrets|· Read in your book]]
 
 By 10th level, you have plundered magical knowledge from a wide spectrum of disciplines. Choose two spells from any classes, including this one. A spell you choose must be of a level you can cast, as shown on the Bard table, or a cantrip.
 
@@ -1650,7 +1650,7 @@ You learn two additional spells from any classes at 14th level and again at 18th
 
 #### Superior Inspiration
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#Superior Inspiration|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#Superior Inspiration|· Read in your book]]
 
 At 20th level, when you roll initiative and have no uses of Bardic Inspiration left, you regain one use.
 
@@ -1698,7 +1698,7 @@ The way of a bard is gregarious. Bards seek each other out to swap songs and sto
 
 #### College of Lore
 
-_Source: Player's Handbook, p. 54_ · [[PHB Ch 3 - Bard#College of Lore|Read in your book]]
+_Source: Player's Handbook, p. 54_ [[PHB Ch 3 - Bard#College of Lore|· Read in your book]]
 
 Bards of the College of Lore know something about most things, collecting bits of knowledge from sources as diverse as scholarly tomes and peasant tales. Whether singing folk ballads in taverns or elaborate compositions in royal courts, these bards use their gifts to hold audiences spellbound. When the applause dies down, the audience members might find themselves questioning everything they held to be true, from their faith in the priesthood of the local temple to their loyalty to the king.
 
@@ -1724,7 +1724,7 @@ Starting at 14th level, when you make an ability check, you can expend one use o
 
 #### College of Valor
 
-_Source: Player's Handbook, p. 55_ · [[PHB Ch 3 - Bard#College of Valor|Read in your book]]
+_Source: Player's Handbook, p. 55_ [[PHB Ch 3 - Bard#College of Valor|· Read in your book]]
 
 Bards of the College of Valor are daring skalds whose tales keep alive the memory of the great heroes of the past, and thereby inspire a new generation of heroes. These bards gather in mead halls or around great bonfires to sing the deeds of the mighty, both past and present. They travel the land to witness great events firsthand and to ensure that the memory of those events doesn't pass from the world. With their songs, they inspire others to reach the same heights of accomplishment as the heroes of old.
 
@@ -1748,7 +1748,7 @@ At 14th level, you have mastered the art of weaving spellcasting and weapon use 
 
 #### College of Creation
 
-_Source: Tasha's Cauldron of Everything, p. 28_ · [[TCE Ch 1 - Bard#College Creation|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 28_ [[TCE Ch 1 - Bard#College Creation|· Read in your book]]
 
 Bards believe the cosmos is a work of art, the creation of the first dragons and gods. That creative work included harmonies that continue to resound through existence today, a power known as the Song of Creation. The bards of the College of Creation draw on that primeval song through dance, music, and poetry, and their teachers share this lesson: "Before the sun and the moon, there was the Song, and its music awoke the first dawn. Its melodies so delighted the stones and trees that some of them gained a voice of their own. And now they sing too. Learn the Song, students, and you too can teach the mountains to sing and dance."
 
@@ -1826,7 +1826,7 @@ You are no longer limited by gp value when creating items with Performance of Cr
 
 #### College of Eloquence
 
-_Source: Tasha's Cauldron of Everything, p. 29_ · [[TCE Ch 1 - Bard#College of Eloquence|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 29_ [[TCE Ch 1 - Bard#College of Eloquence|· Read in your book]]
 
 Adherents of the College of Eloquence master the art of oratory. These bards wield a blend of logic and theatrical wordplay, winning over skeptics and detractors with logical arguments and plucking at heartstrings to appeal to the emotions of audiences.
 
@@ -1866,7 +1866,7 @@ The cleric class receives new features and subclasses in this section.
 
 #### College of Glamour
 
-_Source: Xanathar's Guide to Everything, p. 14_ · [[XGE Ch 1 - Bard#College of Glamour|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 14_ [[XGE Ch 1 - Bard#College of Glamour|· Read in your book]]
 
 The College of Glamour is the home of bards who mastered their craft in the vibrant realm of the Feywild or under the tutelage of someone who dwelled there. Tutored by satyrs, eladrin, and other fey, these bards learn to use their magic to delight and captivate others.
 
@@ -1913,7 +1913,7 @@ Once you assume this majestic presence, you can't do so again until you finish a
 
 #### College of Swords
 
-_Source: Xanathar's Guide to Everything, p. 15_ · [[XGE Ch 1 - Bard#College of Swords|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 15_ [[XGE Ch 1 - Bard#College of Swords|· Read in your book]]
 
 Bards of the College of Swords are called blades, and they entertain through daring feats of weapon prowess. Blades perform stunts such as sword swallowing, knife throwing and juggling, and mock combats. Though they use their weapons to entertain, they are also highly trained and skilled warriors in their own right.
 
@@ -1960,7 +1960,7 @@ Starting at 14th level, whenever you use a Blade Flourish option, you can roll a
 
 #### College of Whispers
 
-_Source: Xanathar's Guide to Everything, p. 16_ · [[XGE Ch 1 - Bard#College of Whispers|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 16_ [[XGE Ch 1 - Bard#College of Whispers|· Read in your book]]
 
 Most folk are happy to welcome a bard into their midst. Bards of the College of Whispers use this to their advantage. They appear to be like other bards, sharing news, singing songs, and telling tales to the audiences they gather. In truth, the College of Whispers teaches its students that they are wolves among sheep. These bards use their knowledge and magic to uncover secrets and turn them against others through extortion and threats. Many other bards hate the College of Whispers, viewing it as a parasite that uses a bard's reputation to acquire wealth and power. For this reason, members of this college rarely reveal their true nature. They typically claim to follow some other college, or they keep their actual calling secret in order to infiltrate and exploit royal courts and other settings of power.
 
@@ -2196,7 +2196,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 ## Cleric
 
-_Source: Player's Handbook, p. 56_ · [[PHB Ch 3 - Cleric#Cleric|Read in your book]]
+_Source: Player's Handbook, p. 56_ [[PHB Ch 3 - Cleric#Cleric|· Read in your book]]
 
 ![[miscImgs/Cleric.png]]
 
@@ -2396,7 +2396,7 @@ Each domain's description gives examples of deities who have influence over that
 
 #### Knowledge Domain
 
-_Source: Player's Handbook, p. 59_ · [[PHB Ch 3 - Cleric#Knowledge Domain|Read in your book]]
+_Source: Player's Handbook, p. 59_ [[PHB Ch 3 - Cleric#Knowledge Domain|· Read in your book]]
 
 The gods of knowledge, including Oghma, Boccob, Gilean, Aureon, and Thoth, value learning and understanding above all. Some teach that knowledge is to be gathered and shared in libraries and universities, or promote the practical knowledge of craft and invention. Some deities hoard knowledge and keep its secrets to themselves. And some promise their followers that they will gain tremendous power if they unlock the secrets of the multiverse. Followers of these gods study esoteric lore, collect old tomes, delve into the secret places of the earth, and learn all they can. Some gods of knowledge promote the practical knowledge of craft and invention, including smith deities like Gond, Reorx, Onatar, Moradin, Hephaestus, and Goibhniu.
 
@@ -2448,7 +2448,7 @@ If the object was owned by another creature in the recent past (within a number 
 
 #### Life Domain
 
-_Source: Player's Handbook, p. 60_ · [[PHB Ch 3 - Cleric#Life Domain|Read in your book]]
+_Source: Player's Handbook, p. 60_ [[PHB Ch 3 - Cleric#Life Domain|· Read in your book]]
 
 The Life domain focuses on the vibrant positive energy, one of the fundamental forces of the universe, that sustains all life. The gods of life promote vitality and health through healing the sick and wounded, caring for those in need, and driving away the forces of death and undeath. Almost any non-evil deity can claim influence over this domain, particularly agricultural deities (such as Chauntea, Arawai, and Demeter), sun gods (such as Lathander, Pelor, and Re-Horakhty), gods
 
@@ -2492,7 +2492,7 @@ Starting at 17th level, when you would normally roll one or more dice to restore
 
 #### Light Domain
 
-_Source: Player's Handbook, p. 60_ · [[PHB Ch 3 - Cleric#Light Domain|Read in your book]]
+_Source: Player's Handbook, p. 60_ [[PHB Ch 3 - Cleric#Light Domain|· Read in your book]]
 
 Gods of light, including Helm, Lathander, Pholtus, Branchala, the Silver Flame, Belenus, Apollo, and Re-Horakhty, promote the ideals of rebirth and renewal, truth, vigilance, and beauty, often using the symbol of the sun. Some of these gods are portrayed as the sun itself or as a charioteer who guides the sun across the sky. Others are tireless sentinels whose eyes pierce every shadow and see through every deception. Some are deities of beauty and artistry, who teach that art is a vehicle for the soul's improvement. Clerics of a god of light are enlightened souls infused with radiance and the power of their gods' discerning vision, charged with chasing away lies and burning away darkness.
 
@@ -2536,7 +2536,7 @@ Starting at 17th level, you can use your action to activate an aura of sunlight 
 
 #### Nature Domain
 
-_Source: Player's Handbook, p. 61_ · [[PHB Ch 3 - Cleric#Nature Domain|Read in your book]]
+_Source: Player's Handbook, p. 61_ [[PHB Ch 3 - Cleric#Nature Domain|· Read in your book]]
 
 Gods of nature are as varied as the natural world itself, from inscrutable gods of the deep forests (such as Silvanus, Obad-Hai, Chislev, Balinor, and Pan) to friendly deities associated with particular springs and groves (such as Eldath). Druids revere nature as a whole and might serve one of these deities, practicing mysterious rites and reciting all-but-forgotten prayers in their own secret tongue. But many of these gods have clerics as well, champions who take a more active role in advancing the interests of a particular nature god. These clerics might hunt the evil monstrosities that despoil the woodlands, bless the harvest of the faithful, or wither the crops of those who anger their gods.
 
@@ -2580,7 +2580,7 @@ At 17th level, you gain the ability to command animals and plant creatures. Whil
 
 #### Tempest Domain
 
-_Source: Player's Handbook, p. 62_ · [[PHB Ch 3 - Cleric#Tempest Domain|Read in your book]]
+_Source: Player's Handbook, p. 62_ [[PHB Ch 3 - Cleric#Tempest Domain|· Read in your book]]
 
 Gods whose portfolios include the Tempest domain, including Talos, Umberlee, Kord, Zeboim, the Devourer, Zeus, and Thor, govern storms, sea, and sky. They include gods of lightning and thunder, gods of earthquakes, some fire gods, and certain gods of violence, physical strength, and courage. In some pantheons, a god of this domain rules over other deities and is known for swift justice delivered by thunderbolts. In the pantheons of seafaring people, gods of this domain are ocean deities and the patrons of sailors. Tempest gods send their clerics to inspire fear in the common folk, either to keep those folk on the path of righteousness or to encourage them to offer sacrifices of propitiation to ward off divine wrath.
 
@@ -2624,7 +2624,7 @@ At 17th level, you have a flying speed equal to your current walking speed whene
 
 #### Trickery Domain
 
-_Source: Player's Handbook, p. 62_ · [[PHB Ch 3 - Cleric#Trickery Domain|Read in your book]]
+_Source: Player's Handbook, p. 62_ [[PHB Ch 3 - Cleric#Trickery Domain|· Read in your book]]
 
 Gods of trickery, such as Tymora, Beshaba, Olidammara, the Traveler, Garl Glittergold, and Loki, are mischief-makers and instigators who stand as a constant challenge to the accepted order among both gods and mortals. They're patrons of thieves, scoundrels, gamblers, rebels, and liberators. Their clerics are a disruptive force in the world, puncturing pride, mocking tyrants, stealing from the rich, freeing captives, and flouting hollow traditions. They prefer subterfuge, pranks, deception, and theft rather than direct confrontation.
 
@@ -2666,7 +2666,7 @@ At 17th level, you can create up to four duplicates of yourself, instead of one,
 
 #### War Domain
 
-_Source: Player's Handbook, p. 63_ · [[PHB Ch 3 - Cleric#War Domain|Read in your book]]
+_Source: Player's Handbook, p. 63_ [[PHB Ch 3 - Cleric#War Domain|· Read in your book]]
 
 ***War has many manifestations.*** It can make heroes of ordinary people. It can be desperate and horrific, with acts of cruelty and cowardice eclipsing instances of excellence and courage. In either case, the gods of war watch over warriors and reward them for their great deeds. The clerics of such gods excel in battle, inspiring others to fight the good fight or offering acts of violence as prayers. Gods of war include champions of honor and chivalry (such as Torm, Heironeous, and Kiri- Jolith) as well as gods of destruction and pillage (such as Erythnul, the Fury, Gruumsh, and Ares) and gods of conquest and domination (such as Bane, Hextor, and Maglubiyet). Other war gods (such as Tempus, Nike, and Nuada) take a more neutral stance, promoting war in all its manifestations and supporting warriors in any circumstance.
 
@@ -2708,7 +2708,7 @@ At 17th level, you gain resistance to bludgeoning, piercing, and slashing damage
 
 #### Death Domain
 
-_Source: Dungeon Master's Guide, p. 96_ · [[DMG Ch 4 - Nonplayer Characters#Cleric: Death Domain|Read in your book]]
+_Source: Dungeon Master's Guide, p. 96_ [[DMG Ch 4 - Nonplayer Characters#Cleric: Death Domain|· Read in your book]]
 
 > **DM approval needed.** The *Dungeon Master's Guide* presents this domain for evil NPC clerics. A player can take it only with the DM's approval.
 
@@ -2767,7 +2767,7 @@ Starting at 17th level, when the cleric casts a necromancy spell of 1st through 
 
 #### Forge Domain
 
-_Source: Xanathar's Guide to Everything, p. 18_ · [[XGE Ch 1 - Cleric#Forge Domain|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 18_ [[XGE Ch 1 - Cleric#Forge Domain|· Read in your book]]
 
 The gods of the forge are patrons of artisans who work with metal, from a humble blacksmith who keeps a village in horseshoes and plow blades to the mighty elf artisan whose diamond-tipped arrows of mithral have felled demon lords. The gods of the forge teach that, with patience and hard work, even the most intractable metal can be transformed from a lump of ore to a beau-ti fully wrought object. Clerics of these deities search for objects lost to the forces of darkness, liberate mines overrun by orcs, and uncover rare and wondrous materials necessary to create potent magic items. Followers of these gods take great pride in their work, and they are willing to craft and use heavy armor and powerful weapons to protect them. Deities of this domain include Gond, Reorx, Onatar, Moradin, Hephaestus, and Goibhniu.
 
@@ -2831,7 +2831,7 @@ At 17th level, your blessed affinity with fire and metal becomes more powerful:
 
 #### Grave Domain
 
-_Source: Xanathar's Guide to Everything, p. 19_ · [[XGE Ch 1 - Cleric#Grave Domain|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 19_ [[XGE Ch 1 - Cleric#Grave Domain|· Read in your book]]
 
 Gods of the grave watch over the line between life and death. To these deities, death and the afterlife are a foundational part of the multiverse. To desecrate the peace of the dead is an abomination. Deities of the grave include Kelemvor, Wee Jas, the ancestral spirits of the Undying Court, Hades, Anubis, and Osiris. Followers of these deities seek to put wandering spirits to rest, destroy the undead, and ease the suffering of the dying. Their magic also allows them to stave off death fora time, particularly for a person who still has some great work to accomplish in the world. This is a delay of death, not a denial of it, for death will eventually get its due.
 
@@ -2887,7 +2887,7 @@ Starting at 17th level, you can seize a trace of vitality from a parting soul an
 
 #### Order Domain
 
-_Source: Tasha's Cauldron of Everything, p. 31_ · [[TCE Ch 1 - Cleric#Order Domain|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 31_ [[TCE Ch 1 - Cleric#Order Domain|· Read in your book]]
 
 The Order Domain represents discipline, as well as devotion to the laws that govern a society, an institution, or a philosophy. Clerics of Order meditate on logic and justice as they serve their gods, examples of which appear in the Order Deities table.
 
@@ -2962,7 +2962,7 @@ Enemies you designate for destruction wilt under the combined efforts of you and
 
 #### Peace Domain
 
-_Source: Tasha's Cauldron of Everything, p. 32_ · [[TCE Ch 1 - Cleric#Peace Domain|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 32_ [[TCE Ch 1 - Cleric#Peace Domain|· Read in your book]]
 
 The balm of peace thrives at the heart of healthy communities, between friendly nations, and in the souls of the kindhearted. The gods of peace inspire people of all sorts to resolve conflict and to stand up against those forces that try to prevent peace from flourishing. See the Peace Deities table for a list of some of the gods associated with this domain.
 
@@ -3033,7 +3033,7 @@ The benefits of your Emboldening Bond and Protective Bond features now work when
 
 #### Twilight Domain
 
-_Source: Tasha's Cauldron of Everything, p. 34_ · [[TCE Ch 1 - Cleric#Twilight Domain|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 34_ [[TCE Ch 1 - Cleric#Twilight Domain|· Read in your book]]
 
 The twilit transition from light into darkness often brings calm and even joy, as the day's labors end and the hours of rest begin. The darkness can also bring terrors, but the gods of twilight guard against the horrors of the night. Clerics who serve these deities, examples of which appear on the Twilight Deities table, bring comfort to those who seek rest and protect them by venturing into the encroaching darkness to ensure that the dark is a comfort, not a terror.
 
@@ -3267,7 +3267,7 @@ The twilight that you summon offers a protective embrace: you and your allies ha
 
 ## Druid
 
-_Source: Player's Handbook, p. 64_ · [[PHB Ch 3 - Druid#Druid|Read in your book]]
+_Source: Player's Handbook, p. 64_ [[PHB Ch 3 - Druid#Druid|· Read in your book]]
 
 ![[miscImgs/Druid.png]]
 
@@ -3455,7 +3455,7 @@ At a local scale, druids are organized into circles that share certain perspecti
 
 #### Circle of the Land
 
-_Source: Player's Handbook, p. 68_ · [[PHB Ch 3 - Druid#Circle of the Land|Read in your book]]
+_Source: Player's Handbook, p. 68_ [[PHB Ch 3 - Druid#Circle of the Land|· Read in your book]]
 
 The Circle of the Land is made up of mystics and sages who safeguard ancient knowledge and rites through a vast oral tradition. These druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle's wisest members preside as the chief priests of communities that hold to the Old Faith and serve as advisors to the rulers of those folk. As a member of this circle, your magic is influenced by the land where you were initiated into the circle's mysterious rites.
 
@@ -3565,7 +3565,7 @@ The creature is aware of this effect before it makes its attack against you.
 
 #### Circle of the Moon
 
-_Source: Player's Handbook, p. 69_ · [[PHB Ch 3 - Druid#Circle of the Moon|Read in your book]]
+_Source: Player's Handbook, p. 69_ [[PHB Ch 3 - Druid#Circle of the Moon|· Read in your book]]
 
 Druids of the Circle of the Moon are fierce guardians of the wilds. Their order gathers under the full moon to share news and trade warnings. They haunt the deepest parts of the wilderness, where they might go for weeks on end before crossing paths with another humanoid creature, let alone another druid.
 
@@ -3609,7 +3609,7 @@ The druids of Eberron hold animistic beliefs completely unconnected to the Sover
 
 #### Circle of Dreams
 
-_Source: Xanathar's Guide to Everything, p. 22_ · [[XGE Ch 1 - Druid#Circle of Dreams|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 22_ [[XGE Ch 1 - Druid#Circle of Dreams|· Read in your book]]
 
 Druids who are members of the Circle of Dreams hail from regions that have strong ties to the Feywild and its dreamlike realms. The druids' guardianship of the natural world makes for a natural alliance between them and good-aligned fey. These druids seek to fill the world with dreamy wonder. Their magic mends wounds and brings joy to downcast hearts, and the realms they protect are gleaming, fruitful places, where dream and reality blur together and where the weary can find rest.
 
@@ -3649,7 +3649,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### Circle of the Shepherd
 
-_Source: Xanathar's Guide to Everything, p. 23_ · [[XGE Ch 1 - Druid#Circle of the Shepherd|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 23_ [[XGE Ch 1 - Druid#Circle of the Shepherd|· Read in your book]]
 
 Druids of the Circle of the Shepherd commune with the spirits of nature, especially the spirits of beasts and the fey, and call to those spirits for aid. These druids recognize that all living things play a role in the natural world, yet they focus on protecting animals and fey creatures that have difficulty defending themselves. Shepherds, as they are known, see such creatures as their charges. They ward off monsters that threaten them, rebuke hunters who kill more prey than necessary, and prevent civilization from encroaching on rare animal habitats and on sites sacred to the fey. Many of these druids are happiest far from cities and towns, content to spend their days in the company of animals and the fey creatures of the wilds.
 
@@ -3703,7 +3703,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### Circle of Spores
 
-_Source: Tasha's Cauldron of Everything, p. 36_ · [[TCE Ch 1 - Druid#Circle of Spores|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 36_ [[TCE Ch 1 - Druid#Circle of Spores|· Read in your book]]
 
 Druids of the Circle of Spores find beauty in decay. They see within mold and other fungi the ability to transform lifeless material into abundant, albeit somewhat strange, life. These druids believe that life and death are parts of a grand cycle, with one leading to the other and then back again. Death isn't the end of life, but instead a change of state that sees life shift into a new form.
 
@@ -3771,7 +3771,7 @@ The fungal spores in your body alter you: you can't be blinded, deafened, fright
 
 #### Circle of Stars
 
-_Source: Tasha's Cauldron of Everything, p. 38_ · [[TCE Ch 1 - Druid#Circle of Stars|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 38_ [[TCE Ch 1 - Druid#Circle of Stars|· Read in your book]]
 
 The Circle of Stars allows druids to draw on the power of starlight. These druids have tracked heavenly patterns since time immemorial, discovering secrets hidden amid the constellations. By revealing and understanding these secrets, the Circle of the Stars seeks to harness the powers of the cosmos.
 
@@ -3846,7 +3846,7 @@ While in your Starry Form, you become partially incorporeal, giving you resistan
 
 #### Circle of Wildfire
 
-_Source: Tasha's Cauldron of Everything, p. 39_ · [[TCE Ch 1 - Druid#Circle of Wildfire|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 39_ [[TCE Ch 1 - Druid#Circle of Wildfire|· Read in your book]]
 
 Druids within the Circle of Wildfire understand that destruction is sometimes the precursor of creation, such as when a forest fire promotes later growth. These druids bond with a primal spirit that harbors both destructive and creative power, allowing the druids to create controlled flames that burn away one thing but give life to another.
 
@@ -4130,7 +4130,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 ## Fighter
 
-_Source: Player's Handbook, p. 70_ · [[PHB Ch 3 - Fighter#Fighter|Read in your book]]
+_Source: Player's Handbook, p. 70_ [[PHB Ch 3 - Fighter#Fighter|· Read in your book]]
 
 ![[miscImgs/Fighter.png]]
 
@@ -4333,7 +4333,7 @@ Different fighters choose different approaches to perfecting their fighting prow
 
 #### Champion
 
-_Source: Player's Handbook, p. 72_ · [[PHB Ch 3 - Fighter#Champion|Read in your book]]
+_Source: Player's Handbook, p. 72_ [[PHB Ch 3 - Fighter#Champion|· Read in your book]]
 
 The archetypal Champion focuses on the development of raw physical power honed to deadly perfection. Those who model themselves on this archetype combine rigorous training with physical excellence to deal devastating blows.
 
@@ -4361,7 +4361,7 @@ At 18th level, you attain the pinnacle of resilience in battle. At the start of 
 
 #### Battle Master
 
-_Source: Player's Handbook, p. 73_ · [[PHB Ch 3 - Fighter#Battle Master|Read in your book]]
+_Source: Player's Handbook, p. 73_ [[PHB Ch 3 - Fighter#Battle Master|· Read in your book]]
 
 Those who emulate the archetypal Battle Master employ martial techniques passed down through generations. To a Battle Master, combat is an academic field, sometimes including subjects beyond battle such as weaponsmithing and calligraphy. Not every fighter absorbs the lessons of history, theory, and artistry that are reflected in the Battle Master archetype, but those who do are well-rounded fighters of great skill and knowledge.
 
@@ -4442,7 +4442,7 @@ The maneuvers are presented in alphabetical order.
 
 #### Eldritch Knight
 
-_Source: Player's Handbook, p. 74_ · [[PHB Ch 3 - Fighter#Eldritch Knight|Read in your book]]
+_Source: Player's Handbook, p. 74_ [[PHB Ch 3 - Fighter#Eldritch Knight|· Read in your book]]
 
 The archetypal Eldritch Knight combines the martial mastery common to all fighters with a careful study of magic. Eldritch Knights use magical techniques similar to those practiced by wizards. They focus their study on two of the eight schools of magic: abjuration and evocation. Abjuration spells grant an Eldritch Knight additional protection in battle, and evocation spells deal damage to many foes at once, extending the fighter's reach in combat. These knights learn a comparatively small number of spells, committing them to memory instead of keeping them in a spellbook.
 
@@ -4521,7 +4521,7 @@ Starting at 18th level, when you use your action to cast a spell, you can make o
 
 #### Arcane Archer
 
-_Source: Xanathar's Guide to Everything, p. 28_ · [[XGE Ch 1 - Fighter#Arcane Archer|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 28_ [[XGE Ch 1 - Fighter#Arcane Archer|· Read in your book]]
 
 An Arcane Archer studies a unique elven method of archery that weaves magic into attacks to produce supernatural effects. Arcane Archers are some of the most elite warriors among the elves. They stand watch over the fringes of elven domains, keeping a keen eye out for trespassers and using magic-infused arrows to defeat monsters and invaders before they can reach elven settlements. Over the centuries, the methods of these elf archers have been learned by members of other races who can also balance arcane aptitude with archery.
 
@@ -4558,7 +4558,7 @@ Starting at 15th level, your magical archery is available whenever battle starts
 
 #### Cavalier
 
-_Source: Xanathar's Guide to Everything, p. 30_ · [[XGE Ch 1 - Fighter#Cavalier|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 30_ [[XGE Ch 1 - Fighter#Cavalier|· Read in your book]]
 
 The archetypal Cavalier excels at mounted combat. Usually born among the nobility and raised at court, a Cavalier is equally at home leading a cavalry charge or exchanging repartee at a state dinner. Cavaliers also learn how to guard those in their charge from harm, often serving as the protectors of their superiors and of the weak. Compelled to right wrongs or earn prestige, many of these fighters leave their lives of comfort to embark on glorious adventure.
 
@@ -4611,7 +4611,7 @@ Starting at 18th level, you respond to danger with extraordinary vigilance. In c
 
 #### Psi Warrior
 
-_Source: Tasha's Cauldron of Everything, p. 42_ · [[TCE Ch 1 - Fighter#Psi Warrior|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 42_ [[TCE Ch 1 - Fighter#Psi Warrior|· Read in your book]]
 
 Awake to the psionic power within, a Psi Warrior is a fighter who augments their physical might with psi-infused weapon strikes, telekinetic lashes, and barriers of mental force. Many githyanki train to become such warriors, as do some of the most disciplined high elves. In the world of Eberron, many young kalashtar dream of becoming Psi Warriors.
 
@@ -4669,7 +4669,7 @@ Once you cast the spell with this feature, you can't do so again until you finis
 
 #### Rune Knight
 
-_Source: Tasha's Cauldron of Everything, p. 44_ · [[TCE Ch 1 - Fighter#Rune Knight|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 44_ [[TCE Ch 1 - Fighter#Rune Knight|· Read in your book]]
 
 Rune Knights enhance their martial prowess using the supernatural power of runes, an ancient practice that originated with giants. Rune cutters can be found among any family of giants, and you likely learned your methods first or second hand from such a mystical artisan. Whether you found the giant's work carved into a hill or cave, learned of the runes from a sage, or met the giant in person, you studied the giant's craft and learned how to apply magic runes to empower your equipment.
 
@@ -4764,7 +4764,7 @@ You learn how to amplify your rune-powered transformation. As a result, the extr
 
 #### Samurai
 
-_Source: Xanathar's Guide to Everything, p. 31_ · [[XGE Ch 1 - Fighter#Samurai|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 31_ [[XGE Ch 1 - Fighter#Samurai|· Read in your book]]
 
 The Samurai is a fighter who draws on an implacable fighting spirit to overcome enemies. A Samurai's resolve is nearly unbreakable, and the enemies in a Samurai's path have two choices: yield or die fighting.
 
@@ -4811,13 +4811,13 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 ## Monk
 
-_Source: Player's Handbook, p. 77_ · [[PHB Ch 3 - Monk#Creating a Monk|Read in your book]] (opens at Creating a Monk)
+_Source: Player's Handbook, p. 77_ [[PHB Ch 3 - Monk#Creating a Monk|· Read in your book]] (opens at Creating a Monk)
 
 ![[miscImgs/Monk.png]]
 
 #### Class Features
 
-_Source: Player's Handbook, p. 47_ · [[PHB Ch 3 - Barbarian#Class Features|Read in your book]]
+_Source: Player's Handbook, p. 47_ [[PHB Ch 3 - Barbarian#Class Features|· Read in your book]]
 
 As a monk, you gain the following class features.
 
@@ -4875,13 +4875,13 @@ You start with the following equipment, in addition to the equipment granted by 
 | 20th  | +6                | 1d10         | 20        | +30 ft.            | Perfect Self                                     |
 #### Unarmored Defense
 
-_Source: Player's Handbook, p. 48_ · [[PHB Ch 3 - Barbarian#Unarmored Defense|Read in your book]]
+_Source: Player's Handbook, p. 48_ [[PHB Ch 3 - Barbarian#Unarmored Defense|· Read in your book]]
 
 Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.
 
 #### Martial Arts
 
-_Source: Player's Handbook, p. 78_ · [[PHB Ch 3 - Monk#Martial Arts|Read in your book]]
+_Source: Player's Handbook, p. 78_ [[PHB Ch 3 - Monk#Martial Arts|· Read in your book]]
 
 At 1st level, your practice of martial arts gives you mastery of combat styles that use unarmed strikes and monk weapons, which are shortswords and any simple melee weapons that don't have the two-handed or heavy property.
 
@@ -4919,7 +4919,7 @@ You can spend 1 ki point to take the Disengage or Dash action as a bonus action 
 
 #### Unarmored Movement
 
-_Source: Player's Handbook, p. 78_ · [[PHB Ch 3 - Monk#Unarmored Movement|Read in your book]]
+_Source: Player's Handbook, p. 78_ [[PHB Ch 3 - Monk#Unarmored Movement|· Read in your book]]
 
 Starting at 2nd level, your speed increases by 10 feet while you are not wearing armor or wielding a shield. This bonus increases when you reach certain monk levels, as shown in the Monk table.
 
@@ -4927,13 +4927,13 @@ At 9th level, you gain the ability to move along vertical surfaces and across li
 
 #### Monastic Tradition
 
-_Source: Player's Handbook, p. 78_ · [[PHB Ch 3 - Monk#Monastic Tradition|Read in your book]]
+_Source: Player's Handbook, p. 78_ [[PHB Ch 3 - Monk#Monastic Tradition|· Read in your book]]
 
 When you reach 3rd level, you commit yourself to a monastic tradition: the Way of the Open Hand, the Way of Shadow, or the Way of the Four Elements, all detailed at the end of the class description. Your tradition grants you features at 3rd level and again at 6th, 11th, and 17th level.
 
 #### Deflect Missiles
 
-_Source: Player's Handbook, p. 78_ · [[PHB Ch 3 - Monk#Deflect Missiles|Read in your book]]
+_Source: Player's Handbook, p. 78_ [[PHB Ch 3 - Monk#Deflect Missiles|· Read in your book]]
 
 Starting at 3rd level, you can use your reaction to deflect or catch the missile when you are hit by a ranged weapon attack. When you do so, the damage you take from the attack is reduced by 1d10 + your Dexterity modifier + your monk level.
 
@@ -4941,61 +4941,61 @@ If you reduce the damage to 0, you can catch the missile if it is small enough f
 
 #### Ability Score Improvement
 
-_Source: Player's Handbook, p. 49_ · [[PHB Ch 3 - Barbarian#Ability Score Improvement|Read in your book]]
+_Source: Player's Handbook, p. 49_ [[PHB Ch 3 - Barbarian#Ability Score Improvement|· Read in your book]]
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
 #### Slow Fall
 
-_Source: Player's Handbook, p. 78_ · [[PHB Ch 3 - Monk#Slow Fall|Read in your book]]
+_Source: Player's Handbook, p. 78_ [[PHB Ch 3 - Monk#Slow Fall|· Read in your book]]
 
 Beginning at 4th level, you can use your reaction when you fall to reduce any falling damage you take by an amount equal to five times your monk level.
 
 #### Extra Attack
 
-_Source: Player's Handbook, p. 49_ · [[PHB Ch 3 - Barbarian#Extra Attack|Read in your book]]
+_Source: Player's Handbook, p. 49_ [[PHB Ch 3 - Barbarian#Extra Attack|· Read in your book]]
 
 Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 #### Stunning Strike
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Stunning Strike|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Stunning Strike|· Read in your book]]
 
 Starting at 5th level, you can interfere with the flow of ki in an opponent's body. When you hit another creature with a melee weapon attack, you can spend 1 ki point to attempt a stunning strike. The target must succeed on a Constitution saving throw or be stunned until the end of your next turn.
 
 #### Ki-Empowered Strikes
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Ki-Empowered Strikes|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Ki-Empowered Strikes|· Read in your book]]
 
 Starting at 6th level, your unarmed strikes count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.
 
 #### Evasion
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Evasion|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Evasion|· Read in your book]]
 
 At 7th level, your instinctive agility lets you dodge out of the way of certain area effects, such as a blue dragon's lightning breath or a *fireball* spell. When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.
 
 #### Stillness of Mind
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Stillness of Mind|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Stillness of Mind|· Read in your book]]
 
 Starting at 7th level, you can use your action to end one effect on yourself that is causing you to be charmed or frightened.
 
 #### Purity of Body
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Purity of Body|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Purity of Body|· Read in your book]]
 
 At 10th level, your mastery of the ki flowing through you makes you immune to disease and poison.
 
 #### Tongue of the Sun and Moon
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Tongue of the Sun and Moon|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Tongue of the Sun and Moon|· Read in your book]]
 
 Starting at 13th level, you learn to touch the ki of other minds so that you understand all spoken languages. Moreover, any creature that can understand a language can understand what you say.
 
 #### Diamond Soul
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Diamond Soul|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Diamond Soul|· Read in your book]]
 
 Beginning at 14th level, your mastery of ki grants you proficiency in all saving throws.
 
@@ -5003,13 +5003,13 @@ Additionally, whenever you make a saving throw and fail, you can spend 1 ki poin
 
 #### Timeless Body
 
-_Source: Player's Handbook, p. 67_ · [[PHB Ch 3 - Druid#Timeless Body|Read in your book]]
+_Source: Player's Handbook, p. 67_ [[PHB Ch 3 - Druid#Timeless Body|· Read in your book]]
 
 At 15th level, your ki sustains you so that you suffer none of the frailty of old age, and you can't be aged magically. You can still die of old age, however. In addition, you no longer need food or water.
 
 #### Empty Body
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Empty Body|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Empty Body|· Read in your book]]
 
 Beginning at 18th level, you can use your action to spend 4 ki points to become invisible for 1 minute. During that time, you also have resistance to all damage but force damage.
 
@@ -5017,7 +5017,7 @@ Additionally, you can spend 8 ki points to cast the *astral projection* spell, w
 
 #### Perfect Self
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Perfect Self|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Perfect Self|· Read in your book]]
 
 At 20th level, when you roll for initiative and have no ki points remaining, you regain 4 ki points.
 
@@ -5059,7 +5059,7 @@ Three traditions of monastic pursuit are common in the monasteries scattered acr
 
 #### Way of the Open Hand
 
-_Source: Player's Handbook, p. 79_ · [[PHB Ch 3 - Monk#Way of the Open Hand|Read in your book]]
+_Source: Player's Handbook, p. 79_ [[PHB Ch 3 - Monk#Way of the Open Hand|· Read in your book]]
 
 Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm.
 
@@ -5089,7 +5089,7 @@ You can have only one creature under the effect of this feature at a time. You c
 
 #### Way of Shadow
 
-_Source: Player's Handbook, p. 80_ · [[PHB Ch 3 - Monk#Way of Shadow|Read in your book]]
+_Source: Player's Handbook, p. 80_ [[PHB Ch 3 - Monk#Way of Shadow|· Read in your book]]
 
 Monks of the Way of Shadow follow a tradition that values stealth and subterfuge. These monks might be called ninjas or shadowdancers, and they serve as spies and assassins. Sometimes the members of a ninja monastery are family members, forming a clan sworn to secrecy about their arts and missions. Other monasteries are more like thieves' guilds, hiring out their services to nobles, rich merchants, or anyone else who can pay their fees. Regardless of their methods, the heads of these monasteries expect the unquestioning obedience of their students.
 
@@ -5111,7 +5111,7 @@ At 17th level, you can exploit a creature's momentary distraction when it is hit
 
 #### Way of the Four Elements
 
-_Source: Player's Handbook, p. 80_ · [[PHB Ch 3 - Monk#Way of the Four Elements|Read in your book]]
+_Source: Player's Handbook, p. 80_ [[PHB Ch 3 - Monk#Way of the Four Elements|· Read in your book]]
 
 You follow a monastic tradition that teaches you to harness the elements. When you focus your ki, you can align yourself with the forces of creation and bend the four elements to your will, using them as an extension of your body. Some members of this tradition dedicate themselves to a single element, but others weave the elements together.
 
@@ -5200,7 +5200,7 @@ The evil monks of the Scarlet Brotherhood in the world of Greyhawk derive their 
 
 #### Way of the Ascendant Dragon
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Monk: Way of the Ascendant Dragon|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Monk: Way of the Ascendant Dragon|· Read in your book]]
 
 The dragon god Bahamut is known to travel the Material Plane in the guise of a young monk, and legend says that he founded the first monastery of the Way of the Ascendant Dragon in this guise. The fundamental teaching of this tradition holds that by emulating dragons, a monk becomes a more integrated part of the world and its magic. By altering their spirit to resonate with draconic might, monks who follow this tradition augment their prowess in battle, bolster their allies, and can even soar through the air on draconic wings. But all this power is in service of a greater goal: achieving a spiritual unity with the essence of the Material Plane.
 
@@ -5271,7 +5271,7 @@ Your draconic spirit reaches its peak. You gain the following benefits:
 
 #### Way of the Astral Self
 
-_Source: Tasha's Cauldron of Everything, p. 50_ · [[TCE Ch 1 - Monk#Arms of the Astral Self|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 50_ [[TCE Ch 1 - Monk#Arms of the Astral Self|· Read in your book]]
 
 A monk who follows the Way of the Astral Self believes their body is an illusion. They see their ki as a representation of their true form, an astral self. This astral self has the capacity to be a force of order or disorder, with some monasteries training students to use their power to protect the weak and other instructing aspirants in how to manifest their true selves in service to the mighty.
 
@@ -5338,7 +5338,7 @@ Your connection to your astral self is complete, allowing you to unleash its ful
 
 #### Way of the Drunken Master
 
-_Source: Xanathar's Guide to Everything, p. 33_ · [[XGE Ch 1 - Monk#Way of the Drunken Master|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 33_ [[XGE Ch 1 - Monk#Way of the Drunken Master|· Read in your book]]
 
 The Way of the Drunken Master teaches its students to move with the jerky, unpredictable movements of a drunkard. A drunken master sways, tottering on unsteady feet, to present what seems like an incompetent combatant who proves frustrating to engage. The drunken master's erratic stumbles conceal a carefully executed dance of blocks, parries, advances, attacks, and retreats.
 
@@ -5376,7 +5376,7 @@ At 17th level, you gain the ability to make an overwhelming number of attacks ag
 
 #### Way of the Kensei
 
-_Source: Xanathar's Guide to Everything, p. 34_ · [[XGE Ch 1 - Monk#Way of the Kensei|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 34_ [[XGE Ch 1 - Monk#Way of the Kensei|· Read in your book]]
 
 Monks of the Way of the Kensei train relentlessly with their weapons, to the point where the weapon becomes an extension of the body. Founded on a mastery of sword fighting, the tradition has expanded to include many different weapons.
 
@@ -5418,7 +5418,7 @@ At 17th level, your mastery of weapons grants you extraordinary accuracy. If you
 
 #### Way of Mercy
 
-_Source: Tasha's Cauldron of Everything, p. 49_ · [[TCE Ch 1 - Monk#Way of Mercy|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 49_ [[TCE Ch 1 - Monk#Way of Mercy|· Read in your book]]
 
 Monks of the Way of Mercy learn to manipulate the life force of others to bring aid to those in need. They are wandering physicians to the poor and hurt. However, to those beyond their help, they bring a swift end as an act of mercy.
 
@@ -5468,7 +5468,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### Way of the Sun Soul
 
-_Source: Xanathar's Guide to Everything, p. 35_ · [[XGE Ch 1 - Monk#Way of the Sun Soul|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 35_ [[XGE Ch 1 - Monk#Way of the Sun Soul|· Read in your book]]
 
 Monks of the Way of the Sun Soul learn to channel their life energy into searing bolts of light. They teach that meditation can unlock the ability to unleash the indomitable light shed by the soul of every living creature.
 
@@ -5510,13 +5510,13 @@ At 17th level, you become wreathed in a luminous, magical aura. You shed bright 
 
 ## Paladin
 
-_Source: Player's Handbook, p. 82_ · [[PHB Ch 3 - Paladin#Paladin|Read in your book]]
+_Source: Player's Handbook, p. 82_ [[PHB Ch 3 - Paladin#Paladin|· Read in your book]]
 
 ![[miscImgs/Paladin.png]]
 
 #### Class Features
 
-_Source: Player's Handbook, p. 47_ · [[PHB Ch 3 - Barbarian#Class Features|Read in your book]]
+_Source: Player's Handbook, p. 47_ [[PHB Ch 3 - Barbarian#Class Features|· Read in your book]]
 
 As a paladin, you gain the following class features.
 
@@ -5575,7 +5575,7 @@ You start with the following equipment, in addition to the equipment granted by 
 | 20th  | +6                | Sacred Oath feature                        | 4   | 3   | 3   | 3   | 2   |
 #### Divine Sense
 
-_Source: Player's Handbook, p. 84_ · [[PHB Ch 3 - Paladin#Divine Sense|Read in your book]]
+_Source: Player's Handbook, p. 84_ [[PHB Ch 3 - Paladin#Divine Sense|· Read in your book]]
 
 The presence of strong evil registers on your senses like a noxious odor, and powerful good rings like heavenly music in your ears. As an action, you can open your awareness to detect such forces. Until the end of your next turn, you know the location of any celestial, fiend, or undead within 60 feet of you that is not behind total cover. You know the type (celestial, fiend, or undead) of any being whose presence you sense, but not its identity (the vampire Count Strahd von Zarovich, for instance). Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the *hallow* spell.
 
@@ -5583,7 +5583,7 @@ You can use this feature a number of times equal to 1 + your Charisma modifier. 
 
 #### Lay on Hands
 
-_Source: Player's Handbook, p. 84_ · [[PHB Ch 3 - Paladin#Lay on Hands|Read in your book]]
+_Source: Player's Handbook, p. 84_ [[PHB Ch 3 - Paladin#Lay on Hands|· Read in your book]]
 
 Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you take a long rest. With that pool, you can restore a total number of hit points equal to your paladin level × 5.
 
@@ -5595,7 +5595,7 @@ This feature has no effect on undead and constructs.
 
 #### Fighting Style
 
-_Source: Player's Handbook, p. 72_ · [[PHB Ch 3 - Fighter#Fighting Style|Read in your book]]
+_Source: Player's Handbook, p. 72_ [[PHB Ch 3 - Fighter#Fighting Style|· Read in your book]]
 
 At 2nd level, you adopt a style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.
 
@@ -5617,7 +5617,7 @@ When a creature you can see attacks a target other than you that is within 5 fee
 
 #### Spellcasting
 
-_Source: Player's Handbook, p. 52_ · [[PHB Ch 3 - Bard#Spellcasting|Read in your book]]
+_Source: Player's Handbook, p. 52_ [[PHB Ch 3 - Bard#Spellcasting|· Read in your book]]
 
 By 2nd level, you have learned to draw on divine magic through meditation and prayer to cast spells as a cleric does.
 
@@ -5645,19 +5645,19 @@ You can use a holy symbol as a spellcasting focus for your paladin spells.
 
 #### Divine Smite
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Divine Smite|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Divine Smite|· Read in your book]]
 
 Starting at 2nd level, when you hit a creature with a melee weapon attack, you can expend one spell slot to deal radiant damage to the target, in addition to the weapon's damage. The extra damage is 2d8 for a 1st-level spell slot, plus 1d8 for each spell level higher than 1st, to a maximum of 5d8. The damage increases by 1d8 if the target is an undead or a fiend, to a maximum of 6d8.
 
 #### Divine Health
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Divine Health|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Divine Health|· Read in your book]]
 
 By 3rd level, the divine magic flowing through you makes you immune to disease.
 
 #### Sacred Oath
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Sacred Oath|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Sacred Oath|· Read in your book]]
 
 When you reach 3rd level, you swear the oath that binds you as a paladin forever. Up to this time you have been in a preparatory stage, committed to the path but not yet sworn to it. Now you choose the Oath of Devotion, the Oath of the Ancients, or the Oath of Vengeance, all detailed at the end of the class description.
 
@@ -5679,19 +5679,19 @@ Some Channel Divinity effects require saving throws. When you use such an effect
 
 #### Ability Score Improvement
 
-_Source: Player's Handbook, p. 49_ · [[PHB Ch 3 - Barbarian#Ability Score Improvement|Read in your book]]
+_Source: Player's Handbook, p. 49_ [[PHB Ch 3 - Barbarian#Ability Score Improvement|· Read in your book]]
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
 #### Extra Attack
 
-_Source: Player's Handbook, p. 49_ · [[PHB Ch 3 - Barbarian#Extra Attack|Read in your book]]
+_Source: Player's Handbook, p. 49_ [[PHB Ch 3 - Barbarian#Extra Attack|· Read in your book]]
 
 Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 #### Aura of Protection
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Aura of Protection|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Aura of Protection|· Read in your book]]
 
 Starting at 6th level, whenever you or a friendly creature within 10 feet of you must make a saving throw, the creature gains a bonus to the saving throw equal to your Charisma modifier (with a minimum bonus of +1). You must be conscious to grant this bonus.
 
@@ -5699,7 +5699,7 @@ At 18th level, the range of this aura increases to 30 feet.
 
 #### Aura of Courage
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Aura of Courage|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Aura of Courage|· Read in your book]]
 
 Starting at 10th level, you and friendly creatures within 10 feet of you can't be frightened while you are conscious.
 
@@ -5707,13 +5707,13 @@ At 18th level, the range of this aura increases to 30 feet.
 
 #### Improved Divine Smite
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Improved Divine Smite|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Improved Divine Smite|· Read in your book]]
 
 By 11th level, you are so suffused with righteous might that all your melee weapon strikes carry divine power with them. Whenever you hit a creature with a melee weapon, the creature takes an extra 1d8 radiant damage. If you also use your Divine Smite with an attack, you add this damage to the extra damage of your Divine Smite.
 
 #### Cleansing Touch
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Cleansing Touch|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Cleansing Touch|· Read in your book]]
 
 Beginning at 14th level, you can use your action to end one spell on yourself or on one willing creature that you touch.
 
@@ -5771,7 +5771,7 @@ Becoming a paladin involves taking vows that commit the paladin to the cause of 
 
 #### Oath of Devotion
 
-_Source: Player's Handbook, p. 85_ · [[PHB Ch 3 - Paladin#Oath of Devotion|Read in your book]]
+_Source: Player's Handbook, p. 85_ [[PHB Ch 3 - Paladin#Oath of Devotion|· Read in your book]]
 
 The Oath of Devotion binds a paladin to the loftiest ideals of justice, virtue, and order. Sometimes called cavaliers, white knights, or holy warriors, these paladins meet the ideal of the knight in shining armor, acting with honor in pursuit of justice and the greater good. They hold themselves to the highest standards of conduct, and some, for better or worse, hold the rest of the world to the same standards. Many who swear this oath are devoted to gods of law and good and use their gods' tenets as the measure of their devotion, They hold angels, the perfect servants of good, as their ideals, and incorporate images of angelic wings into their helmets or coats of arms.
 
@@ -5843,7 +5843,7 @@ At 20th level, as an action, you can emanate an aura of sunlight. For 1 minute, 
 
 #### Oath of the Ancients
 
-_Source: Player's Handbook, p. 86_ · [[PHB Ch 3 - Paladin#Oath of the Ancients|Read in your book]]
+_Source: Player's Handbook, p. 86_ [[PHB Ch 3 - Paladin#Oath of the Ancients|· Read in your book]]
 
 The Oath of the Ancients is as old as the race of elves and the rituals of the druids. Sometimes called fey knights, green knights, or horned knights, paladins who swear this oath cast their lot with the side of the light in the cosmic struggle against darkness because they love the beautiful and life-giving things of the world, not necessarily because they believe in principles of honor, courage, and justice. They adorn their armor and clothing with images of growing things, leaves, antlers, or flowers, to reflect their commitment to preserving life and light in the world.
 
@@ -5913,7 +5913,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### Oath of Vengeance
 
-_Source: Player's Handbook, p. 87_ · [[PHB Ch 3 - Paladin#Oath of Vengeance|Read in your book]]
+_Source: Player's Handbook, p. 87_ [[PHB Ch 3 - Paladin#Oath of Vengeance|· Read in your book]]
 
 The Oath of Vengeance is a solemn commitment to punish those who have committed a grievous sin. When evil forces slaughter helpless villagers, when an entire people turns against the will of the gods, when a thieves' guild grows too violent and powerful, when a dragon rampages through the countryside, at times like these, paladins arise and swear an Oath of Vengeance to set right that which has gone wrong. To these paladins, sometimes called avengers or dark knights, their own purity is not as important as delivering justice.
 
@@ -5975,7 +5975,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### Oathbreaker
 
-_Source: Dungeon Master's Guide, p. 97_ · [[DMG Ch 4 - Nonplayer Characters#Paladin: Oathbreaker|Read in your book]]
+_Source: Dungeon Master's Guide, p. 97_ [[DMG Ch 4 - Nonplayer Characters#Paladin: Oathbreaker|· Read in your book]]
 
 > **DM approval needed.** The *Dungeon Master's Guide* presents this as the path for paladins who fall from grace. A player can take it only with the DM's approval.
 
@@ -6042,7 +6042,7 @@ A paladin who breaks his or her sacred oath a second time can become an Oathbrea
 
 #### Oath of Conquest
 
-_Source: Xanathar's Guide to Everything, p. 37_ · [[XGE Ch 1 - Paladin#Oath of Conquest|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 37_ [[XGE Ch 1 - Paladin#Oath of Conquest|· Read in your book]]
 
 The Oath of Conquest calls to paladins who seek glory in battle and the subjugation of their enemies. It isn't enough for these paladins to establish order. They must crush the forces of chaos. Sometimes called knight tyrants or iron mongers, those who swear this oath gather into grim orders that serve gods or philosophies of war and well-ordered might.
 
@@ -6112,7 +6112,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### Oath of Glory
 
-_Source: Tasha's Cauldron of Everything, p. 53_ · [[TCE Ch 1 - Paladin#Oath Glory|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 53_ [[TCE Ch 1 - Paladin#Oath Glory|· Read in your book]]
 
 Paladins who take the Oath of Glory believe they and their companions are destined to achieve glory through deeds of heroism. They train diligently and encourage their companions so they're all ready when destiny calls.
 
@@ -6184,7 +6184,7 @@ Once you use this bonus action, you can't use it again until you finish a long r
 
 #### Oath of Redemption
 
-_Source: Xanathar's Guide to Everything, p. 38_ · [[XGE Ch 1 - Paladin#Oath of Redemption|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 38_ [[XGE Ch 1 - Paladin#Oath of Redemption|· Read in your book]]
 
 The Oath of Redemption sets a paladin on a difficult path, one that requires a holy warrior to use violence only as a last resort. Paladins who dedicate themselves to this oath believe that any person can be redeemed and that the path of benevolence and justice is one that anyone can walk. These paladins face evil creatures in the hope of turning their foes to the light, and they slay their enemies only when such a deed will clearly save other lives. Paladins who follow this path are known as redeemers.
 
@@ -6252,7 +6252,7 @@ If you attack a creature, cast a spell on it, or deal damage to it by any means 
 
 #### Oath of the Watchers
 
-_Source: Tasha's Cauldron of Everything, p. 54_ · [[TCE Ch 1 - Paladin#Oath of Watchers|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 54_ [[TCE Ch 1 - Paladin#Oath of Watchers|· Read in your book]]
 
 The Oath of the Watchers binds paladins to protect mortal realms from the predations of extraplanar creatures, many of which can lay waste to mortal soldiers. Thus, the Watchers hone their minds, spirits, and bodies to be the ultimate weapons against such threats.
 
@@ -6394,7 +6394,7 @@ Once you use this bonus action, you can't use it again until you finish a long r
 
 ## Ranger
 
-_Source: Player's Handbook, p. 89_ · [[PHB Ch 3 - Ranger#Ranger|Read in your book]]
+_Source: Player's Handbook, p. 89_ [[PHB Ch 3 - Ranger#Ranger|· Read in your book]]
 
 ![[miscImgs/Ranger.png]]
 
@@ -6770,7 +6770,7 @@ The ideal of the ranger has two classic expressions: the Hunter and the Beast Ma
 
 #### Hunter
 
-_Source: Player's Handbook, p. 93_ · [[PHB Ch 3 - Ranger#Hunter|Read in your book]]
+_Source: Player's Handbook, p. 93_ [[PHB Ch 3 - Ranger#Hunter|· Read in your book]]
 
 Emulating the Hunter archetype means accepting your place as a bulwark between civilization and the terrors of the wilderness. As you walk the Hunter's path, you learn specialized techniques for fighting the threats you face, from rampaging ogres and hordes of orcs to towering giants and terrifying dragons.
 
@@ -6814,7 +6814,7 @@ At 15th level, you gain one of the following features of your choice.
 
 #### Beast Master
 
-_Source: Player's Handbook, p. 93_ · [[PHB Ch 3 - Ranger#Beast Master|Read in your book]]
+_Source: Player's Handbook, p. 93_ [[PHB Ch 3 - Ranger#Beast Master|· Read in your book]]
 
 The Beast Master archetype embodies a friendship between the civilized races and the beasts of the world. United in focus, beast and ranger work as one to fight the monstrous foes that threaten civilization and the wilderness alike. Emulating the Beast Master archetype means committing yourself to this ideal, working in partnership with an animal as its companion and friend.
 
@@ -6842,7 +6842,7 @@ Beginning at 15th level, when you cast a spell targeting yourself, you can also 
 
 #### Drakewarden
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Ranger: Drakewarden|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Ranger: Drakewarden|· Read in your book]]
 
 Your connection to the natural world takes the form of a draconic spirit, which can manifest in physical form as a drake. As your powers grow, your drake grows as well, blossoming from a small four-legged companion to a majestic winged creature large and strong enough for you to ride. Along the way, you gain an increasing share of the awe-inspiring power of dragons.
 
@@ -6947,7 +6947,7 @@ Your bond to your drake reaches the pinnacle of its power. While your drake is s
 
 #### Fey Wanderer
 
-_Source: Tasha's Cauldron of Everything, p. 58_ · [[TCE Ch 1 - Ranger#Fey Wanderer|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 58_ [[TCE Ch 1 - Ranger#Fey Wanderer|· Read in your book]]
 
 A fey mystique surrounds you, thanks to the boon of an archfey, the shining fruit you ate from a talking tree, the magic spring you swam in, or some other auspicious event. However you acquired your fey magic, you are now a Fey Wanderer, a ranger who represents both the mortal and the fey realms. As you wander the multiverse, your joyful laughter brightens the hearts of the downtrodden, and your martial prowess strikes terror in your foes, for great is the mirth of the fey and dreadful is their fury.
 
@@ -7018,7 +7018,7 @@ In addition, whenever you cast misty step, you can bring along one willing creat
 
 #### Gloom Stalker
 
-_Source: Xanathar's Guide to Everything, p. 41_ · [[XGE Ch 1 - Ranger#Gloom Stalker|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 41_ [[XGE Ch 1 - Ranger#Gloom Stalker|· Read in your book]]
 
 Gloom Stalkers are at home in the darkest places: deep under the earth, in gloomy alleyways, in primeval forests, and wherever else the light dims. Most folk enter such places with trepidation, but a Gloom Stalker ventures boldly into the darkness, seeking to ambush threats before they can reach the broader world. Such rangers are often found in the Underdark, but they will go any place where evil lurks in the shadows.
 
@@ -7067,7 +7067,7 @@ Starting at 15th level, you can dodge in unforeseen ways, with wisps of supernat
 
 #### Horizon Walker
 
-_Source: Xanathar's Guide to Everything, p. 42_ · [[XGE Ch 1 - Ranger#Horizon Walker|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 42_ [[XGE Ch 1 - Ranger#Horizon Walker|· Read in your book]]
 
 Horizon Walkers guard the world against threats that originate from other planes or that seek to ravage the mortal realm with otherworldly magic. They seek out planar portals and keep watch over them, venturing to the Inner Planes and the Outer Planes as needed to pursue their foes. These rangers are also friends to any forces in the multiverse, especially benevolent dragons, fey, and elementals, that work to preserve life and the order of the planes.
 
@@ -7120,7 +7120,7 @@ At 15th level, your ability to move between planes enables you to slip through t
 
 #### Monster Slayer
 
-_Source: Xanathar's Guide to Everything, p. 43_ · [[XGE Ch 1 - Ranger#Monster Slayer|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 43_ [[XGE Ch 1 - Ranger#Monster Slayer|· Read in your book]]
 
 You have dedicated yourself to hunting down creatures of the night and wielders of grim magic. A Monster Slayer seeks out vampires, dragons, evil fey, fiends, and other magical threats. Trained in supernatural techniques to overcome such monsters, slayers are experts at unearthing and defeating mighty, mystical foes.
 
@@ -7170,7 +7170,7 @@ At 15th level, you gain the ability to counterattack when your prey tries to sab
 
 #### Swarmkeeper
 
-_Source: Tasha's Cauldron of Everything, p. 59_ · [[TCE Ch 1 - Ranger#Swarmkeeper|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 59_ [[TCE Ch 1 - Ranger#Swarmkeeper|· Read in your book]]
 
 Feeling a deep connection to the environment around them, some rangers reach out through their magical connection to the world and bond with a swarm of nature spirits. The swarm becomes a potent force in battle, as well as helpful company for the ranger. Some Swarmkeepers are outcasts or hermits, keeping to themselves and their attendant swarms rather than dealing with the discomfort of others. Other Swarmkeepers enjoy building vibrant communities that work for the mutual benefit of all those they consider part of their swarm.
 
@@ -7331,7 +7331,7 @@ You can use this feature a number of times equal to your proficiency bonus, and 
 
 ## Rogue
 
-_Source: Player's Handbook, p. 94_ · [[PHB Ch 3 - Rogue#Rogue|Read in your book]]
+_Source: Player's Handbook, p. 94_ [[PHB Ch 3 - Rogue#Rogue|· Read in your book]]
 
 ![[miscImgs/Rogue.png]]
 
@@ -7472,7 +7472,7 @@ Rogues have many features in common, including their emphasis on perfecting thei
 
 #### Thief
 
-_Source: Player's Handbook, p. 97_ · [[PHB Ch 3 - Rogue#Thief|Read in your book]]
+_Source: Player's Handbook, p. 97_ [[PHB Ch 3 - Rogue#Thief|· Read in your book]]
 
 You hone your skills in the larcenous arts. Burglars, bandits, cutpurses, and other criminals typically follow this archetype, but so do rogues who prefer to think of themselves as professional treasure seekers, explorers, delvers, and investigators. In addition to improving your agility and stealth, you learn skills useful for delving into ancient ruins, reading unfamiliar languages, and using magic items you normally couldn't employ.
 
@@ -7500,7 +7500,7 @@ When you reach 17th level, you have become adept at laying ambushes and quickly 
 
 #### Assassin
 
-_Source: Player's Handbook, p. 97_ · [[PHB Ch 3 - Rogue#Assassin|Read in your book]]
+_Source: Player's Handbook, p. 97_ [[PHB Ch 3 - Rogue#Assassin|· Read in your book]]
 
 You focus your training on the grim art of death. Those who adhere to this archetype are diverse: hired killers, spies, bounty hunters, and even specially anointed priests trained to exterminate the enemies of their deity. Stealth, poison, and disguise help you eliminate your foes with deadly efficiency.
 
@@ -7530,7 +7530,7 @@ Starting at 17th level, you become a master of instant death. When you attack an
 
 #### Arcane Trickster
 
-_Source: Player's Handbook, p. 97_ · [[PHB Ch 3 - Rogue#Arcane Trickster|Read in your book]]
+_Source: Player's Handbook, p. 97_ [[PHB Ch 3 - Rogue#Arcane Trickster|· Read in your book]]
 
 Some rogues enhance their fine-honed skills of stealth and agility with magic, learning tricks of enchantment and illusion. These rogues include pickpockets and burglars, but also pranksters, mischief-makers, and a significant number of adventurers.
 
@@ -7611,7 +7611,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### Inquisitive
 
-_Source: Xanathar's Guide to Everything, p. 45_ · [[XGE Ch 1 - Rogue#Inquisitive|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 45_ [[XGE Ch 1 - Rogue#Inquisitive|· Read in your book]]
 
 As an archetypal Inquisitive, you excel at rooting out secrets and unraveling mysteries. You rely on your sharp eye for detail, but also on your finely honed ability to read the words and deeds of other creatures to determine their true intent. You excel at defeating creatures that hide among and prey upon ordinary folk, and your mastery of lore and your keen deductions make you well equipped to expose and end hidden evils.
 
@@ -7651,7 +7651,7 @@ At 17th level, you learn to exploit a creature's weaknesses by carefully studyin
 
 #### Mastermind
 
-_Source: Xanathar's Guide to Everything, p. 46_ · [[XGE Ch 1 - Rogue#Mastermind|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 46_ [[XGE Ch 1 - Rogue#Mastermind|· Read in your book]]
 
 Your focus is on people and on the influence and secrets they have. Many spies, courtiers, and schemers follow this archetype, leading lives of intrigue. Words are your weapons as often as knives or poison, and secrets and favors are some of your favorite treasures.
 
@@ -7694,7 +7694,7 @@ Additionally, no matter what you say, magic that would determine if you are tell
 
 #### Phantom
 
-_Source: Tasha's Cauldron of Everything, p. 62_ · [[TCE Ch 1 - Rogue#Phantom|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 62_ [[TCE Ch 1 - Rogue#Phantom|· Read in your book]]
 
 Many rogues walk a fine line between life and death, risking their own lives and taking the lives of others. While adventuring on that line, some rogues discover a mystical connection to death itself. These rogues take knowledge from the dead and become immersed in negative energy, eventually becoming like ghosts. Thieves' guilds value them as highly effective information gatherers and spies.
 
@@ -7752,7 +7752,7 @@ Your association with death has become so close that you gain the following bene
 
 #### Scout
 
-_Source: Xanathar's Guide to Everything, p. 47_ · [[XGE Ch 1 - Rogue#Scout|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 47_ [[XGE Ch 1 - Rogue#Scout|· Read in your book]]
 
 You are skilled in stealth and surviving far from the streets of a city, allowing you to scout ahead of your companions during expeditions. Rogues who embrace this archetype are at home in the wilderness and among barbarians and rangers, and many Scouts serve as the eyes and ears of war bands. Ambusher, spy, bounty hunter, these are just a few of the roles that Scouts assume as they range the world.
 
@@ -7786,7 +7786,7 @@ Starting at 17th level, you can strike with deadly speed. If you take the Attack
 
 #### Soulknife
 
-_Source: Tasha's Cauldron of Everything, p. 63_ · [[TCE Ch 1 - Rogue#Soulknife|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 63_ [[TCE Ch 1 - Rogue#Soulknife|· Read in your book]]
 
 Most assassins strike with physical weapons, and many burglars and spies use thieves' tools to infiltrate secure locations. In contrast, a Soulknife strikes and infiltrates with the mind, cutting through barriers both physical and psychic. These rogues discover psionic power within themselves and channel it to do their roguish work. They find easy employment as members of thieves' guilds, though they are often mistrusted by rogues who are leery of anyone using strange mind powers to conduct their business. Most governments would also be happy to employ a Soulknife as a spy.
 
@@ -7844,7 +7844,7 @@ Once you use this feature, you can't do so again until you finish a long rest, u
 
 #### Swashbuckler
 
-_Source: Xanathar's Guide to Everything, p. 47_ · [[XGE Ch 1 - Rogue#Swashbuckler|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 47_ [[XGE Ch 1 - Rogue#Swashbuckler|· Read in your book]]
 
 You focus your training on the art of the blade, relying on speed, elegance, and charm in equal parts. While some warriors are brutes clad in heavy armor, your method of fighting looks almost like a performance. Duelists and pirates typically belong to this archetype.
 
@@ -7886,13 +7886,13 @@ Beginning at 17th level, your mastery of the blade lets you turn failure into su
 
 ## Sorcerer
 
-_Source: Player's Handbook, p. 99_ · [[PHB Ch 3 - Sorcerer#Sorcerer|Read in your book]]
+_Source: Player's Handbook, p. 99_ [[PHB Ch 3 - Sorcerer#Sorcerer|· Read in your book]]
 
 ![[miscImgs/Sorcerer.png]]
 
 #### Class Features
 
-_Source: Player's Handbook, p. 47_ · [[PHB Ch 3 - Barbarian#Class Features|Read in your book]]
+_Source: Player's Handbook, p. 47_ [[PHB Ch 3 - Barbarian#Class Features|· Read in your book]]
 
 As a sorcerer, you gain the following class features.
 
@@ -7951,7 +7951,7 @@ You start with the following equipment, in addition to the equipment granted by 
 | 20th  | +6                | 20             | Sorcerous Restoration          | 6              | 15           | 4   | 3   | 3   | 3   | 3   | 2   | 2   | 1   | 1   |
 #### Spellcasting
 
-_Source: Player's Handbook, p. 52_ · [[PHB Ch 3 - Bard#Spellcasting|Read in your book]]
+_Source: Player's Handbook, p. 52_ [[PHB Ch 3 - Bard#Spellcasting|· Read in your book]]
 
 An event in your past, or in the life of a parent or ancestor, left an indelible mark on you, infusing you with arcane magic. This font of magic, whatever its origin, fuels your spells.
 
@@ -7987,7 +7987,7 @@ You can use an arcane focus as a spellcasting focus for your sorcerer spells.
 
 #### Sorcerous Origin
 
-_Source: Player's Handbook, p. 101_ · [[PHB Ch 3 - Sorcerer#Sorcerous Origin|Read in your book]]
+_Source: Player's Handbook, p. 101_ [[PHB Ch 3 - Sorcerer#Sorcerous Origin|· Read in your book]]
 
 Choose a sorcerous origin, which describes the source of your innate magical power: Draconic Bloodline or Wild Magic, both detailed at the end of the class description.
 
@@ -7995,7 +7995,7 @@ Your choice grants you features when you choose it at 1st level and again at 6th
 
 #### Font of Magic
 
-_Source: Player's Handbook, p. 101_ · [[PHB Ch 3 - Sorcerer#Font of Magic|Read in your book]]
+_Source: Player's Handbook, p. 101_ [[PHB Ch 3 - Sorcerer#Font of Magic|· Read in your book]]
 
 At 2nd level, you tap into a deep wellspring of magic within yourself. This wellspring is represented by sorcery points, which allow you to create a variety of magical effects.
 
@@ -8024,7 +8024,7 @@ Any spell slot you create with this feature vanishes when you finish a long rest
 
 #### Metamagic
 
-_Source: Player's Handbook, p. 101_ · [[PHB Ch 3 - Sorcerer#Metamagic|Read in your book]]
+_Source: Player's Handbook, p. 101_ [[PHB Ch 3 - Sorcerer#Metamagic|· Read in your book]]
 
 At 3rd level, you gain the ability to twist your spells to suit your needs. You gain two of the following Metamagic options of your choice. You gain another one at 10th and 17th level.
 
@@ -8070,13 +8070,13 @@ To be eligible, a spell must be incapable of targeting more than one creature at
 
 #### Ability Score Improvement
 
-_Source: Player's Handbook, p. 49_ · [[PHB Ch 3 - Barbarian#Ability Score Improvement|Read in your book]]
+_Source: Player's Handbook, p. 49_ [[PHB Ch 3 - Barbarian#Ability Score Improvement|· Read in your book]]
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.
 
 #### Sorcerous Restoration
 
-_Source: Player's Handbook, p. 102_ · [[PHB Ch 3 - Sorcerer#Sorcerous Restoration|Read in your book]]
+_Source: Player's Handbook, p. 102_ [[PHB Ch 3 - Sorcerer#Sorcerous Restoration|· Read in your book]]
 
 At 20th level, you regain 4 expended sorcery points whenever you finish a short rest.
 
@@ -8141,7 +8141,7 @@ Different sorcerers claim different origins for their innate magic. Although man
 
 #### Draconic Bloodline
 
-_Source: Player's Handbook, p. 102_ · [[PHB Ch 3 - Sorcerer#Draconic Bloodline|Read in your book]]
+_Source: Player's Handbook, p. 102_ [[PHB Ch 3 - Sorcerer#Draconic Bloodline|· Read in your book]]
 
 Your innate magic comes from draconic magic that was mingled with your blood or that of your ancestors. Most often, sorcerers with this origin trace their descent back to a mighty sorcerer of ancient times who made a bargain with a dragon or who might even have claimed a dragon parent. Some of these bloodlines are well established in the world, but most are obscure. Any given sorcerer could be the first of a new bloodline, as a result of a pact or some other exceptional circumstance.
 
@@ -8186,7 +8186,7 @@ Beginning at 18th level, you can channel the dread presence of your dragon ances
 
 #### Wild Magic
 
-_Source: Player's Handbook, p. 103_ · [[PHB Ch 3 - Sorcerer#Wild Magic|Read in your book]]
+_Source: Player's Handbook, p. 103_ [[PHB Ch 3 - Sorcerer#Wild Magic|· Read in your book]]
 
 Your innate magic comes from the wild forces of chaos that underlie the order of creation. You might have endured exposure to some form of raw magic, perhaps through a planar portal leading to Limbo, the Elemental Planes, or the mysterious Far Realm. Perhaps you were blessed by a powerful fey creature or marked by a demon. Or your magic could be a fluke of your birth, with no apparent cause or reason. However it came to be, this chaotic magic churns within you, waiting for any outlet.
 
@@ -8267,7 +8267,7 @@ Beginning at 18th level, the harmful energy of your spells intensifies. When you
 
 #### Aberrant Mind
 
-_Source: Tasha's Cauldron of Everything, p. 66_ · [[TCE Ch 1 - Sorcerer#Aberrant Mind|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 66_ [[TCE Ch 1 - Sorcerer#Aberrant Mind|· Read in your book]]
 
 An alien influence has wrapped its tendrils around your mind, giving you psionic power. You can now touch other minds with that power and alter the world around you by using it to control the magical energy of the multiverse. Will this power shine from you as a hopeful beacon to others? Or will you be a source of terror to those who feel the stab of your mind and witness the strange manifestations of your might?
 
@@ -8342,7 +8342,7 @@ Once you use this feature, you can't do so again until you finish a long rest, u
 
 #### Clockwork Soul
 
-_Source: Tasha's Cauldron of Everything, p. 68_ · [[TCE Ch 1 - Sorcerer#Clockwork Soul|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 68_ [[TCE Ch 1 - Sorcerer#Clockwork Soul|· Read in your book]]
 
 The cosmic force of order has suffused you with magic. That power arises from Mechanus or a realm like it, a plane of existence shaped entirely by clockwork efficiency. You, or someone from your lineage, might have become entangled in the machinations of the modrons, the orderly beings who inhabit Mechanus. Perhaps your ancestor even took part in the Great Modron March. Whatever its origin within you, the power of order can seem strange to others, but for you, it is part of a vast and glorious system.
 
@@ -8415,7 +8415,7 @@ Once you use this action, you can't use it again until you finish a long rest, u
 
 #### Divine Soul
 
-_Source: Xanathar's Guide to Everything, p. 50_ · [[XGE Ch 1 - Sorcerer#Divine Soul|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 50_ [[XGE Ch 1 - Sorcerer#Divine Soul|· Read in your book]]
 
 Sometimes the spark of magic that fuels a sorcerer comes from a divine source that glimmers within the soul. Having such a blessed soul is a sign that your innate magic might come from a distant but powerful familial connection to a divine being. Perhaps your ancestor was an angel, transformed into a mortal and sent to fight in a god's name. Or your birth might align with an ancient prophecy, marking you as a servant of the gods or a chosen vessel of divine magic.
 
@@ -8462,7 +8462,7 @@ At 18th level, you gain the ability to overcome grievous injuries. As a bonus ac
 
 #### Shadow Magic
 
-_Source: Xanathar's Guide to Everything, p. 50_ · [[XGE Ch 1 - Sorcerer#Shadow Magic|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 50_ [[XGE Ch 1 - Sorcerer#Shadow Magic|· Read in your book]]
 
 You are a creature of shadow, for your innate magic comes from the Shadowfell itself. You might trace your lineage to an entity from that place, or perhaps you were exposed to its fell energy and transformed by it.
 
@@ -8521,7 +8521,7 @@ You remain in this form for 1 minute. It ends early if you are incapacitated, if
 
 #### Storm Sorcery
 
-_Source: Xanathar's Guide to Everything, p. 51_ · [[XGE Ch 1 - Sorcerer#Storm Sorcery|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 51_ [[XGE Ch 1 - Sorcerer#Storm Sorcery|· Read in your book]]
 
 Your innate magic comes from the power of elemental air. Many with this power can trace their magic back to a near-death experience caused by the Great Rain, but perhaps you were born during a howling gale so powerful that folk still tell stories of it, or your lineage might include the influence of potent air creatures such as djinn. Whatever the case, the magic of the storm permeates your being.
 
@@ -8809,7 +8809,7 @@ You also gain a magical flying speed of 60 feet. As an action, you can reduce yo
 
 ## Warlock
 
-_Source: Player's Handbook, p. 105_ · [[PHB Ch 3 - Warlock#Warlock|Read in your book]]
+_Source: Player's Handbook, p. 105_ [[PHB Ch 3 - Warlock#Warlock|· Read in your book]]
 
 ![[miscImgs/Warlock.png]]
 
@@ -9358,7 +9358,7 @@ The beings that serve as patrons for warlocks are mighty inhabitants of other pl
 
 #### The Archfey
 
-_Source: Player's Handbook, p. 108_ · [[PHB Ch 3 - Warlock#Thearchfey|Read in your book]]
+_Source: Player's Handbook, p. 108_ [[PHB Ch 3 - Warlock#Thearchfey|· Read in your book]]
 
 At 11th level, your patron bestows upon you a magical secret called an arcanum. Choose one 6th-level spell from the warlock spell list as this arcanum.
 
@@ -9408,7 +9408,7 @@ Starting at 14th level, you can plunge a creature into an illusory realm. As an 
 
 #### The Fiend
 
-_Source: Player's Handbook, p. 109_ · [[PHB Ch 3 - Warlock#The Fiend|Read in your book]]
+_Source: Player's Handbook, p. 109_ [[PHB Ch 3 - Warlock#The Fiend|· Read in your book]]
 
 You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you. Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz'Urb-luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths.
 
@@ -9446,7 +9446,7 @@ Starting at 14th level, when you hit a creature with an attack, you can use this
 
 #### The Great Old One
 
-_Source: Player's Handbook, p. 109_ · [[PHB Ch 3 - Warlock#The Great Old One|Read in your book]]
+_Source: Player's Handbook, p. 109_ [[PHB Ch 3 - Warlock#The Great Old One|· Read in your book]]
 
 Your patron is a mysterious entity whose nature is utterly foreign to the fabric of reality. It might come from the Far Realm, the space beyond reality, or it could be one of the elder gods known only in legends. Its motives are incomprehensible to mortals, and its knowledge so immense and ancient that even the greatest libraries pale in comparison to the vast secrets it holds. The Great Old One might be unaware of your existence or entirely indifferent to you, but the secrets you have learned allow you to draw your magic from it.
 
@@ -9488,7 +9488,7 @@ You can communicate telepathically with the charmed creature as long as the two 
 
 #### The Celestial
 
-_Source: Xanathar's Guide to Everything, p. 54_ · [[XGE Ch 1 - Warlock#The Celestial|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 54_ [[XGE Ch 1 - Warlock#The Celestial|· Read in your book]]
 
 Your patron is a powerful being of the Upper Planes. You have bound yourself to an ancient empyrean, solar, ki-rin, unicorn, or other entity that resides in the planes of everlasting bliss. Your pact with that being allows you to experience the barest touch of the holy light that illuminates the multiverse.
 
@@ -9543,7 +9543,7 @@ Once you use this feature, you can't use it again until you finish a long rest.
 
 #### The Fathomless
 
-_Source: Tasha's Cauldron of Everything, p. 72_ · [[TCE Ch 1 - Warlock#The Fathomless|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 72_ [[TCE Ch 1 - Warlock#The Fathomless|· Read in your book]]
 
 You have plunged into a pact with the deeps. An entity of the ocean, the Elemental Plane of Water, or another otherworldly sea now allows you to draw on its thalassic power. Is it merely using you to learn about terrestrial realms, or does it want you to open cosmic floodgates and drown the world?
 
@@ -9611,7 +9611,7 @@ Once you use this feature, you can't use it again until you finish a short or lo
 
 #### The Genie
 
-_Source: Tasha's Cauldron of Everything, p. 73_ · [[TCE Ch 1 - Warlock#The Genie|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 73_ [[TCE Ch 1 - Warlock#The Genie|· Read in your book]]
 
 You have made a pact with one of the rarest kinds of genie, a noble genie. Such entities rule vast fiefs on the Elemental Planes and have great influence over lesser genies and elemental creatures. Noble genies are varied in their motivations, but most are arrogant and wield power that rivals that of lesser deities. They delight in turning the table on mortals, who often bind genies into servitude, and readily enter into pacts that expand their reach.
 
@@ -9692,7 +9692,7 @@ Once you use this feature, you can't use it again until you finish 1d4 long rest
 
 #### The Hexblade
 
-_Source: Xanathar's Guide to Everything, p. 55_ · [[XGE Ch 1 - Warlock#The Hexblade|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 55_ [[XGE Ch 1 - Warlock#The Hexblade|· Read in your book]]
 
 You have made your pact with a mysterious entity from the Shadowfell, a force that manifests in sentient magic weapons carved from the stuff of shadow. The mighty sword Blackrazor is the most notable of these weapons, which have been spread across the multiverse over the ages. The shadowy force behind these weapons can offer power to warlocks who form pacts with it. Many hexblade warlocks create weapons that emulate those formed in the Shadowfell. Others forgo such arms, content to weave the dark magic of that plane into their spellcasting.
 
@@ -9918,7 +9918,7 @@ Starting at 14th level, you can spread your Hexblade's Curse from a slain creatu
 
 ## Wizard
 
-_Source: Player's Handbook, p. 112_ · [[PHB Ch 3 - Wizard#Wizard|Read in your book]]
+_Source: Player's Handbook, p. 112_ [[PHB Ch 3 - Wizard#Wizard|· Read in your book]]
 
 ![[miscImgs/Wizard.png]]
 
@@ -10086,7 +10086,7 @@ The most common arcane traditions in the multiverse revolve around the schools o
 
 #### School of Abjuration
 
-_Source: Player's Handbook, p. 115_ · [[PHB Ch 3 - Wizard#School of Abjuration|Read in your book]]
+_Source: Player's Handbook, p. 115_ [[PHB Ch 3 - Wizard#School of Abjuration|· Read in your book]]
 
 The School of Abjuration emphasizes magic that blocks, banishes, or protects. Detractors of this school say that its tradition is about denial, negation rather than positive assertion. You understand, however, that ending harmful effects, protecting the weak, and banishing evil influences is anything but a philosophical void. It is a proud and respected vocation.
 
@@ -10116,7 +10116,7 @@ Furthermore, you have resistance against the damage of spells.
 
 #### School of Conjuration
 
-_Source: Player's Handbook, p. 116_ · [[PHB Ch 3 - Wizard#School of Conjuration|Read in your book]]
+_Source: Player's Handbook, p. 116_ [[PHB Ch 3 - Wizard#School of Conjuration|· Read in your book]]
 
 As a conjurer, you favor spells that produce objects and creatures out of thin air. You can conjure billowing clouds of killing fog or summon creatures from elsewhere to fight on your behalf. As your mastery grows, you learn spells of transportation and can teleport yourself across vast distances, even to other planes of existence, in an instant.
 
@@ -10148,7 +10148,7 @@ Starting at 14th level, any creature that you summon or create with a conjuratio
 
 #### School of Divination
 
-_Source: Player's Handbook, p. 116_ · [[PHB Ch 3 - Wizard#School of Divination|Read in your book]]
+_Source: Player's Handbook, p. 116_ [[PHB Ch 3 - Wizard#School of Divination|· Read in your book]]
 
 The counsel of a diviner is sought by royalty and commoners alike, for all seek a clearer understanding of the past, present, and future. As a diviner, you strive to part the veils of space, time, and consciousness so that you can see clearly. You work to master spells of discernment, remote viewing, supernatural knowledge, and foresight.
 
@@ -10184,7 +10184,7 @@ Starting at 14th level, the visions in your dreams intensify and paint a more ac
 
 #### School of Enchantment
 
-_Source: Player's Handbook, p. 117_ · [[PHB Ch 3 - Wizard#School of Enchantment|Read in your book]]
+_Source: Player's Handbook, p. 117_ [[PHB Ch 3 - Wizard#School of Enchantment|· Read in your book]]
 
 As a member of the School of Enchantment, you have honed your ability to magically entrance and beguile other people and monsters. Some enchanters are peacemakers who bewitch the violent to lay down their arms and charm the cruel into showing mercy. Others are tyrants who magically bind the unwilling into their service. Most enchanters fall somewhere in between.
 
@@ -10218,7 +10218,7 @@ Additionally, once before the spell expires, you can use your action to try to m
 
 #### School of Evocation
 
-_Source: Player's Handbook, p. 117_ · [[PHB Ch 3 - Wizard#School of Evocation|Read in your book]]
+_Source: Player's Handbook, p. 117_ [[PHB Ch 3 - Wizard#School of Evocation|· Read in your book]]
 
 You focus your study on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some evokers find employment in military forces, serving as artillery to blast enemy armies from afar. Others use their spectacular power to protect the weak, while some seek their own gain as bandits, adventurers, or aspiring tyrants.
 
@@ -10246,7 +10246,7 @@ The first time you do so, you suffer no adverse effect. If you use this feature 
 
 #### School of Illusion
 
-_Source: Player's Handbook, p. 118_ · [[PHB Ch 3 - Wizard#School of Illusion|Read in your book]]
+_Source: Player's Handbook, p. 118_ [[PHB Ch 3 - Wizard#School of Illusion|· Read in your book]]
 
 You focus your studies on magic that dazzles the senses, befuddles the mind, and tricks even the wisest folk. Your magic is subtle, but the illusions crafted by your keen mind make the impossible seem real. Some illusionists, including many gnome wizards, are benign tricksters who use their spells to entertain. Others are more sinister masters of deception, using their illusions to frighten and fool others for their personal gain.
 
@@ -10278,7 +10278,7 @@ The object can't deal damage or otherwise directly harm anyone.
 
 #### School of Necromancy
 
-_Source: Player's Handbook, p. 118_ · [[PHB Ch 3 - Wizard#School of Necromancy|Read in your book]]
+_Source: Player's Handbook, p. 118_ [[PHB Ch 3 - Wizard#School of Necromancy|· Read in your book]]
 
 The School of Necromancy explores the cosmic forces of life, death, and undeath. As you focus your studies in this tradition, you learn to manipulate the energy that animates all living things. As you progress, you learn to sap the life force from a creature as your magic destroys its body, transforming that vital energy into magical power you can manipulate.
 
@@ -10312,7 +10312,7 @@ Starting at 14th level, you can use magic to bring undead under your control, ev
 
 #### School of Transmutation
 
-_Source: Player's Handbook, p. 119_ · [[PHB Ch 3 - Wizard#School of Transmutation|Read in your book]]
+_Source: Player's Handbook, p. 119_ [[PHB Ch 3 - Wizard#School of Transmutation|· Read in your book]]
 
 You are a student of spells that modify energy and matter. To you, the world is not a fixed thing, but eminently mutable, and you delight in being an agent of change. You wield the raw stuff of creation and learn to alter both physical forms and mental qualities. Your magic gives you the tools to become a smith on reality's forge.
 
@@ -10360,7 +10360,7 @@ Major Transformation, You can transmute one nonmagical object, no larger than a 
 
 #### Bladesinging
 
-_Source: Tasha's Cauldron of Everything, p. 76_ · [[TCE Ch 1 - Wizard#Blade Singing|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 76_ [[TCE Ch 1 - Wizard#Blade Singing|· Read in your book]]
 
 Bladesingers master a tradition of wizardry that incorporates swordplay and dance. Originally created by elves, this tradition has been adopted by non-elf practitioners, who honor and expand on the elven ways.
 
@@ -10414,7 +10414,7 @@ You can add your Intelligence modifier (minimum of +1) to the damage of your mel
 
 #### War Magic
 
-_Source: Xanathar's Guide to Everything, p. 59_ · [[XGE Ch 1 - Wizard#War Magic|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 59_ [[XGE Ch 1 - Wizard#War Magic|· Read in your book]]
 
 A variety of arcane colleges specialize in training wizards for war. The tradition of War Magic blends principles of evocation and abjuration, rather than specializing in either of those schools. It teaches techniques that empower a caster's spells, while also providing methods for wizards to bolster their own defenses.
 
@@ -10454,7 +10454,7 @@ At 14th level, your Arcane Deflection becomes infused with deadly magic. When yo
 
 #### Order of Scribes
 
-_Source: Tasha's Cauldron of Everything, p. 77_ · [[TCE Ch 1 - Wizard#Order of Scribes|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 77_ [[TCE Ch 1 - Wizard#Order of Scribes|· Read in your book]]
 
 Magic of the book, that's what many folk call wizardry. The name is apt, given how much time wizards spend poring over tomes and penning theories about the nature of magic. It's rare to see wizards traveling without books and scrolls sprouting from their bags, and a wizard would go to great lengths to plumb an archive of ancient knowledge.
 

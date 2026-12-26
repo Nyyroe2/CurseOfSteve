@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T23:07:22.430Z
-modified: 2026-12-26T16:37:10.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - reference
 ---
@@ -98,7 +98,7 @@ Dhampirs often arise from encounters with vampires, but all manner of macabre ba
 
 #### Dhampir Traits
 
-_Source: Van Richten's Guide to Ravenloft, p. 17_ · [[VRGR Ch 1 - Haunted Heroes and Lineages#Dhampir Traits|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 17_ [[VRGR Ch 1 - Haunted Heroes and Lineages#Dhampir Traits|· Read in your book]]
 
 You have the following racial traits.
 
@@ -154,7 +154,7 @@ A bargain with a hag or other eerie forces transformed your character into a mag
 
 #### Hexblood Traits
 
-_Source: Van Richten's Guide to Ravenloft, p. 18_ · [[VRGR Ch 1 - Haunted Heroes and Lineages#Hexblood Traits|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 18_ [[VRGR Ch 1 - Haunted Heroes and Lineages#Hexblood Traits|· Read in your book]]
 
 You have the following racial traits.
 
@@ -225,7 +225,7 @@ Reborn might originate from circumstances similar to those of various undead or 
 
 #### Reborn Traits
 
-_Source: Van Richten's Guide to Ravenloft, p. 21_ · [[VRGR Ch 1 - Haunted Heroes and Lineages#Reborn Traits|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 21_ [[VRGR Ch 1 - Haunted Heroes and Lineages#Reborn Traits|· Read in your book]]
 
 You have the following racial traits.
 
@@ -250,7 +250,7 @@ If you don't keep any of those elements or you choose this lineage at character 
 
 ## Dark Gifts
 
-_Source: Van Richten's Guide to Ravenloft, p. 22_ · [[VRGR Ch 1 - Dark Gifts#Dark Gifts|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 22_ [[VRGR Ch 1 - Dark Gifts#Dark Gifts|· Read in your book]]
 
 **In short:** a Dark Gift is a supernatural power with a built-in cost. Most of them trigger a drawback when you roll a 1 on a d20. A character has at most one.
 
@@ -291,7 +291,7 @@ The DM might have a mysterious force intervene and offer a Dark Gift whenever a 
 
 #### Echoing Soul
 
-_Source: Van Richten's Guide to Ravenloft, p. 22_ · [[VRGR Ch 1 - Dark Gifts#Echoing Soul|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 22_ [[VRGR Ch 1 - Dark Gifts#Echoing Soul|· Read in your book]]
 
 Your soul isn't your own or, at least, it wasn't always yours. Whether you've lived past lives, your soul was swapped into a different body, or you have a link connecting you to another being, you experience echoes from another life. These echoes grant you knowledge, talents, or even languages you can't always explain, but they also intrude on your perceptions and beliefs unexpectedly.
 
@@ -323,7 +323,7 @@ Roll on or choose an option from the Soul Echoes table to determine the nature o
 
 #### Gathered Whispers
 
-_Source: Van Richten's Guide to Ravenloft, p. 23_ · [[VRGR Ch 1 - Dark Gifts#Gathered Whispers|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 23_ [[VRGR Ch 1 - Dark Gifts#Gathered Whispers|· Read in your book]]
 
 You are haunted by spiritual beings, whether the souls of the departed or entities from another plane. Their voices endlessly whisper, taunt, or cajole, sometimes rising to unearthly howls. Only you can perceive the spirits, unless you allow them to speak through you. The spirits are intangible and invisible; anyone who can see invisible creatures sees only fleeting glimpses of these spirits as they haunt you. Roll on or choose an option from the Whispering Spirits table to determine what haunts you. Additionally, you gain the traits that follow.
 
@@ -351,7 +351,7 @@ You are haunted by spiritual beings, whether the souls of the departed or entiti
 
 #### Living Shadow
 
-_Source: Van Richten's Guide to Ravenloft, p. 24_ · [[VRGR Ch 1 - Dark Gifts#Living Shadow|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 24_ [[VRGR Ch 1 - Dark Gifts#Living Shadow|· Read in your book]]
 
 The shadow you cast is animate and ever-present, even when lighting conditions would otherwise prevent it. Your shadow occasionally moves out of sync with you. Sometimes it appears to be undertaking random but mundane tasks, while at other times it acts out your darker impulses, threatening or even attacking other shadows. With effort, you can bend this shadow puppetry to your will.
 
@@ -374,7 +374,7 @@ Roll on or choose an option from the Shadow Quirk table to determine how your li
 
 #### Mist Walker
 
-_Source: Van Richten's Guide to Ravenloft, p. 24_ · [[VRGR Ch 1 - Dark Gifts#Mist Walker|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 24_ [[VRGR Ch 1 - Dark Gifts#Mist Walker|· Read in your book]]
 
 The Mists grip all who tread the Domains of Dread, but you know how to slip through their grasp. You can navigate the Mists successfully given enough time and a little luck, but this freedom comes with a price; if you remain in one area for too long, the Mists find you and drain your life force.
 
@@ -395,7 +395,7 @@ Roll on or choose an option from the Misty Travels table to determine how you de
 
 #### Second Skin
 
-_Source: Van Richten's Guide to Ravenloft, p. 25_ · [[VRGR Ch 1 - Dark Gifts#Second Skin|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 25_ [[VRGR Ch 1 - Dark Gifts#Second Skin|· Read in your book]]
 
 There is another side of you that most people never see. When you show this side of yourself, you might become another person entirely, a celestial-like avenger, or a walking nightmare. Whatever the specifics of this form, it exaggerates some drive or hidden nature within you.
 
@@ -429,7 +429,7 @@ Roll on or choose an option from the Change Catalyst table to determine what tri
 
 #### Symbiotic Being
 
-_Source: Van Richten's Guide to Ravenloft, p. 26_ · [[VRGR Ch 1 - Dark Gifts#Symbiotic Being|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 26_ [[VRGR Ch 1 - Dark Gifts#Symbiotic Being|· Read in your book]]
 
 A second being resides within your body along with you. It manifests physically somewhere on you and relies on you for its survival. At the same time, it offers you knowledge and other assistance, either of its own volition or because of your intertwined nature. The symbiote has its own personality and agenda, which might be at odds with yours. If you ignore the symbiote's desires, it might strive to interfere with you. There is no way to be rid of the symbiote while you have this Dark Gift. Even if you go to drastic lengths, such as severing the part of your body where the symbiote resides, it reappears on your body in another location at the next midnight.
 
@@ -469,7 +469,7 @@ Roll or choose from the Symbiotic Agenda table to determine the symbiote's goal,
 
 #### Touch of Death
 
-_Source: Van Richten's Guide to Ravenloft, p. 26_ · [[VRGR Ch 1 - Dark Gifts#Touch of Death|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 26_ [[VRGR Ch 1 - Dark Gifts#Touch of Death|· Read in your book]]
 
 Your touch is pain, harming whoever you come in contact with. The deathly power within you is beyond your control, afflicting any who touch your bare skin. By the same token, you can deliver death to your enemies with your touch.
 
@@ -492,7 +492,7 @@ Roll on or choose an option from the Deadly Touch table to determine how this Da
 
 #### Watchers
 
-_Source: Van Richten's Guide to Ravenloft, p. 27_ · [[VRGR Ch 1 - Dark Gifts#Watchers|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 27_ [[VRGR Ch 1 - Dark Gifts#Watchers|· Read in your book]]
 
 Something is always watching you and draws ethereal spirits that take the form of creatures made of shadowstuff, usually in the shape of Tiny beasts, that follow you and gather in your general vicinity. These creatures act like normal examples of their kind, but their behavior suggests a hint of malice. No matter what precautions you take, you can't permanently drive these spirits away. They always return, wait just beyond the reach of deterrents, or later crawl out of your clothes and equipment.
 
@@ -521,7 +521,7 @@ At 3rd level, a bard chooses a Bard College. At 1st level, a warlock chooses an 
 
 ### College of Spirits (Bard)
 
-_Source: Van Richten's Guide to Ravenloft, p. 28_ · [[VRGR Ch 1 - Subclasses#Bard: College of Spirits|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 28_ [[VRGR Ch 1 - Subclasses#Bard: College of Spirits|· Read in your book]]
 
 Bards of the College of Spirits seek tales with inherent power, be they legends, histories, or fictions, and bring their subjects to life. Using occult trappings, these bards conjure spiritual embodiments of powerful forces to change the world once more. Such spirits are capricious, though, and what a bard summons isn't always entirely under their control.
 
@@ -592,7 +592,7 @@ You now have the ability to nudge the spirits of Tales from Beyond toward certai
 
 ### The Undead (Warlock)
 
-_Source: Van Richten's Guide to Ravenloft, p. 30_ · [[VRGR Ch 1 - Subclasses#Warlock: The Undead|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 30_ [[VRGR Ch 1 - Subclasses#Warlock: The Undead|· Read in your book]]
 
 You've made a pact with a deathless being, a creature that defies the cycle of life and death, forsaking its mortal shell so it might eternally pursue its unfathomable ambitions. For such beings, time and morality are fleeting things, the concerns of those for whom grains of sand still rush through life's hourglass. Having once been mortal themselves, these ancient undead know firsthand the paths of ambition and the routes past the doors of death. They eagerly share this profane knowledge, along with other secrets, with those who work their will among the living.
 
@@ -768,7 +768,7 @@ Characters in a horror-focused campaign might have distinct motivations and char
 
 ### Haunted One
 
-_Source: Van Richten's Guide to Ravenloft, p. 34_ · [[VRGR Ch 1 - Backgrounds and Trinkets#Haunted One|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 34_ [[VRGR Ch 1 - Backgrounds and Trinkets#Haunted One|· Read in your book]]
 
 You are haunted by something so terrible that you dare not speak of it. You've tried to bury it and run away from it, to no avail. Whatever this thing is that haunts you can't be slain with a sword or banished with a spell. It might come to you as a shadow on the wall, a bloodcurdling nightmare, a memory that refuses to die, or a demonic whisper in the dark. The burden has taken its toll, isolating you from most people and making you question your sanity. You must find a way to overcome it before it destroys you.
 
@@ -801,7 +801,7 @@ Those who look into your eyes can see that you have faced unimaginable horror an
 
 ### Investigator
 
-_Source: Van Richten's Guide to Ravenloft, p. 35_ · [[VRGR Ch 1 - Backgrounds and Trinkets#Investigator|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 35_ [[VRGR Ch 1 - Backgrounds and Trinkets#Investigator|· Read in your book]]
 
 You relentlessly seek the truth. Perhaps you're motivated by belief in the law and a sense of universal justice, or maybe that very law has failed you and you seek to make things right. You could have witnessed something remarkable or terrible, and now you must know more about this hidden truth. Or maybe you're a detective for hire, uncovering secrets for well-paying clients. Whether the mysteries you're embroiled in are local crimes or realm-spanning conspiracies, you're driven by a personal need to hunt down even the most elusive clues and reveal what others would keep hidden in the shadows.
 
@@ -832,7 +832,7 @@ You're experienced at gaining access to people and places to get the information
 
 ## Horror Trinkets
 
-_Source: Van Richten's Guide to Ravenloft, p. 36_ · [[VRGR Ch 1 - Backgrounds and Trinkets#Horror Trinkets|Read in your book]]
+_Source: Van Richten's Guide to Ravenloft, p. 36_ [[VRGR Ch 1 - Backgrounds and Trinkets#Horror Trinkets|· Read in your book]]
 
 Sinister deeds and festering evils take many forms, sometimes as stories and sometimes as physical scars. All manner of talismans, mementos, criminal evidence, mysterious devices, cursed relics and physical impossibilities might embody such scars in material form.
 

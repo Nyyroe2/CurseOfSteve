@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T23:07:21.490Z
-modified: 2026-12-26T16:37:10.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - reference
   - feats
@@ -24,7 +24,7 @@ _Source: Player's Handbook (2014), chapter 6._
 
 ### Alert
 
-_Source: Player's Handbook, p. 165_ · [[PHB Ch 6 - Customization Options#Alert|Read in your book]]
+_Source: Player's Handbook, p. 165_ [[PHB Ch 6 - Customization Options#Alert|· Read in your book]]
 
 Always on the lookout for danger, you gain the following benefits:
 
@@ -34,7 +34,7 @@ Always on the lookout for danger, you gain the following benefits:
 
 ### Athlete
 
-_Source: Player's Handbook, p. 165_ · [[PHB Ch 6 - Customization Options#Athlete|Read in your book]]
+_Source: Player's Handbook, p. 165_ [[PHB Ch 6 - Customization Options#Athlete|· Read in your book]]
 
 You have undergone extensive physical training to gain the following benefits:
 
@@ -45,7 +45,7 @@ You have undergone extensive physical training to gain the following benefits:
 
 ### Actor
 
-_Source: Player's Handbook, p. 165_ · [[PHB Ch 6 - Customization Options#Actor|Read in your book]]
+_Source: Player's Handbook, p. 165_ [[PHB Ch 6 - Customization Options#Actor|· Read in your book]]
 
 Skilled at mimicry and dramatics, you gain the following benefits:
 
@@ -55,7 +55,7 @@ Skilled at mimicry and dramatics, you gain the following benefits:
 
 ### Charger
 
-_Source: Player's Handbook, p. 165_ · [[PHB Ch 6 - Customization Options#Charger|Read in your book]]
+_Source: Player's Handbook, p. 165_ [[PHB Ch 6 - Customization Options#Charger|· Read in your book]]
 
 When you use your action to Dash, you can use a bonus action to make one melee weapon attack or to shove a creature.
 
@@ -63,7 +63,7 @@ If you move at least 10 feet in a straight line immediately before taking this b
 
 ### Crossbow Expert
 
-_Source: Player's Handbook, p. 165_ · [[PHB Ch 6 - Customization Options#Crossbow Expert|Read in your book]]
+_Source: Player's Handbook, p. 165_ [[PHB Ch 6 - Customization Options#Crossbow Expert|· Read in your book]]
 
 Thanks to extensive practice with the crossbow, you gain the following benefits:
 
@@ -73,7 +73,7 @@ Thanks to extensive practice with the crossbow, you gain the following benefits:
 
 ### Defensive Duelist
 
-_Source: Player's Handbook, p. 165_ · [[PHB Ch 6 - Customization Options#Defensive Duelist|Read in your book]]
+_Source: Player's Handbook, p. 165_ [[PHB Ch 6 - Customization Options#Defensive Duelist|· Read in your book]]
 
 _Prerequisite: Dexterity 13 or higher_
 
@@ -81,7 +81,7 @@ When you are wielding a finesse weapon with which you are proficient and another
 
 ### Dual Wielder
 
-_Source: Player's Handbook, p. 165_ · [[PHB Ch 6 - Customization Options#Dual Wielder|Read in your book]]
+_Source: Player's Handbook, p. 165_ [[PHB Ch 6 - Customization Options#Dual Wielder|· Read in your book]]
 
 You master fighting with two weapons, gaining the following benefits:
 
@@ -91,7 +91,7 @@ You master fighting with two weapons, gaining the following benefits:
 
 ### Dungeon Delver
 
-_Source: Player's Handbook, p. 166_ · [[PHB Ch 6 - Customization Options#Dungeon Delver|Read in your book]]
+_Source: Player's Handbook, p. 166_ [[PHB Ch 6 - Customization Options#Dungeon Delver|· Read in your book]]
 
 Alert to the hidden traps and secret doors found in many dungeons, you gain the following benefits:
 
@@ -102,7 +102,7 @@ Alert to the hidden traps and secret doors found in many dungeons, you gain the 
 
 ### Durable
 
-_Source: Player's Handbook, p. 166_ · [[PHB Ch 6 - Customization Options#Durable|Read in your book]]
+_Source: Player's Handbook, p. 166_ [[PHB Ch 6 - Customization Options#Durable|· Read in your book]]
 
 Hardy and resilient, you gain the following benefits:
 
@@ -111,7 +111,7 @@ Hardy and resilient, you gain the following benefits:
 
 ### Elemental Adept
 
-_Source: Player's Handbook, p. 166_ · [[PHB Ch 6 - Customization Options#Elemental Adept|Read in your book]]
+_Source: Player's Handbook, p. 166_ [[PHB Ch 6 - Customization Options#Elemental Adept|· Read in your book]]
 
 _Prerequisite: The ability to cast at least one spell_
 
@@ -123,7 +123,7 @@ You can select this feat multiple times. Each time you do so, you must choose a 
 
 ### Grappler
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Grappler|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Grappler|· Read in your book]]
 
 _Prerequisite: Strength 13 or higher_
 
@@ -134,7 +134,7 @@ You've developed the skills necessary to hold your own in close-quarters grappli
 
 ### Great Weapon Master
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Great Weapon Master|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Great Weapon Master|· Read in your book]]
 
 You've learned to put the weight of a weapon to your advantage, letting its momentum empower your strikes. You gain the following benefits:
 
@@ -143,7 +143,7 @@ You've learned to put the weight of a weapon to your advantage, letting its mome
 
 ### Healer
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Healer|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Healer|· Read in your book]]
 
 You are an able physician, allowing you to mend wounds quickly and get your allies back in the fight. You gain the following benefits:
 
@@ -152,7 +152,7 @@ You are an able physician, allowing you to mend wounds quickly and get your alli
 
 ### Heavily Armored
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Heavily Armored|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Heavily Armored|· Read in your book]]
 
 _Prerequisite: Proficiency with medium armor_
 
@@ -163,7 +163,7 @@ You have trained to master the use of heavy armor, gaining the following benefit
 
 ### Heavy Armor Master
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Heavy Armor Master|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Heavy Armor Master|· Read in your book]]
 
 _Prerequisite: Proficiency with heavy armor_
 
@@ -174,7 +174,7 @@ You can use your armor to deflect strikes that would kill others. You gain the f
 
 ### Inspiring Leader
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Inspiring Leader|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Inspiring Leader|· Read in your book]]
 
 _Prerequisite: Charisma 13 or higher_
 
@@ -182,7 +182,7 @@ You can spend 10 minutes inspiring your companions, shoring up their resolve to 
 
 ### Keen Mind
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Keen Mind|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Keen Mind|· Read in your book]]
 
 You have a mind that can track time, direction, and detail with uncanny precision. You gain the following benefits:
 
@@ -193,7 +193,7 @@ You have a mind that can track time, direction, and detail with uncanny precisio
 
 ### Lightly Armored
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Lightly Armored|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Lightly Armored|· Read in your book]]
 
 You have trained to master the use of light armor, gaining the following benefits:
 
@@ -202,7 +202,7 @@ You have trained to master the use of light armor, gaining the following benefit
 
 ### Linguist
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Linguist|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Linguist|· Read in your book]]
 
 You have studied languages and codes, gaining the following benefits:
 
@@ -212,7 +212,7 @@ You have studied languages and codes, gaining the following benefits:
 
 ### Lucky
 
-_Source: Player's Handbook, p. 167_ · [[PHB Ch 6 - Customization Options#Lucky|Read in your book]]
+_Source: Player's Handbook, p. 167_ [[PHB Ch 6 - Customization Options#Lucky|· Read in your book]]
 
 You have inexplicable luck that seems to kick in at just the right moment.
 
@@ -226,7 +226,7 @@ You regain your expended luck points when you finish a long rest.
 
 ### Mage Slayer
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Mage Slayer|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Mage Slayer|· Read in your book]]
 
 You have practiced techniques useful in melee combat against spellcasters, gaining the following benefits:
 
@@ -236,7 +236,7 @@ You have practiced techniques useful in melee combat against spellcasters, gaini
 
 ### Magic Initiate
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Magic Initiate|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Magic Initiate|· Read in your book]]
 
 Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two cantrips of your choice from that class's spell list.
 
@@ -246,7 +246,7 @@ Your spellcasting ability for these spells depends on the class you chose: Chari
 
 ### Martial Adept
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Martial Adept|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Martial Adept|· Read in your book]]
 
 You have martial training that allows you to perform special combat maneuvers. You gain the following benefits:
 
@@ -255,7 +255,7 @@ You have martial training that allows you to perform special combat maneuvers. Y
 
 ### Medium Armor Master
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Medium Armor Master|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Medium Armor Master|· Read in your book]]
 
 _Prerequisite: Proficiency with medium armor_
 
@@ -266,7 +266,7 @@ You have practiced moving in medium armor to gain the following benefits:
 
 ### Mobile
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Mobile|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Mobile|· Read in your book]]
 
 You are exceptionally speedy and agile. You gain the following benefits:
 
@@ -276,7 +276,7 @@ You are exceptionally speedy and agile. You gain the following benefits:
 
 ### Moderately Armored
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Moderately Armored|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Moderately Armored|· Read in your book]]
 
 _Prerequisite: Proficiency with light armor_
 
@@ -287,7 +287,7 @@ You have trained to master the use of medium armor and shields, gaining the foll
 
 ### Mounted Combatant
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Mounted Combatant|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Mounted Combatant|· Read in your book]]
 
 You are a dangerous foe to face while mounted. While you are mounted and aren't incapacitated, you gain the following benefits:
 
@@ -297,7 +297,7 @@ You are a dangerous foe to face while mounted. While you are mounted and aren't 
 
 ### Observant
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Observant|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Observant|· Read in your book]]
 
 Quick to notice details of your environment, you gain the following benefits:
 
@@ -307,7 +307,7 @@ Quick to notice details of your environment, you gain the following benefits:
 
 ### Polearm Master
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Polearm Master|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Polearm Master|· Read in your book]]
 
 You can keep your enemies at bay with reach weapons. You gain the following benefits:
 
@@ -316,7 +316,7 @@ You can keep your enemies at bay with reach weapons. You gain the following bene
 
 ### Resilient
 
-_Source: Player's Handbook, p. 168_ · [[PHB Ch 6 - Customization Options#Resilient|Read in your book]]
+_Source: Player's Handbook, p. 168_ [[PHB Ch 6 - Customization Options#Resilient|· Read in your book]]
 
 Choose one ability score. You gain the following benefits:
 
@@ -325,7 +325,7 @@ Choose one ability score. You gain the following benefits:
 
 ### Ritual Caster
 
-_Source: Player's Handbook, p. 169_ · [[PHB Ch 6 - Customization Options#Ritual Caster|Read in your book]]
+_Source: Player's Handbook, p. 169_ [[PHB Ch 6 - Customization Options#Ritual Caster|· Read in your book]]
 
 _Prerequisite: Intelligence or Wisdom 13 or higher_
 
@@ -337,13 +337,13 @@ If you come across a spell in written form, such as a magical spell scroll or a 
 
 ### Savage Attacker
 
-_Source: Player's Handbook, p. 169_ · [[PHB Ch 6 - Customization Options#Savage Attacker|Read in your book]]
+_Source: Player's Handbook, p. 169_ [[PHB Ch 6 - Customization Options#Savage Attacker|· Read in your book]]
 
 Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total.
 
 ### Sentinel
 
-_Source: Player's Handbook, p. 169_ · [[PHB Ch 6 - Customization Options#Sentinel|Read in your book]]
+_Source: Player's Handbook, p. 169_ [[PHB Ch 6 - Customization Options#Sentinel|· Read in your book]]
 
 You have mastered techniques to take advantage of every drop in any enemy's guard, gaining the following benefits:
 
@@ -353,7 +353,7 @@ You have mastered techniques to take advantage of every drop in any enemy's guar
 
 ### Sharpshooter
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Sharpshooter|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Sharpshooter|· Read in your book]]
 
 You have mastered ranged weapons and can make shots that others find impossible. You gain the following benefits:
 
@@ -363,7 +363,7 @@ You have mastered ranged weapons and can make shots that others find impossible.
 
 ### Shield Master
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Shield Master|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Shield Master|· Read in your book]]
 
 You use shields not just for protection but also for offense. You gain the following benefits while you are wielding a shield:
 
@@ -373,13 +373,13 @@ You use shields not just for protection but also for offense. You gain the follo
 
 ### Skilled
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Skilled|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Skilled|· Read in your book]]
 
 You gain proficiency in any combination of three skills or tools of your choice.
 
 ### Skulker
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Skulker|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Skulker|· Read in your book]]
 
 _Prerequisite: Dexterity 13 or higher_
 
@@ -391,7 +391,7 @@ You are expert at slinking through shadows. You gain the following benefits:
 
 ### Spell Sniper
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Spell Sniper|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Spell Sniper|· Read in your book]]
 
 _Prerequisite: The ability to cast at least one spell_
 
@@ -403,7 +403,7 @@ You have learned techniques to enhance your attacks with certain kinds of spells
 
 ### Tavern Brawler
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Tavern Brawler|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Tavern Brawler|· Read in your book]]
 
 Accustomed to rough-and-tumble fighting using whatever weapons happen to be at hand, you gain the following benefits:
 
@@ -414,13 +414,13 @@ Accustomed to rough-and-tumble fighting using whatever weapons happen to be at h
 
 ### Tough
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Tough|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Tough|· Read in your book]]
 
 Your hit point maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional 2 hit points.
 
 ### War Caster
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#War Caster|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#War Caster|· Read in your book]]
 
 _Prerequisite: The ability to cast at least one spell_
 
@@ -432,7 +432,7 @@ You have practiced casting spells in the midst of combat, learning techniques th
 
 ### Weapon Master
 
-_Source: Player's Handbook, p. 170_ · [[PHB Ch 6 - Customization Options#Weapon Master|Read in your book]]
+_Source: Player's Handbook, p. 170_ [[PHB Ch 6 - Customization Options#Weapon Master|· Read in your book]]
 
 You have practiced extensively with a variety of weapons, gaining the following benefits:
 
@@ -443,7 +443,7 @@ You have practiced extensively with a variety of weapons, gaining the following 
 
 ### Artificer Initiate
 
-_Source: Tasha's Cauldron of Everything, p. 79_ · [[TCE Ch 1 - Feats#Artificer Initiate|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 79_ [[TCE Ch 1 - Feats#Artificer Initiate|· Read in your book]]
 
 You've learned some of an artificer's inventiveness:
 
@@ -455,7 +455,7 @@ You've learned some of an artificer's inventiveness:
 
 ### Chef
 
-_Source: Tasha's Cauldron of Everything, p. 79_ · [[TCE Ch 1 - Feats#Chef|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 79_ [[TCE Ch 1 - Feats#Chef|· Read in your book]]
 
 Time spent mastering the culinary arts has paid off, granting you the following benefits:
 
@@ -469,7 +469,7 @@ Time spent mastering the culinary arts has paid off, granting you the following 
 
 ### Crusher
 
-_Source: Tasha's Cauldron of Everything, p. 79_ · [[TCE Ch 1 - Feats#Crusher|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 79_ [[TCE Ch 1 - Feats#Crusher|· Read in your book]]
 
 You are practiced in the art of crushing your enemies, granting you the following benefits:
 
@@ -481,7 +481,7 @@ You are practiced in the art of crushing your enemies, granting you the followin
 
 ### Eldritch Adept
 
-_Source: Tasha's Cauldron of Everything, p. 79_ · [[TCE Ch 1 - Feats#Eldritch Adept|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 79_ [[TCE Ch 1 - Feats#Eldritch Adept|· Read in your book]]
 
 _Prerequisite: Spellcasting or Pact Magic feature_
 
@@ -491,7 +491,7 @@ Whenever you gain a level, you can replace the invocation with another one from 
 
 ### Fey Touched
 
-_Source: Tasha's Cauldron of Everything, p. 79_ · [[TCE Ch 1 - Feats#Fey Touched|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 79_ [[TCE Ch 1 - Feats#Fey Touched|· Read in your book]]
 
 Your exposure to the Feywild's magic has changed you, granting you the following benefits:
 
@@ -501,7 +501,7 @@ Your exposure to the Feywild's magic has changed you, granting you the following
 
 ### Fighting Initiate
 
-_Source: Tasha's Cauldron of Everything, p. 80_ · [[TCE Ch 1 - Feats#Fighting Initiate|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 80_ [[TCE Ch 1 - Feats#Fighting Initiate|· Read in your book]]
 
 _Prerequisite: Proficiency with a martial weapon_
 
@@ -511,7 +511,7 @@ Whenever you reach a level that grants the Ability Score Improvement feature, yo
 
 ### Gunner
 
-_Source: Tasha's Cauldron of Everything, p. 80_ · [[TCE Ch 1 - Feats#Gunner|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 80_ [[TCE Ch 1 - Feats#Gunner|· Read in your book]]
 
 You have a quick hand and keen eye when employing firearms, granting you the following benefits:
 
@@ -523,7 +523,7 @@ You have a quick hand and keen eye when employing firearms, granting you the fol
 
 ### Metamagic Adept
 
-_Source: Tasha's Cauldron of Everything, p. 80_ · [[TCE Ch 1 - Feats#Metamagic Adept|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 80_ [[TCE Ch 1 - Feats#Metamagic Adept|· Read in your book]]
 
 _Prerequisite: Spellcasting or Pact Magic feature_
 
@@ -535,7 +535,7 @@ You've learned how to exert your will on your spells to alter how they function:
 
 ### Piercer
 
-_Source: Tasha's Cauldron of Everything, p. 80_ · [[TCE Ch 1 - Feats#Piercer|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 80_ [[TCE Ch 1 - Feats#Piercer|· Read in your book]]
 
 You have achieved a penetrating precision in combat, granting you the following benefits:
 
@@ -547,7 +547,7 @@ You have achieved a penetrating precision in combat, granting you the following 
 
 ### Poisoner
 
-_Source: Tasha's Cauldron of Everything, p. 80_ · [[TCE Ch 1 - Feats#Poisoner|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 80_ [[TCE Ch 1 - Feats#Poisoner|· Read in your book]]
 
 You can prepare and deliver deadly poisons, granting you the following benefits:
 
@@ -559,7 +559,7 @@ You can prepare and deliver deadly poisons, granting you the following benefits:
 
 ### Shadow Touched
 
-_Source: Tasha's Cauldron of Everything, p. 80_ · [[TCE Ch 1 - Feats#Shadow Touched|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 80_ [[TCE Ch 1 - Feats#Shadow Touched|· Read in your book]]
 
 Your exposure to the Shadowfell's magic has changed you, granting you the following benefits:
 
@@ -569,7 +569,7 @@ Your exposure to the Shadowfell's magic has changed you, granting you the follow
 
 ### Skill Expert
 
-_Source: Tasha's Cauldron of Everything, p. 80_ · [[TCE Ch 1 - Feats#Skill Expert|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 80_ [[TCE Ch 1 - Feats#Skill Expert|· Read in your book]]
 
 You have honed your proficiency with particular skills, granting you the following benefits:
 
@@ -583,7 +583,7 @@ You have honed your proficiency with particular skills, granting you the followi
 
 ### Slasher
 
-_Source: Tasha's Cauldron of Everything, p. 81_ · [[TCE Ch 1 - Feats#Slasher|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 81_ [[TCE Ch 1 - Feats#Slasher|· Read in your book]]
 
 You've learned where to cut to have the greatest results, granting you the following benefits:
 
@@ -595,7 +595,7 @@ You've learned where to cut to have the greatest results, granting you the follo
 
 ### Telekinetic
 
-_Source: Tasha's Cauldron of Everything, p. 81_ · [[TCE Ch 1 - Feats#Telekinetic|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 81_ [[TCE Ch 1 - Feats#Telekinetic|· Read in your book]]
 
 You learn to move things with your mind, granting you the following benefits:
 
@@ -607,7 +607,7 @@ You learn to move things with your mind, granting you the following benefits:
 
 ### Telepathic
 
-_Source: Tasha's Cauldron of Everything, p. 81_ · [[TCE Ch 1 - Feats#Telepathic|Read in your book]]
+_Source: Tasha's Cauldron of Everything, p. 81_ [[TCE Ch 1 - Feats#Telepathic|· Read in your book]]
 
 You awaken the ability to mentally connect with others, granting you the following benefits:
 
@@ -640,7 +640,7 @@ These feats are each tied to a race from the Player's Handbook. You need to be o
 
 ### Bountiful Luck
 
-_Source: Xanathar's Guide to Everything, p. 73_ · [[XGE Ch 1 - Racial Feats#Bountiful Luck|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 73_ [[XGE Ch 1 - Racial Feats#Bountiful Luck|· Read in your book]]
 
 _Prerequisite: Halfling_
 
@@ -652,7 +652,7 @@ When you use this ability, you can't use your Lucky racial trait before the end 
 
 ### Dragon Fear
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Dragon Fear|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Dragon Fear|· Read in your book]]
 
 _Prerequisite: Dragonborn_
 
@@ -664,7 +664,7 @@ When angered, you can radiate menace. You gain the following benefits:
 
 ### Dragon Hide
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Dragon Hide|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Dragon Hide|· Read in your book]]
 
 _Prerequisite: Dragonborn_
 
@@ -678,7 +678,7 @@ You manifest scales and claws reminiscent of your draconic ancestors. You gain t
 
 ### Drow High Magic
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Drow High Magic|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Drow High Magic|· Read in your book]]
 
 _Prerequisite: Elf (drow)_
 
@@ -686,7 +686,7 @@ You learn more of the magic typical of dark elves. You learn the detect magic sp
 
 ### Dwarven Fortitude
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Dwarven Fortitude|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Dwarven Fortitude|· Read in your book]]
 
 _Prerequisite: Dwarf_
 
@@ -698,7 +698,7 @@ You have the blood of dwarf heroes flowing through your veins. You gain the foll
 
 ### Elven Accuracy
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Elven Accuracy|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Elven Accuracy|· Read in your book]]
 
 _Prerequisite: Elf or half-elf_
 
@@ -710,7 +710,7 @@ The accuracy of elves is legendary, especially that of elf archers and spellcast
 
 ### Fade Away
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Fade Away|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Fade Away|· Read in your book]]
 
 _Prerequisite: Gnome_
 
@@ -722,7 +722,7 @@ Your people are clever, with a knack for illusion magic. You have learned a magi
 
 ### Fey Teleportation
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Fey Teleportation|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Fey Teleportation|· Read in your book]]
 
 _Prerequisite: Elf (high)_
 
@@ -736,7 +736,7 @@ Your study of high elven lore has unlocked fey power that few other elves posses
 
 ### Flames of Phlegethos
 
-_Source: Xanathar's Guide to Everything, p. 74_ · [[XGE Ch 1 - Racial Feats#Flames of Phlegethos|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 74_ [[XGE Ch 1 - Racial Feats#Flames of Phlegethos|· Read in your book]]
 
 _Prerequisite: Tiefling_
 
@@ -750,7 +750,7 @@ You learn to call on hellfire to serve your commands. You gain the following ben
 
 ### Infernal Constitution
 
-_Source: Xanathar's Guide to Everything, p. 75_ · [[XGE Ch 1 - Racial Feats#Infernal Constitution|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 75_ [[XGE Ch 1 - Racial Feats#Infernal Constitution|· Read in your book]]
 
 _Prerequisite: Tiefling_
 
@@ -764,7 +764,7 @@ Fiendish blood runs strong in you, unlocking a resilience akin to that possessed
 
 ### Orcish Fury
 
-_Source: Xanathar's Guide to Everything, p. 75_ · [[XGE Ch 1 - Racial Feats#Orrcish Fury|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 75_ [[XGE Ch 1 - Racial Feats#Orrcish Fury|· Read in your book]]
 
 _Prerequisite: Half-orc_
 
@@ -778,7 +778,7 @@ Your inner fury burns tirelessly. You gain the following benefits:
 
 ### Prodigy
 
-_Source: Xanathar's Guide to Everything, p. 75_ · [[XGE Ch 1 - Racial Feats#Prodigy|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 75_ [[XGE Ch 1 - Racial Feats#Prodigy|· Read in your book]]
 
 _Prerequisite: Half-elf, half-orc, or human_
 
@@ -790,7 +790,7 @@ You have a knack for learning new things. You gain the following benefits:
 
 ### Second Chance
 
-_Source: Xanathar's Guide to Everything, p. 75_ · [[XGE Ch 1 - Racial Feats#Second Chance|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 75_ [[XGE Ch 1 - Racial Feats#Second Chance|· Read in your book]]
 
 _Prerequisite: Halfling_
 
@@ -802,7 +802,7 @@ Fortune favors you when someone tries to strike you. You gain the following bene
 
 ### Squat Nimbleness
 
-_Source: Xanathar's Guide to Everything, p. 75_ · [[XGE Ch 1 - Racial Feats#Squat Nimbleness|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 75_ [[XGE Ch 1 - Racial Feats#Squat Nimbleness|· Read in your book]]
 
 _Prerequisite: Dwarf or a Small race_
 
@@ -818,7 +818,7 @@ You are uncommonly nimble for your race. You gain the following benefits:
 
 ### Wood Elf Magic
 
-_Source: Xanathar's Guide to Everything, p. 75_ · [[XGE Ch 1 - Racial Feats#Woon Elf Magic|Read in your book]]
+_Source: Xanathar's Guide to Everything, p. 75_ [[XGE Ch 1 - Racial Feats#Woon Elf Magic|· Read in your book]]
 
 _Prerequisite: Elf (wood)_
 
@@ -828,7 +828,7 @@ You learn the magic of the primeval woods, which are revered and protected by yo
 
 ### Gift of the Chromatic Dragon
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Gift of the Chromatic Dragon|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Gift of the Chromatic Dragon|· Read in your book]]
 
 You've manifested some of the power of chromatic dragons, granting you the following benefits:
 
@@ -838,7 +838,7 @@ You've manifested some of the power of chromatic dragons, granting you the follo
 
 ### Gift of the Gem Dragon
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Gift of the Gem Dragon|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Gift of the Gem Dragon|· Read in your book]]
 
 You've manifested some of the power of gem dragons, granting you the following benefits:
 
@@ -848,7 +848,7 @@ You've manifested some of the power of gem dragons, granting you the following b
 
 ### Gift of the Metallic Dragon
 
-_Source: Fizban's Treasury of Dragons_ · [[FTD Ch 1 - Character Creation#Gift of the Metallic Dragon|Read in your book]]
+_Source: Fizban's Treasury of Dragons_ [[FTD Ch 1 - Character Creation#Gift of the Metallic Dragon|· Read in your book]]
 
 You've manifested some of the power of metallic dragons, granting you the following benefits:
 

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T22:43:03.880Z
-modified: 2026-12-26T19:56:44.000Z
+modified: 2026-12-26T21:22:10.000Z
 tags:
   - group/other
 ---
@@ -51,8 +51,6 @@ The Vistani once saved [[The Cursed Prince|an injured prince]], who promised the
 | [[Player Characters/Sorin/Sorin.md\|Sorin]] | \-                                    | alive  | \-       |
 | [[NPCs/Vitalis.md\|Vitalis]]                | Vistani                               | alive  | friendly |
 
-
-- Their storyteller at the camp (unnamed). [[Roman]] is also described as a storyteller; possibly the same person.
 
 ## Methods
 

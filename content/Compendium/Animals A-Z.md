@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T23:07:22.590Z
-modified: 2026-12-26T16:58:20.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - reference
   - monsters
@@ -18,7 +18,7 @@ Beasts and other ordinary creatures (the SRD's Miscellaneous Creatures appendix)
 
 ## Allosaurus
 
-_Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#Allosaurus|Read in your book]]
+_Source: Monster Manual, p. 79_ [[MM Monsters D (Darkmantle to Doppelganger)#Allosaurus|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -50,7 +50,7 @@ _Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#
 
 ## Ankylosaurus
 
-_Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#Ankylosaurus|Read in your book]]
+_Source: Monster Manual, p. 79_ [[MM Monsters D (Darkmantle to Doppelganger)#Ankylosaurus|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -76,7 +76,7 @@ _Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#
 
 ## Ape
 
-_Source: Monster Manual, p. 317_ · [[MM App A - Miscellaneous Creatures (A-G)#Ape|Read in your book]]
+_Source: Monster Manual, p. 317_ [[MM App A - Miscellaneous Creatures (A-G)#Ape|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -108,7 +108,7 @@ _Source: Monster Manual, p. 317_ · [[MM App A - Miscellaneous Creatures (A-G)#A
 
 ## Awakened Shrub
 
-_Source: Monster Manual, p. 317_ · [[MM App A - Miscellaneous Creatures (A-G)#Awakened Shrub|Read in your book]]
+_Source: Monster Manual, p. 317_ [[MM App A - Miscellaneous Creatures (A-G)#Awakened Shrub|· Read in your book]]
 
 *Small plant, unaligned*
 
@@ -142,7 +142,7 @@ An **awakened shrub** is an ordinary shrub given sentience and mobility by the *
 
 ## Awakened Tree
 
-_Source: Monster Manual, p. 317_ · [[MM App A - Miscellaneous Creatures (A-G)#Awakened Tree|Read in your book]]
+_Source: Monster Manual, p. 317_ [[MM App A - Miscellaneous Creatures (A-G)#Awakened Tree|· Read in your book]]
 
 *Huge plant, unaligned*
 
@@ -176,7 +176,7 @@ An **awakened tree** is an ordinary tree given sentience and mobility by the *aw
 
 ## Axe Beak
 
-_Source: Monster Manual, p. 317_ · [[MM App A - Miscellaneous Creatures (A-G)#Axe Beak|Read in your book]]
+_Source: Monster Manual, p. 317_ [[MM App A - Miscellaneous Creatures (A-G)#Axe Beak|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -204,7 +204,7 @@ An **axe beak** is a tall flightless bird with strong legs and a heavy, wedge-sh
 
 ## Baboon
 
-_Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#Baboon|Read in your book]]
+_Source: Monster Manual, p. 318_ [[MM App A - Miscellaneous Creatures (A-G)#Baboon|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -232,7 +232,7 @@ _Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#B
 
 ## Badger
 
-_Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#Badger|Read in your book]]
+_Source: Monster Manual, p. 318_ [[MM App A - Miscellaneous Creatures (A-G)#Badger|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -260,7 +260,7 @@ _Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#B
 
 ## Bat
 
-_Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#Bat|Read in your book]]
+_Source: Monster Manual, p. 318_ [[MM App A - Miscellaneous Creatures (A-G)#Bat|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -290,7 +290,7 @@ _Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#B
 
 ## Black Bear
 
-_Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#Black Bear|Read in your book]]
+_Source: Monster Manual, p. 318_ [[MM App A - Miscellaneous Creatures (A-G)#Black Bear|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -324,7 +324,7 @@ _Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#B
 
 ## Blink Dog
 
-_Source: Monster Manual, p. 318_ · [[MM App A - Miscellaneous Creatures (A-G)#Blink Dog|Read in your book]]
+_Source: Monster Manual, p. 318_ [[MM App A - Miscellaneous Creatures (A-G)#Blink Dog|· Read in your book]]
 
 *Medium fey, lawful good*
 
@@ -358,7 +358,7 @@ A **blink dog** takes its name from its ability to blink in and out of existence
 
 ## Blood Hawk
 
-_Source: Monster Manual, p. 319_ · [[MM App A - Miscellaneous Creatures (A-G)#Blood Hawk|Read in your book]]
+_Source: Monster Manual, p. 319_ [[MM App A - Miscellaneous Creatures (A-G)#Blood Hawk|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -392,7 +392,7 @@ Taking its name from its crimson feathers and aggressive nature, the **blood haw
 
 ## Boar
 
-_Source: Monster Manual, p. 319_ · [[MM App A - Miscellaneous Creatures (A-G)#Boar|Read in your book]]
+_Source: Monster Manual, p. 319_ [[MM App A - Miscellaneous Creatures (A-G)#Boar|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -422,7 +422,7 @@ _Source: Monster Manual, p. 319_ · [[MM App A - Miscellaneous Creatures (A-G)#B
 
 ## Brown Bear
 
-_Source: Monster Manual, p. 319_ · [[MM App A - Miscellaneous Creatures (A-G)#Brown Bear|Read in your book]]
+_Source: Monster Manual, p. 319_ [[MM App A - Miscellaneous Creatures (A-G)#Brown Bear|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -456,7 +456,7 @@ _Source: Monster Manual, p. 319_ · [[MM App A - Miscellaneous Creatures (A-G)#B
 
 ## Camel
 
-_Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#Camel|Read in your book]]
+_Source: Monster Manual, p. 320_ [[MM App A - Miscellaneous Creatures (A-G)#Camel|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -482,7 +482,7 @@ _Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#C
 
 ## Cat
 
-_Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#Cat|Read in your book]]
+_Source: Monster Manual, p. 320_ [[MM App A - Miscellaneous Creatures (A-G)#Cat|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -512,7 +512,7 @@ _Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#C
 
 ## Constrictor Snake
 
-_Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#Constrictor Snake|Read in your book]]
+_Source: Monster Manual, p. 320_ [[MM App A - Miscellaneous Creatures (A-G)#Constrictor Snake|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -540,7 +540,7 @@ _Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#C
 
 ## Crab
 
-_Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#Crab|Read in your book]]
+_Source: Monster Manual, p. 320_ [[MM App A - Miscellaneous Creatures (A-G)#Crab|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -570,7 +570,7 @@ _Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#C
 
 ## Crocodile
 
-_Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#Crocodile|Read in your book]]
+_Source: Monster Manual, p. 320_ [[MM App A - Miscellaneous Creatures (A-G)#Crocodile|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -600,7 +600,7 @@ _Source: Monster Manual, p. 320_ · [[MM App A - Miscellaneous Creatures (A-G)#C
 
 ## Death Dog
 
-_Source: Monster Manual, p. 321_ · [[MM App A - Miscellaneous Creatures (A-G)#Death Dog|Read in your book]]
+_Source: Monster Manual, p. 321_ [[MM App A - Miscellaneous Creatures (A-G)#Death Dog|· Read in your book]]
 
 *Medium monstrosity, neutral evil*
 
@@ -634,7 +634,7 @@ A **death dog** is an ugly two-headed hound that roams plains, and deserts. Hate
 
 ## Deer
 
-_Source: Monster Manual, p. 321_ · [[MM App A - Miscellaneous Creatures (A-G)#Deer|Read in your book]]
+_Source: Monster Manual, p. 321_ [[MM App A - Miscellaneous Creatures (A-G)#Deer|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -660,7 +660,7 @@ _Source: Monster Manual, p. 321_ · [[MM App A - Miscellaneous Creatures (A-G)#D
 
 ## Dire Wolf
 
-_Source: Monster Manual, p. 321_ · [[MM App A - Miscellaneous Creatures (A-G)#Dire Wolf|Read in your book]]
+_Source: Monster Manual, p. 321_ [[MM App A - Miscellaneous Creatures (A-G)#Dire Wolf|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -692,7 +692,7 @@ _Source: Monster Manual, p. 321_ · [[MM App A - Miscellaneous Creatures (A-G)#D
 
 ## Draft Horse
 
-_Source: Monster Manual, p. 321_ · [[MM App A - Miscellaneous Creatures (A-G)#Draft Horse|Read in your book]]
+_Source: Monster Manual, p. 321_ [[MM App A - Miscellaneous Creatures (A-G)#Draft Horse|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -718,7 +718,7 @@ _Source: Monster Manual, p. 321_ · [[MM App A - Miscellaneous Creatures (A-G)#D
 
 ## Eagle
 
-_Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#Eagle|Read in your book]]
+_Source: Monster Manual, p. 322_ [[MM App A - Miscellaneous Creatures (A-G)#Eagle|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -748,7 +748,7 @@ _Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#E
 
 ## Elephant
 
-_Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#Elephant|Read in your book]]
+_Source: Monster Manual, p. 322_ [[MM App A - Miscellaneous Creatures (A-G)#Elephant|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -778,7 +778,7 @@ _Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#E
 
 ## Elk
 
-_Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#Elk|Read in your book]]
+_Source: Monster Manual, p. 322_ [[MM App A - Miscellaneous Creatures (A-G)#Elk|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -808,7 +808,7 @@ _Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#E
 
 ## Flying Snake
 
-_Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#Flying Snake|Read in your book]]
+_Source: Monster Manual, p. 322_ [[MM App A - Miscellaneous Creatures (A-G)#Flying Snake|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -838,7 +838,7 @@ A **flying snake** is a brightly colored, winged serpent found in remote jungles
 
 ## Frog
 
-_Source: Monster Manual, p. 322_ · [[MM App A - Miscellaneous Creatures (A-G)#Frog|Read in your book]]
+_Source: Monster Manual, p. 322_ [[MM App A - Miscellaneous Creatures (A-G)#Frog|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -868,7 +868,7 @@ A **frog** has no effective attacks. It feeds on small insects and typically dwe
 
 ## Giant Ape
 
-_Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Ape|Read in your book]]
+_Source: Monster Manual, p. 323_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Ape|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -900,7 +900,7 @@ _Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Badger
 
-_Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Badger|Read in your book]]
+_Source: Monster Manual, p. 323_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Badger|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -932,7 +932,7 @@ _Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Bat
 
-_Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Bat|Read in your book]]
+_Source: Monster Manual, p. 323_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Bat|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -962,7 +962,7 @@ _Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Boar
 
-_Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Boar|Read in your book]]
+_Source: Monster Manual, p. 323_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Boar|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -992,7 +992,7 @@ _Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Centipede
 
-_Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Centipede|Read in your book]]
+_Source: Monster Manual, p. 323_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Centipede|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -1018,7 +1018,7 @@ _Source: Monster Manual, p. 323_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Constrictor Snake
 
-_Source: Monster Manual, p. 324_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Constrictor Snake|Read in your book]]
+_Source: Monster Manual, p. 324_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Constrictor Snake|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -1048,7 +1048,7 @@ _Source: Monster Manual, p. 324_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Crab
 
-_Source: Monster Manual, p. 324_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Crab|Read in your book]]
+_Source: Monster Manual, p. 324_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Crab|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1078,7 +1078,7 @@ _Source: Monster Manual, p. 324_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Crocodile
 
-_Source: Monster Manual, p. 324_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Crocodile|Read in your book]]
+_Source: Monster Manual, p. 324_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Crocodile|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -1110,7 +1110,7 @@ _Source: Monster Manual, p. 324_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Eagle
 
-_Source: Monster Manual, p. 324_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Eagle|Read in your book]]
+_Source: Monster Manual, p. 324_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Eagle|· Read in your book]]
 
 *Large beast, neutral good*
 
@@ -1146,7 +1146,7 @@ A **giant eagle** is a noble creature that speaks its own language and understan
 
 ## Giant Elk
 
-_Source: Monster Manual, p. 325_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Elk|Read in your book]]
+_Source: Monster Manual, p. 325_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Elk|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -1180,7 +1180,7 @@ The majestic **giant elk** is rare to the point that its appearance is often tak
 
 ## Giant Fire Beetle
 
-_Source: Monster Manual, p. 325_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Fire Beetle|Read in your book]]
+_Source: Monster Manual, p. 325_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Fire Beetle|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -1210,7 +1210,7 @@ A **giant fire beetle** is a nocturnal creature that takes its name from a pair 
 
 ## Giant Frog
 
-_Source: Monster Manual, p. 325_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Frog|Read in your book]]
+_Source: Monster Manual, p. 325_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Frog|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1246,7 +1246,7 @@ If the frog dies, a swallowed creature is no longer restrained by it and can esc
 
 ## Giant Goat
 
-_Source: Monster Manual, p. 326_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Goat|Read in your book]]
+_Source: Monster Manual, p. 326_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Goat|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1276,7 +1276,7 @@ _Source: Monster Manual, p. 326_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Hyena
 
-_Source: Monster Manual, p. 326_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Hyena|Read in your book]]
+_Source: Monster Manual, p. 326_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Hyena|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1306,7 +1306,7 @@ _Source: Monster Manual, p. 326_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Lizard
 
-_Source: Monster Manual, p. 326_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Lizard|Read in your book]]
+_Source: Monster Manual, p. 326_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Lizard|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1334,7 +1334,7 @@ A **giant lizard** can be ridden or used as a draft animal. Lizardfolk also keep
 
 ## Giant Octopus
 
-_Source: Monster Manual, p. 326_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Octopus|Read in your book]]
+_Source: Monster Manual, p. 326_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Octopus|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1370,7 +1370,7 @@ _Source: Monster Manual, p. 326_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Owl
 
-_Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Owl|Read in your book]]
+_Source: Monster Manual, p. 327_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Owl|· Read in your book]]
 
 *Large beast, neutral*
 
@@ -1404,7 +1404,7 @@ _Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Poisonous Snake
 
-_Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Poisonous Snake|Read in your book]]
+_Source: Monster Manual, p. 327_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Poisonous Snake|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1432,7 +1432,7 @@ _Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Rat
 
-_Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Rat|Read in your book]]
+_Source: Monster Manual, p. 327_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Rat|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -1468,7 +1468,7 @@ _Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Scorpion
 
-_Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Scorpion|Read in your book]]
+_Source: Monster Manual, p. 327_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Scorpion|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1498,7 +1498,7 @@ _Source: Monster Manual, p. 327_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Sea Horse
 
-_Source: Monster Manual, p. 328_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Sea Horse|Read in your book]]
+_Source: Monster Manual, p. 328_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Sea Horse|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1530,7 +1530,7 @@ Like their smaller kin, **giant sea horses** are shy, colorful fish with elongat
 
 ## Giant Shark
 
-_Source: Monster Manual, p. 328_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Shark|Read in your book]]
+_Source: Monster Manual, p. 328_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Shark|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -1564,7 +1564,7 @@ A **giant shark** is 30 feet long and normally found in deep oceans. Utterly fea
 
 ## Giant Spider
 
-_Source: Monster Manual, p. 328_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Spider|Read in your book]]
+_Source: Monster Manual, p. 328_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Spider|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1602,7 +1602,7 @@ To snare its prey, a **giant spider** spins elaborate webs or shoots sticky stra
 
 ## Giant Toad
 
-_Source: Monster Manual, p. 329_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Toad|Read in your book]]
+_Source: Monster Manual, p. 329_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Toad|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1636,7 +1636,7 @@ If the toad dies, a swallowed creature is no longer restrained by it and can esc
 
 ## Giant Vulture
 
-_Source: Monster Manual, p. 329_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Vulture|Read in your book]]
+_Source: Monster Manual, p. 329_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Vulture|· Read in your book]]
 
 *Large beast, neutral evil*
 
@@ -1674,7 +1674,7 @@ A **giant vulture** has advanced intelligence and a malevolent bent. Unlike its 
 
 ## Giant Wasp
 
-_Source: Monster Manual, p. 329_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Wasp|Read in your book]]
+_Source: Monster Manual, p. 329_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Wasp|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1700,7 +1700,7 @@ _Source: Monster Manual, p. 329_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Weasel
 
-_Source: Monster Manual, p. 329_ · [[MM App A - Miscellaneous Creatures (A-G)#Giant Weasel|Read in your book]]
+_Source: Monster Manual, p. 329_ [[MM App A - Miscellaneous Creatures (A-G)#Giant Weasel|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1730,7 +1730,7 @@ _Source: Monster Manual, p. 329_ · [[MM App A - Miscellaneous Creatures (A-G)#G
 
 ## Giant Wolf Spider
 
-_Source: Monster Manual, p. 330_ · [[MM App A - Miscellaneous Creatures (G-Z)#Giant Wolf Spider|Read in your book]]
+_Source: Monster Manual, p. 330_ [[MM App A - Miscellaneous Creatures (G-Z)#Giant Wolf Spider|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1766,7 +1766,7 @@ Smaller than a giant spider, a **giant wolf spider** hunts prey across open grou
 
 ## Goat
 
-_Source: Monster Manual, p. 330_ · [[MM App A - Miscellaneous Creatures (G-Z)#Goat|Read in your book]]
+_Source: Monster Manual, p. 330_ [[MM App A - Miscellaneous Creatures (G-Z)#Goat|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1796,7 +1796,7 @@ _Source: Monster Manual, p. 330_ · [[MM App A - Miscellaneous Creatures (G-Z)#G
 
 ## Hawk
 
-_Source: Monster Manual, p. 330_ · [[MM App A - Miscellaneous Creatures (G-Z)#Hawk|Read in your book]]
+_Source: Monster Manual, p. 330_ [[MM App A - Miscellaneous Creatures (G-Z)#Hawk|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -1826,7 +1826,7 @@ _Source: Monster Manual, p. 330_ · [[MM App A - Miscellaneous Creatures (G-Z)#H
 
 ## Hunter Shark
 
-_Source: Monster Manual, p. 330_ · [[MM App A - Miscellaneous Creatures (G-Z)#Hunter Shark|Read in your book]]
+_Source: Monster Manual, p. 330_ [[MM App A - Miscellaneous Creatures (G-Z)#Hunter Shark|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1860,7 +1860,7 @@ Smaller than a giant shark but larger and fiercer than a reef shark, a **hunter 
 
 ## Hyena
 
-_Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#Hyena|Read in your book]]
+_Source: Monster Manual, p. 331_ [[MM App A - Miscellaneous Creatures (G-Z)#Hyena|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -1890,7 +1890,7 @@ _Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#H
 
 ## Jackal
 
-_Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#Jackal|Read in your book]]
+_Source: Monster Manual, p. 331_ [[MM App A - Miscellaneous Creatures (G-Z)#Jackal|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -1922,7 +1922,7 @@ _Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#J
 
 ## Killer Whale
 
-_Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#Killer Whale|Read in your book]]
+_Source: Monster Manual, p. 331_ [[MM App A - Miscellaneous Creatures (G-Z)#Killer Whale|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -1956,7 +1956,7 @@ _Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#K
 
 ## Lion
 
-_Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#Lion|Read in your book]]
+_Source: Monster Manual, p. 331_ [[MM App A - Miscellaneous Creatures (G-Z)#Lion|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -1994,7 +1994,7 @@ _Source: Monster Manual, p. 331_ · [[MM App A - Miscellaneous Creatures (G-Z)#L
 
 ## Lizard
 
-_Source: Monster Manual, p. 332_ · [[MM App A - Miscellaneous Creatures (G-Z)#Lizard|Read in your book]]
+_Source: Monster Manual, p. 332_ [[MM App A - Miscellaneous Creatures (G-Z)#Lizard|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2020,7 +2020,7 @@ _Source: Monster Manual, p. 332_ · [[MM App A - Miscellaneous Creatures (G-Z)#L
 
 ## Mammoth
 
-_Source: Monster Manual, p. 332_ · [[MM App A - Miscellaneous Creatures (G-Z)#Mammoth|Read in your book]]
+_Source: Monster Manual, p. 332_ [[MM App A - Miscellaneous Creatures (G-Z)#Mammoth|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -2052,7 +2052,7 @@ A **mammoth** is an elephantine creature with thick fur and long tusks. Stockier
 
 ## Mastiff
 
-_Source: Monster Manual, p. 332_ · [[MM App A - Miscellaneous Creatures (G-Z)#Mastiff|Read in your book]]
+_Source: Monster Manual, p. 332_ [[MM App A - Miscellaneous Creatures (G-Z)#Mastiff|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -2084,7 +2084,7 @@ _Source: Monster Manual, p. 332_ · [[MM App A - Miscellaneous Creatures (G-Z)#M
 
 ## Mule
 
-_Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#Mule|Read in your book]]
+_Source: Monster Manual, p. 333_ [[MM App A - Miscellaneous Creatures (G-Z)#Mule|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -2114,7 +2114,7 @@ _Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#M
 
 ## Octopus
 
-_Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#Octopus|Read in your book]]
+_Source: Monster Manual, p. 333_ [[MM App A - Miscellaneous Creatures (G-Z)#Octopus|· Read in your book]]
 
 *Small beast, unaligned*
 
@@ -2150,7 +2150,7 @@ _Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#O
 
 ## Owl
 
-_Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#Owl|Read in your book]]
+_Source: Monster Manual, p. 333_ [[MM App A - Miscellaneous Creatures (G-Z)#Owl|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2182,7 +2182,7 @@ _Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#O
 
 ## Panther
 
-_Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#Panther|Read in your book]]
+_Source: Monster Manual, p. 333_ [[MM App A - Miscellaneous Creatures (G-Z)#Panther|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -2216,7 +2216,7 @@ _Source: Monster Manual, p. 333_ · [[MM App A - Miscellaneous Creatures (G-Z)#P
 
 ## Phase Spider
 
-_Source: Monster Manual, p. 334_ · [[MM App A - Miscellaneous Creatures (G-Z)#Phase Spider|Read in your book]]
+_Source: Monster Manual, p. 334_ [[MM App A - Miscellaneous Creatures (G-Z)#Phase Spider|· Read in your book]]
 
 *Large monstrosity, unaligned*
 
@@ -2252,7 +2252,7 @@ A **phase spider** possesses the magical ability to phase in and out of the Ethe
 
 ## Plesiosaurus
 
-_Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#Plesiosaurus|Read in your book]]
+_Source: Monster Manual, p. 79_ [[MM Monsters D (Darkmantle to Doppelganger)#Plesiosaurus|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -2282,7 +2282,7 @@ _Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#
 
 ## Poisonous Snake
 
-_Source: Monster Manual, p. 334_ · [[MM App A - Miscellaneous Creatures (G-Z)#Poisonous Snake|Read in your book]]
+_Source: Monster Manual, p. 334_ [[MM App A - Miscellaneous Creatures (G-Z)#Poisonous Snake|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2308,7 +2308,7 @@ _Source: Monster Manual, p. 334_ · [[MM App A - Miscellaneous Creatures (G-Z)#P
 
 ## Polar Bear
 
-_Source: Monster Manual, p. 334_ · [[MM App A - Miscellaneous Creatures (G-Z)#Polar Bear|Read in your book]]
+_Source: Monster Manual, p. 334_ [[MM App A - Miscellaneous Creatures (G-Z)#Polar Bear|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -2342,7 +2342,7 @@ _Source: Monster Manual, p. 334_ · [[MM App A - Miscellaneous Creatures (G-Z)#P
 
 ## Pony
 
-_Source: Monster Manual, p. 335_ · [[MM App A - Miscellaneous Creatures (G-Z)#Pony|Read in your book]]
+_Source: Monster Manual, p. 335_ [[MM App A - Miscellaneous Creatures (G-Z)#Pony|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -2368,7 +2368,7 @@ _Source: Monster Manual, p. 335_ · [[MM App A - Miscellaneous Creatures (G-Z)#P
 
 ## Pteranodon
 
-_Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#Pteranodon|Read in your book]]
+_Source: Monster Manual, p. 79_ [[MM Monsters D (Darkmantle to Doppelganger)#Pteranodon|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -2398,7 +2398,7 @@ _Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#
 
 ## Quipper
 
-_Source: Monster Manual, p. 335_ · [[MM App A - Miscellaneous Creatures (G-Z)#Quipper|Read in your book]]
+_Source: Monster Manual, p. 335_ [[MM App A - Miscellaneous Creatures (G-Z)#Quipper|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2430,7 +2430,7 @@ A **quipper** is a carnivorous fish with sharp teeth. Quippers can adapt to any 
 
 ## Rat
 
-_Source: Monster Manual, p. 335_ · [[MM App A - Miscellaneous Creatures (G-Z)#Rat|Read in your book]]
+_Source: Monster Manual, p. 335_ [[MM App A - Miscellaneous Creatures (G-Z)#Rat|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2458,7 +2458,7 @@ _Source: Monster Manual, p. 335_ · [[MM App A - Miscellaneous Creatures (G-Z)#R
 
 ## Raven
 
-_Source: Monster Manual, p. 335_ · [[MM App A - Miscellaneous Creatures (G-Z)#Raven|Read in your book]]
+_Source: Monster Manual, p. 335_ [[MM App A - Miscellaneous Creatures (G-Z)#Raven|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2488,7 +2488,7 @@ _Source: Monster Manual, p. 335_ · [[MM App A - Miscellaneous Creatures (G-Z)#R
 
 ## Reef Shark
 
-_Source: Monster Manual, p. 336_ · [[MM App A - Miscellaneous Creatures (G-Z)#Reef Shark|Read in your book]]
+_Source: Monster Manual, p. 336_ [[MM App A - Miscellaneous Creatures (G-Z)#Reef Shark|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -2522,7 +2522,7 @@ Smaller than giant sharks and hunter sharks, **reef sharks** inhabit shallow wat
 
 ## Rhinoceros
 
-_Source: Monster Manual, p. 336_ · [[MM App A - Miscellaneous Creatures (G-Z)#Rhinoceros|Read in your book]]
+_Source: Monster Manual, p. 336_ [[MM App A - Miscellaneous Creatures (G-Z)#Rhinoceros|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -2550,7 +2550,7 @@ _Source: Monster Manual, p. 336_ · [[MM App A - Miscellaneous Creatures (G-Z)#R
 
 ## Riding Horse
 
-_Source: Monster Manual, p. 336_ · [[MM App A - Miscellaneous Creatures (G-Z)#Riding Horse|Read in your book]]
+_Source: Monster Manual, p. 336_ [[MM App A - Miscellaneous Creatures (G-Z)#Riding Horse|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -2576,7 +2576,7 @@ _Source: Monster Manual, p. 336_ · [[MM App A - Miscellaneous Creatures (G-Z)#R
 
 ## Saber-Toothed Tiger
 
-_Source: Monster Manual, p. 336_ · [[MM App A - Miscellaneous Creatures (G-Z)#Saber-Toothed Tiger|Read in your book]]
+_Source: Monster Manual, p. 336_ [[MM App A - Miscellaneous Creatures (G-Z)#Saber-Toothed Tiger|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -2610,7 +2610,7 @@ _Source: Monster Manual, p. 336_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Scorpion
 
-_Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#Scorpion|Read in your book]]
+_Source: Monster Manual, p. 337_ [[MM App A - Miscellaneous Creatures (G-Z)#Scorpion|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2636,7 +2636,7 @@ _Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Sea Horse
 
-_Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#Sea Horse|Read in your book]]
+_Source: Monster Manual, p. 337_ [[MM App A - Miscellaneous Creatures (G-Z)#Sea Horse|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2660,7 +2660,7 @@ _Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Spider
 
-_Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#Spider|Read in your book]]
+_Source: Monster Manual, p. 337_ [[MM App A - Miscellaneous Creatures (G-Z)#Spider|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2694,7 +2694,7 @@ _Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Stirge
 
-_Source: Monster Manual, p. 284_ · [[MM Monsters S#Stirge|Read in your book]]
+_Source: Monster Manual, p. 284_ [[MM Monsters S#Stirge|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -2722,7 +2722,7 @@ The stirge can detach itself by spending 5 feet of its movement. It does so afte
 
 ## Swarm of Bats
 
-_Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Bats|Read in your book]]
+_Source: Monster Manual, p. 337_ [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Bats|· Read in your book]]
 
 *Medium swarm of Tiny beasts, unaligned*
 
@@ -2758,7 +2758,7 @@ _Source: Monster Manual, p. 337_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Swarm of Insects
 
-_Source: Monster Manual, p. 338_ · [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Insects|Read in your book]]
+_Source: Monster Manual, p. 338_ [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Insects|· Read in your book]]
 
 *Medium swarm of Tiny beasts, unaligned*
 
@@ -2808,7 +2808,7 @@ _Source: Monster Manual, p. 338_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Swarm of Poisonous Snakes
 
-_Source: Monster Manual, p. 338_ · [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Poisonous Snakes|Read in your book]]
+_Source: Monster Manual, p. 338_ [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Poisonous Snakes|· Read in your book]]
 
 *Medium swarm of Tiny beasts, unaligned*
 
@@ -2840,7 +2840,7 @@ _Source: Monster Manual, p. 338_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Swarm of Quippers
 
-_Source: Monster Manual, p. 338_ · [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Quippers|Read in your book]]
+_Source: Monster Manual, p. 338_ [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Quippers|· Read in your book]]
 
 *Medium swarm of Tiny beasts, unaligned*
 
@@ -2876,7 +2876,7 @@ _Source: Monster Manual, p. 338_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Swarm of Rats
 
-_Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Rats|Read in your book]]
+_Source: Monster Manual, p. 339_ [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Rats|· Read in your book]]
 
 *Medium swarm of Tiny beasts, unaligned*
 
@@ -2910,7 +2910,7 @@ _Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Swarm of Ravens
 
-_Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Ravens|Read in your book]]
+_Source: Monster Manual, p. 339_ [[MM App A - Miscellaneous Creatures (G-Z)#Swarm of Ravens|· Read in your book]]
 
 *Medium swarm of Tiny beasts, unaligned*
 
@@ -2944,7 +2944,7 @@ _Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#S
 
 ## Tiger
 
-_Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#Tiger|Read in your book]]
+_Source: Monster Manual, p. 339_ [[MM App A - Miscellaneous Creatures (G-Z)#Tiger|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -2978,7 +2978,7 @@ _Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#T
 
 ## Triceratops
 
-_Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#Triceratops|Read in your book]]
+_Source: Monster Manual, p. 79_ [[MM Monsters D (Darkmantle to Doppelganger)#Triceratops|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -3010,7 +3010,7 @@ If the target is prone, the triceratops can make one stomp attack against it as 
 
 ## Tyrannosaurus Rex
 
-_Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#Tyrannosaurus Rex|Read in your book]]
+_Source: Monster Manual, p. 79_ [[MM Monsters D (Darkmantle to Doppelganger)#Tyrannosaurus Rex|· Read in your book]]
 
 *Huge beast, unaligned*
 
@@ -3042,7 +3042,7 @@ _Source: Monster Manual, p. 79_ · [[MM Monsters D (Darkmantle to Doppelganger)#
 
 ## Vulture
 
-_Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#Vulture|Read in your book]]
+_Source: Monster Manual, p. 339_ [[MM App A - Miscellaneous Creatures (G-Z)#Vulture|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -3074,7 +3074,7 @@ _Source: Monster Manual, p. 339_ · [[MM App A - Miscellaneous Creatures (G-Z)#V
 
 ## Warhorse
 
-_Source: Monster Manual, p. 340_ · [[MM App A - Miscellaneous Creatures (G-Z)#Warhorse|Read in your book]]
+_Source: Monster Manual, p. 340_ [[MM App A - Miscellaneous Creatures (G-Z)#Warhorse|· Read in your book]]
 
 *Large beast, unaligned*
 
@@ -3102,7 +3102,7 @@ _Source: Monster Manual, p. 340_ · [[MM App A - Miscellaneous Creatures (G-Z)#W
 
 ## Weasel
 
-_Source: Monster Manual, p. 340_ · [[MM App A - Miscellaneous Creatures (G-Z)#Weasel|Read in your book]]
+_Source: Monster Manual, p. 340_ [[MM App A - Miscellaneous Creatures (G-Z)#Weasel|· Read in your book]]
 
 *Tiny beast, unaligned*
 
@@ -3132,7 +3132,7 @@ _Source: Monster Manual, p. 340_ · [[MM App A - Miscellaneous Creatures (G-Z)#W
 
 ## Winter Wolf
 
-_Source: Monster Manual, p. 340_ · [[MM App A - Miscellaneous Creatures (G-Z)#Winter Wolf|Read in your book]]
+_Source: Monster Manual, p. 340_ [[MM App A - Miscellaneous Creatures (G-Z)#Winter Wolf|· Read in your book]]
 
 *Large monstrosity, neutral evil*
 
@@ -3172,7 +3172,7 @@ The arctic-dwelling **winter wolf** is as large as a dire wolf but has snow-whit
 
 ## Wolf
 
-_Source: Monster Manual, p. 341_ · [[MM App A - Miscellaneous Creatures (G-Z)#Wolf|Read in your book]]
+_Source: Monster Manual, p. 341_ [[MM App A - Miscellaneous Creatures (G-Z)#Wolf|· Read in your book]]
 
 *Medium beast, unaligned*
 
@@ -3204,7 +3204,7 @@ _Source: Monster Manual, p. 341_ · [[MM App A - Miscellaneous Creatures (G-Z)#W
 
 ## Worg
 
-_Source: Monster Manual, p. 341_ · [[MM App A - Miscellaneous Creatures (G-Z)#Worg|Read in your book]]
+_Source: Monster Manual, p. 341_ [[MM App A - Miscellaneous Creatures (G-Z)#Worg|· Read in your book]]
 
 *Large monstrosity, neutral evil*
 

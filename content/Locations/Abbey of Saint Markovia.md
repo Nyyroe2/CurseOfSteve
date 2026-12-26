@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Abbey of St. Markov
 created: 2026-12-22T22:43:04.500Z
-modified: 2026-12-26T19:57:44.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - location
   - location/point-of-interest

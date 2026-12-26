@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T22:43:07.420Z
-modified: 2026-12-26T20:01:00.000Z
+modified: 2026-12-26T21:24:30.000Z
 tags:
   - pc
 ---
@@ -44,9 +44,9 @@ What [[Madam Eva]] said in her reading ([[Session 3]]):
 
 ## Relationships
 
-- [[Ireena Kolyana]]: knocked her out to stop her inviting [[Strahd]] in ([[Session 1]]). At her father's funeral he got into a fight that she says was to protect her; the others don't believe it ([[Session 4]]).
+- [[Ireena Kolyana]]: knocked her out to stop her inviting [[Strahd]] in ([[Session 1]]). At her father's funeral he got into a fight that he says was to protect her; the others don't believe it ([[Session 4]]).
 - [[Ismark the Lesser]]: swore an oath to him to keep [[Ireena Kolyana|Ireena]] safe ([[Session 5]]).
-- [[Vesperia]]: used *command* to make her kneel during an argument, then gave her pastries back on the promise of one per night ([[Session 5]]).
+- [[Vesperia]] and [[Kerbee]]: Mediated their argument and returned Vesperia's pastries with the promise of only one per night ([[Session 5]]).
 - [[Vemfrow]]: shot at him in the same argument. The bolt bounced off his armor over his heart ([[Session 5]]).
 
 ## Other Notes

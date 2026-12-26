@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Katarina
 created: 2026-12-22T22:43:05.590Z
-modified: 2026-12-26T19:58:20.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - npc
 ---

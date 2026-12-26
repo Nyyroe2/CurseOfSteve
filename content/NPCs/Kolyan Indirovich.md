@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-22T22:43:05.520Z
-modified: 2026-12-26T19:58:14.000Z
+modified: 2026-12-26T21:03:26.000Z
 tags:
   - npc
 ---
