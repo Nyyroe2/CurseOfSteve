@@ -1,51 +1,55 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Curse of Strahd
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
-  prefetch: viewport
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: Nyyroe2.github.io/CurseOfSteve
+  baseUrl: YOUR-USERNAME.github.io/curse-of-strahd
   ignorePatterns:
-    - private
-    - templates
     - .obsidian
+    - templates
+    - "Personal Notes"
+    - "The Library"
+    - _to_delete
+    - Archives
+    - "Indexes/Publish Readiness.md"
+    - "Indexes/Unfilled Fields.md"
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Baskervville SC
+      body: Libre Baskerville
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#ecdfc0"
+        lightgray: "#cbb685"
+        gray: "#8d7443"
+        darkgray: "#4a3620"
+        dark: "#2a1a10"
+        secondary: "#7c2412"
+        tertiary: "#9a6a1c"
+        highlight: rgba(192, 163, 90, 0.18)
+        textHighlight: "#e8c56688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
-  links:
-    markdownLinkResolution: shortest
-  contentIndex:
-    enableSiteMap: true
-    enableRSS: true
+        light: "#211912"
+        lightgray: "#4a3b28"
+        gray: "#8f7a56"
+        darkgray: "#d3c19d"
+        dark: "#ecdfc3"
+        secondary: "#e8ad8c"
+        tertiary: "#cfa668"
+        highlight: rgba(207, 166, 104, 0.14)
+        textHighlight: "#8b6f2f88"
+  fonts:
+    header: { name: Baskervville SC, weights: [400, 700], includeItalic: false }
+    body: { name: Libre Baskerville, weights: [400, 700], includeItalic: true }
+    interface: { name: Alegreya Sans, weights: [400, 700], includeItalic: true }
+    h6: { name: Uncial Antiqua, weights: [400], includeItalic: false }
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -62,15 +66,16 @@ plugins:
       theme:
         light: github-light
         dark: github-dark
-    order: 60
-  - source: "@quartz-community/github-flavored-markdown"
-    enabled: true
-    order: 30
+      keepBackground: false
+    order: 20
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
+    order: 30
+  - source: "@quartz-community/github-flavored-markdown"
+    enabled: true
     order: 40
   - source: "@quartz-community/table-of-contents"
     enabled: true
@@ -78,6 +83,11 @@ plugins:
     layout:
       position: right
       priority: 30
+  - source: "@quartz-community/crawl-links"
+    enabled: true
+    options:
+      markdownLinkResolution: shortest
+    order: 60
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -89,28 +99,33 @@ plugins:
   - source: "@quartz-community/citations"
     enabled: false
     order: 85
+  - source: "@quartz-community/hard-line-breaks"
+    enabled: false
+    order: 90
   - source: "@quartz-community/ox-hugo"
     enabled: false
     order: 91
   - source: "@quartz-community/roam"
     enabled: false
     order: 92
+  - source: "@quartz-community/quartz-fonts"
+    enabled: true
   - source: "@quartz-themes/core"
     enabled: false
     options:
-      theme: Tokyo Night
+      theme: tokyo-night
       mode: both
+  - source: "@quartz-community/remove-draft"
+    enabled: true
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/alias-redirects"
     enabled: true
-  - source: "@quartz-community/short-permalinks"
+  - source: "@quartz-community/content-index"
     enabled: true
     options:
-      optIn: true
-    layout:
-      position: beforeBody
-      priority: 25
+      enableSiteMap: true
+      enableRSS: true
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"
@@ -131,7 +146,7 @@ plugins:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -227,6 +242,8 @@ plugins:
         - aliases
       excludedProperties: []
       hidePropertiesView: false
+      delimiters: ---
+      language: yaml
     order: 5
     layout:
       position: beforeBody
@@ -266,12 +283,12 @@ layout:
     folder:
       exclude:
         - reader-mode
-        - graph
-        - backlinks
+      positions:
+        right: []
     tag:
       exclude:
         - reader-mode
-        - graph
-        - backlinks
+      positions:
+        right: []
     canvas: {}
     bases: {}

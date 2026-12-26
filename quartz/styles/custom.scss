@@ -1,4 +1,538 @@
 @use "./variables.scss" as *;
-@use "./syncer";
 
-// put your custom CSS here!
+/* ============================================================
+   A parchment-and-ink theme in the style of the fifth edition
+   books: small-caps headings in dark red, gold rules, striped
+   sans-serif tables, sidebar boxes, and each page as a scroll.
+   Everything is drawn in CSS. No artwork is copied from the books.
+
+   Fonts are loaded by quartz.config.yaml:
+     header    Baskervville SC    headings
+     body      Libre Baskerville  text
+     interface Alegreya Sans      tables, boxes, menus
+     h6        Uncial Antiqua     the big first letter of a recap
+   ============================================================ */
+
+:root {
+  --book-sans: "Alegreya Sans", "Gill Sans", "Trebuchet MS", sans-serif;
+  --book-caps: "Baskervville SC", "Libre Baskerville", serif;
+  --book-initial: "Uncial Antiqua", "Baskervville SC", serif;
+
+  --ink: #1f1711;
+  --heading: #58180d;
+  --rule: #c0a35a;
+  --link: #7c2412;
+  --desk: #cdb98f;
+  --page: #f1e6cb;
+  --page-edge: rgba(122, 84, 32, 0.34);
+  --page-shadow: rgba(52, 32, 10, 0.42);
+  --row: #dfe2bd;
+  --box: #e1e4c2;
+  --box-line: #1f1711;
+  --story: #faf3df;
+  --story-line: #c8862c;
+  --aloud: #f8f1dd;
+  --aloud-line: #7a5a35;
+  --alarm: #f0d3bf;
+  --alarm-line: #7c1d12;
+  --roll: linear-gradient(180deg, #8f7443 0%, #cdb27a 12%, #f3e6c4 34%, #fbf3dc 46%, #dcc692 66%, #a98c55 86%, #6f572e 100%);
+  --roll-end: #6b4f27;
+}
+
+:root[saved-theme="dark"] {
+  --ink: #e4d6b8;
+  --heading: #e39a7c;
+  --rule: #a98a48;
+  --link: #e8ad8c;
+  --desk: #15100c;
+  --page: #2b2119;
+  --page-edge: rgba(0, 0, 0, 0.5);
+  --page-shadow: rgba(0, 0, 0, 0.75);
+  --row: #373622;
+  --box: #35351f;
+  --box-line: #a98a48;
+  --story: #35281d;
+  --story-line: #b0752b;
+  --aloud: #33281f;
+  --aloud-line: #a98a5f;
+  --alarm: #43231b;
+  --alarm-line: #c25a45;
+  --roll: linear-gradient(180deg, #1d150e 0%, #4b3925 14%, #7b6240 36%, #8a7049 46%, #5d482d 68%, #34271a 88%, #120c08 100%);
+  --roll-end: #120c08;
+}
+
+/* ---------- The table the scroll lies on ---------- */
+
+body {
+  background-color: var(--desk);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 0 0.08 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  color: var(--ink);
+}
+
+/* ---------- The scroll ---------- */
+
+.page > #quartz-body .center > article {
+  position: relative;
+  box-sizing: border-box;
+  margin: 2.4rem 0;
+  padding: 3.4rem 3.2rem 3.6rem;
+  color: var(--ink);
+  background-color: var(--page);
+  background-image:
+    linear-gradient(90deg, var(--page-edge) 0, transparent 2.2rem, transparent calc(100% - 2.2rem), var(--page-edge) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='s' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.36 0 0 0 0 0.12 0 0 0 1.5 -0.72'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)' opacity='0.3'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8 0.35' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.27 0 0 0 0 0.1 0 0 0 0.45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='0.28'/%3E%3C/svg%3E");
+  box-shadow: 0 0.5rem 1.6rem var(--page-shadow);
+}
+
+/* In the dark, only the fine grain shows */
+:root[saved-theme="dark"] .page > #quartz-body .center > article {
+  background-blend-mode: normal, soft-light, normal;
+}
+
+/* The rolled ends */
+.page > #quartz-body .center > article::before,
+.page > #quartz-body .center > article::after {
+  content: "";
+  position: absolute;
+  left: -0.8rem;
+  right: -0.8rem;
+  height: 2rem;
+  border-radius: 0.5rem / 1rem;
+  background:
+    linear-gradient(90deg, var(--roll-end) 0, transparent 0.55rem, transparent calc(100% - 0.55rem), var(--roll-end) 100%),
+    var(--roll);
+  box-shadow: 0 0.35rem 0.7rem var(--page-shadow);
+  pointer-events: none;
+}
+
+.page > #quartz-body .center > article::before {
+  top: -1rem;
+}
+
+.page > #quartz-body .center > article::after {
+  bottom: -1rem;
+}
+
+/* Floated portraits stay inside the page */
+article .markdown-preview-view::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* The notes carry their own title, so don't show it twice */
+.center:has(> article h1[id]) .article-title {
+  display: none;
+}
+
+/* ---------- Text ---------- */
+
+article {
+  font-family: var(--bodyFont);
+  font-size: 0.94rem;
+  line-height: 1.62;
+}
+
+article :is(p, li, td, th, dd, dt) {
+  color: var(--ink);
+}
+
+article p {
+  margin: 0.55rem 0;
+  hyphens: manual;
+}
+
+/* Like the books, a new paragraph is indented, not spaced out */
+article .el-p:not(:has(img)) + .el-p > p:not(:has(> img)) {
+  text-indent: 1.2em;
+}
+
+article strong {
+  color: inherit;
+  font-weight: 700;
+}
+
+article :is(ul, ol) {
+  padding-left: 1.4rem;
+}
+
+article li {
+  margin: 0.28rem 0;
+}
+
+article li::marker {
+  color: var(--heading);
+}
+
+/* The large first letter that opens a session recap */
+article .el-h2:has(> h2#recap) + .el-p > p::first-letter {
+  float: left;
+  margin: 0.09em 0.1em 0 0;
+  color: var(--heading);
+  font-family: var(--book-initial);
+  font-size: 4.3em;
+  font-weight: 400;
+  line-height: 0.74;
+}
+
+/* ---------- Headings ---------- */
+
+article :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--heading);
+  font-family: var(--book-caps);
+  font-weight: 700;
+  font-variant-numeric: lining-nums;
+  line-height: 1.15;
+}
+
+article h1 {
+  margin: 0.2rem 0 1rem;
+  font-size: 2.55rem;
+  letter-spacing: 0.01em;
+}
+
+/* Clipped so the gold rule stops at a floated portrait */
+article h2 {
+  overflow: hidden;
+  margin: 1.9rem 0 0.7rem;
+  padding-bottom: 0.18rem;
+  border-bottom: 2px solid var(--rule);
+  font-size: 1.62rem;
+}
+
+article h3 {
+  margin: 1.5rem 0 0.4rem;
+  font-size: 1.32rem;
+}
+
+article h4 {
+  margin: 1.2rem 0 0.3rem;
+  font-size: 1.12rem;
+}
+
+article :is(h5, h6) {
+  margin: 1rem 0 0.25rem;
+  font-family: var(--book-sans);
+  font-size: 1.02rem;
+  font-variant: small-caps;
+}
+
+/* ---------- Links ---------- */
+
+article a,
+article a.internal,
+article a.external {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--link);
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+article a:hover {
+  color: var(--heading);
+  text-decoration-color: currentColor;
+}
+
+article :is(h1, h2, h3, h4, h5, h6) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:is(a, button, summary, input):focus-visible {
+  outline: 2px solid var(--heading);
+  outline-offset: 2px;
+}
+
+/* ---------- Tables ---------- */
+
+article .table-container > table {
+  width: 100%;
+  margin: 0.9rem 0 1.2rem;
+  padding: 0;
+  font-family: var(--book-sans);
+  font-size: 1.03rem;
+  font-variant-numeric: lining-nums;
+}
+
+article .table-container > table > * {
+  line-height: 1.35;
+}
+
+article .table-container > table :is(th, td) {
+  min-width: 4.5rem;
+  padding: 0.32rem 0.6rem;
+  border: 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+article .table-container > table th {
+  color: var(--ink);
+  font-family: var(--book-sans);
+  font-weight: 700;
+  vertical-align: bottom;
+}
+
+article .table-container > table tbody tr {
+  border: 0;
+}
+
+article .table-container > table tbody tr:nth-child(odd) {
+  background-color: var(--row);
+}
+
+article .table-container > table :is(ul, ol) {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+article .table-container > table img {
+  max-width: 6rem;
+  margin: 0;
+}
+
+/* ---------- Boxes ---------- */
+
+/* Default: the green sidebar */
+article .callout[data-callout] {
+  --color: var(--ink);
+  --border: var(--box-line);
+  --bg: var(--box);
+  margin: 1.2rem 0;
+  padding: 0 1rem;
+  border: 0;
+  border-top: 3px solid var(--border);
+  border-bottom: 3px solid var(--border);
+  border-radius: 0;
+  background-color: var(--bg);
+  box-shadow: 0 0.15rem 0.5rem var(--page-shadow);
+  font-family: var(--book-sans);
+  font-size: 1.05rem;
+  font-variant-numeric: lining-nums;
+  line-height: 1.42;
+}
+
+/* Session events: the cream box of a stat block */
+article .callout[data-callout="example"] {
+  --color: var(--heading);
+  --border: var(--story-line);
+  --bg: var(--story);
+}
+
+/* Letters and read-aloud text: a pale panel with ruled sides */
+article .callout[data-callout="quote"] {
+  --color: var(--heading);
+  --border: var(--aloud-line);
+  --bg: var(--aloud);
+  border: 0;
+  border-right: 3px double var(--border);
+  border-left: 3px double var(--border);
+}
+
+article .callout:is([data-callout="warning"], [data-callout="danger"], [data-callout="failure"], [data-callout="bug"]) {
+  --color: var(--heading);
+  --border: var(--alarm-line);
+  --bg: var(--alarm);
+}
+
+article .callout .callout-title {
+  align-items: center;
+  padding: 0.6rem 0;
+}
+
+article .callout .callout-title-inner,
+article .callout .callout-title-inner > p {
+  flex: 1;
+  color: var(--color);
+  font-family: var(--book-caps);
+  font-size: 1.1rem;
+  font-variant-numeric: lining-nums;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+article .callout .table-container > table tbody tr:nth-child(odd) {
+  background-color: color-mix(in srgb, var(--ink) 9%, transparent);
+}
+
+article .callout .callout-content :is(p, li) {
+  text-indent: 0;
+}
+
+article .callout .callout-content > :last-child {
+  margin-bottom: 0.9rem;
+}
+
+article blockquote {
+  margin: 1.1rem 0;
+  padding: 0.5rem 1.1rem;
+  border: 0;
+  border-right: 3px double var(--aloud-line);
+  border-left: 3px double var(--aloud-line);
+  background-color: var(--aloud);
+  font-family: var(--book-sans);
+  font-size: 1.05rem;
+  line-height: 1.42;
+}
+
+/* ---------- Rules ---------- */
+
+/* The tapering red rule from a monster's stat block */
+article hr {
+  height: 5px;
+  margin: 1.6rem 0;
+  background: var(--heading);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.center > hr {
+  display: none;
+}
+
+/* ---------- Pictures ---------- */
+
+article img {
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px var(--aloud-line), 0 0.25rem 0.8rem var(--page-shadow);
+}
+
+article p:has(> img:only-child) {
+  text-align: center;
+}
+
+/* Portraits sit beside the text, as they do in the books */
+@media (min-width: 801px) {
+  article img[width="300"],
+  article img[width="220"] {
+    float: right;
+    width: min(42%, 300px);
+    height: auto;
+    margin: 0.4rem 0 1rem 1.6rem;
+  }
+}
+
+/* ---------- Menus and everything around the scroll ---------- */
+
+.page-title {
+  color: var(--heading);
+  font-family: var(--book-caps);
+  font-size: 1.85rem;
+  line-height: 1.1;
+}
+
+.page-title a {
+  color: inherit;
+}
+
+.sidebar,
+.page-header,
+.page-footer,
+.page > #quartz-body footer,
+.popover-inner,
+.search-container {
+  font-family: var(--book-sans);
+  font-variant-numeric: lining-nums;
+}
+
+.sidebar :is(h2, h3) {
+  color: var(--heading);
+  font-family: var(--book-caps);
+  font-weight: 700;
+}
+
+.sidebar .explorer .explorer-content :is(a, button, span),
+.sidebar .toc-content a,
+.sidebar .backlinks a {
+  font-family: var(--book-sans);
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.sidebar a.internal {
+  background: none;
+}
+
+.page-header .content-meta {
+  color: var(--darkgray);
+  font-style: italic;
+}
+
+/* The space above the scroll doesn't need to be a full banner */
+@media (min-width: 801px) {
+  .page > #quartz-body .page-header {
+    margin-top: 3.5rem;
+  }
+
+  .page > #quartz-body .sidebar {
+    padding-top: 4rem;
+  }
+}
+
+/* On a small laptop, leave room for the rolled ends */
+@media (min-width: 801px) and (max-width: 1200px) {
+  .page > #quartz-body .center > article {
+    margin-right: 1.4rem;
+  }
+}
+
+/* Keep the toolbar and the mobile menu above the scroll */
+.page > #quartz-body .sidebar.left {
+  z-index: 10;
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 800px) {
+  .page > #quartz-body .center > article {
+    padding: 2.2rem 1.2rem 2.4rem;
+    background-size: 100% 100%, 600px 600px, 240px 240px;
+  }
+
+  .page > #quartz-body .center > article::before,
+  .page > #quartz-body .center > article::after {
+    left: -0.45rem;
+    right: -0.45rem;
+    height: 1.5rem;
+  }
+
+  .page > #quartz-body .center > article::before {
+    top: -0.75rem;
+  }
+
+  .page > #quartz-body .center > article::after {
+    bottom: -0.75rem;
+  }
+
+  .page > #quartz-body .sidebar.left:has(.explorer) {
+    background-color: var(--desk);
+  }
+
+  article h1 {
+    font-size: 2rem;
+  }
+
+  article h2 {
+    font-size: 1.42rem;
+  }
+}
+
+/* ---------- Printing ---------- */
+
+@media print {
+  body,
+  .page > #quartz-body .center > article {
+    background: none;
+    box-shadow: none;
+  }
+
+  .page > #quartz-body .center > article::before,
+  .page > #quartz-body .center > article::after {
+    display: none;
+  }
+}
