@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: YOUR-USERNAME.github.io/curse-of-strahd
+  baseUrl: nyyroe2.github.io/CurseOfSteve
   ignorePatterns:
     - .obsidian
     - templates
